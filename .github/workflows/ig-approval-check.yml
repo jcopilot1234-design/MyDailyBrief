@@ -16,10 +16,10 @@ jobs:
       - name: Check Telegram for OK
         id: check
         run: |
-          # 移除 offset=-1，正常讀取所有未讀訊息
+          # 正常讀取，唔用 offset=-1
           RESPONSE=$(curl -s "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/getUpdates")
           
-          # 提取最新嘅 update_id（用嚟稍後清除已讀）
+          # 安全地提取最新嘅 update_id，並過濾 null
           UPDATE_ID=$(echo "$RESPONSE" | jq -r '.result[-1].update_id // "null"')
           
           if echo "$RESPONSE" | grep -qi '"text":"ok"'; then
@@ -30,7 +30,6 @@ jobs:
             echo "⏳ 未收到批准回覆"
           fi
           
-          # 記錄 update_id 俾下一步用
           echo "update_id=$UPDATE_ID" >> $GITHUB_OUTPUT
 
       - name: Update ig-status.json
@@ -60,7 +59,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
-          # 自動觸發 Instagram Publish Workflow
           gh workflow run ig-publish.yml --ref main
           echo "✅ 已觸發 Instagram Publish"
 
@@ -75,7 +73,7 @@ jobs:
       - name: Clear Telegram Updates (Mark as Read)
         if: steps.check.outputs.update_id != 'null'
         run: |
-          # 🌟 終極防炸機制：將訊息標記為已讀，下次唔會再讀到
-          NEXT_OFFSET=$(( ${{ steps.check.outputs.update_id }} + 1 ))
+          # 將 update_id 加 1 並傳回 Telegram，標記為已讀，防止無限迴圈
+          NEXT_OFFSET=$((${{ steps.check.outputs.update_id }} + 1))
           curl -s "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/getUpdates?offset=${NEXT_OFFSET}" > /dev/null
           echo "✅ 已清除已讀訊息 (Offset: ${NEXT_OFFSET})"
