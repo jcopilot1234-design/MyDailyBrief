@@ -55,19 +55,18 @@ jobs:
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
-          # 優先檢查是否有 custom_post.txt
           if [ -f "custom_post.txt" ]; then
             echo "📝 發現自訂修改稿，將使用你的文字！"
             cat custom_post.txt
             
-            # 將純文字轉成 JSON
             node scripts/process-custom-text.js
             
+            # 🌟 核心修正：改用純文字寫入，避免 EOF 衝突
             echo "news_json<<EOF" >> $GITHUB_OUTPUT
             cat /tmp/custom_news.json >> $GITHUB_OUTPUT
+            echo "" >> $GITHUB_OUTPUT
             echo "EOF" >> $GITHUB_OUTPUT
             
-            # 用完即刪
             rm custom_post.txt
             git config user.name "github-actions"
             git config user.email "actions@github.com"
