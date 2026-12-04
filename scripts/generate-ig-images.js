@@ -5,7 +5,10 @@ const path = require('path');
 async function generateImages() {
   const newsData = JSON.parse(process.env.NEWS_DATA || '[]');
   const label = process.env.IG_LABEL || 'MARKET UPDATE';
-  const date = process.env.IG_DATE || new Date().toISOString().split('T')[0];
+  const emoji = process.env.IG_EMOJI || '📊';
+  
+  // 強制使用香港時區並格式化為 YYYY-MM-DD
+  const date = new Date().toLocaleDateString('zh-HK', { timeZone: 'Asia/Hong_Kong', year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/\//g, '-'); 
   
   const outputDir = path.join(__dirname, '..', 'ig-output');
   if (!fs.existsSync(outputDir)) {
@@ -23,11 +26,15 @@ async function generateImages() {
   const page = await browser.newPage();
   await page.setViewport({ width: 1080, height: 1350 });
   
-  let html = template.replace('{{LABEL}}', label).replace('{{DATE}}', date);
+  // 強制用正則表達式全局替換 (加咗 /g)
+  let html = template
+    .replace(/\{\{LABEL\}\}/g, label)
+    .replace(/\{\{EMOJI\}\}/g, emoji)
+    .replace(/\{\{DATE\}\}/g, date); 
   
   for (let i = 1; i <= 5; i++) {
     const item = newsData[i - 1] || {};
-    html = html.replace(`{{POINT_${i}}}`, item.point || '暫無數據');
+    html = html.replace(new RegExp(`\\{\\{POINT_${i}\\}\\}`, 'g'), item.point || '暫無數據');
   }
   
   try {
@@ -35,7 +42,7 @@ async function generateImages() {
     await new Promise(resolve => setTimeout(resolve, 500));
     
     await page.screenshot({ path: path.join(outputDir, 'summary.png'), type: 'png' });
-    console.log(`✅ 生成 summary.png 成功`);
+    console.log(`✅ 生成 summary.png 成功 (日期: ${date}, Emoji: ${emoji})`);
   } catch (err) {
     console.error('❌ 生成失敗：', err.message);
   }
