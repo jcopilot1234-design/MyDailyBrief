@@ -13,27 +13,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Check Telegram for OK
+      - name: Check Telegram for Reply
         id: check
         run: |
-          # 正常讀取，唔用 offset=-1
           RESPONSE=$(curl -s "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/getUpdates")
-          
-          # 安全地提取最新嘅 update_id，並過濾 null
           UPDATE_ID=$(echo "$RESPONSE" | jq -r '.result[-1].update_id // "null"')
           
+          # 檢查係咪 OK
           if echo "$RESPONSE" | grep -qi '"text":"ok"'; then
-            echo "approved=true" >> $GITHUB_OUTPUT
-            echo "✅ 收到批准回覆"
+            echo "action=approve" >> $GITHUB_OUTPUT
+            echo "✅ 收到批准"
           else
-            echo "approved=false" >> $GITHUB_OUTPUT
-            echo "⏳ 未收到批准回覆"
+            # 檢查係咪有普通文字（當作修改稿）
+            CUSTOM_TEXT=$(echo "$RESPONSE" | jq -r '.result[-1].message.text // "null"')
+            if [ "$CUSTOM_TEXT" != "null" ] && [ ${#CUSTOM_TEXT} -gt 10 ]; then
+              echo "action=custom" >> $GITHUB_OUTPUT
+              echo "custom_text<<EOF" >> $GITHUB_OUTPUT
+              echo "$CUSTOM_TEXT" >> $GITHUB_OUTPUT
+              echo "EOF" >> $GITHUB_OUTPUT
+              echo "✅ 收到自訂修改稿"
+            else
+              echo "action=none" >> $GITHUB_OUTPUT
+              echo "⏳ 未收到指令"
+            fi
           fi
           
           echo "update_id=$UPDATE_ID" >> $GITHUB_OUTPUT
 
-      - name: Update ig-status.json
-        if: steps.check.outputs.approved == 'true'
+      - name: Update Status
+        if: steps.check.outputs.action != 'none'
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
@@ -47,33 +55,42 @@ jobs:
             jq --arg date "$TODAY" '.hk_approved = true | .hk_approved_date = $date' ig-status.json > /tmp/ig-status.json
           fi
           mv /tmp/ig-status.json ig-status.json
-          
           git add ig-status.json
-          git commit -m "Approved market for $TODAY" || echo "No changes"
+          git commit -m "Approved market" || echo "No changes"
           git push
-          
-          echo "✅ 已記錄批准狀態"
 
-      - name: Trigger Instagram Publish
-        if: steps.check.outputs.approved == 'true'
+      - name: Save Custom Text
+        if: steps.check.outputs.action == 'custom'
+        env:
+          CUSTOM_TEXT: ${{ steps.check.outputs.custom_text }}
+        run: |
+          # 將修改稿寫入檔案並 Commit，等下一步可以讀取
+          echo "$CUSTOM_TEXT" > custom_post.txt
+          git add custom_post.txt
+          git commit -m "Add custom IG post text" || echo "No changes"
+          git push
+
+      - name: Trigger Publish
+        if: steps.check.outputs.action != 'none'
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           gh workflow run ig-publish.yml --ref main
-          echo "✅ 已觸發 Instagram Publish"
+          echo "✅ 已觸發發佈"
 
       - name: Notify Telegram
-        if: steps.check.outputs.approved == 'true'
+        if: steps.check.outputs.action != 'none'
         run: |
+          MSG="✅ 已收到指令！正在準備發佈..."
+          if [ "${{ steps.check.outputs.action }}" = "custom" ]; then
+            MSG="✍️ 已收到你的修改稿！系統將照此出 IG Post。"
+          fi
           curl -s -X POST "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/sendMessage" \
             --data-urlencode "chat_id=${{ secrets.TELEGRAM_CHAT_ID }}" \
-            --data-urlencode "text=✅ 已收到批准！正在自動處理並發佈到 Instagram..." \
-            --data-urlencode "disable_web_page_preview=true"
+            --data-urlencode "text=$MSG"
 
-      - name: Clear Telegram Updates (Mark as Read)
+      - name: Clear Telegram Updates
         if: steps.check.outputs.update_id != 'null'
         run: |
-          # 將 update_id 加 1 並傳回 Telegram，標記為已讀，防止無限迴圈
           NEXT_OFFSET=$((${{ steps.check.outputs.update_id }} + 1))
           curl -s "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/getUpdates?offset=${NEXT_OFFSET}" > /dev/null
-          echo "✅ 已清除已讀訊息 (Offset: ${NEXT_OFFSET})"
