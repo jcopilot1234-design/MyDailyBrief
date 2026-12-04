@@ -15,27 +15,29 @@ jobs:
 
       - name: Check Telegram for Reply
         id: check
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
-          RESPONSE=$(curl -s "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/getUpdates")
+          # 直接讀取最新一條訊息
+          RESPONSE=$(curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates")
           UPDATE_ID=$(echo "$RESPONSE" | jq -r '.result[-1].update_id // "null"')
           
-          # 檢查係咪 OK
-          if echo "$RESPONSE" | grep -qi '"text":"ok"'; then
+          # 提取文字內容
+          TEXT=$(echo "$RESPONSE" | jq -r '.result[-1].message.text // ""')
+          echo "收到的文字: $TEXT"
+          
+          # 判斷是 OK 還是 自訂修改稿
+          if [[ "$TEXT" =~ ^[Oo][Kk]$ ]]; then
             echo "action=approve" >> $GITHUB_OUTPUT
-            echo "✅ 收到批准"
+            echo "✅ 收到批准指令 (OK)"
+          elif [ ${#TEXT} -gt 10 ]; then
+            echo "action=custom" >> $GITHUB_OUTPUT
+            # 將文字寫入檔案，避免特殊字元作怪
+            echo "$TEXT" > /tmp/custom_text.txt
+            echo "✅ 收到自訂修改稿，長度: ${#TEXT} 字"
           else
-            # 檢查係咪有普通文字（當作修改稿）
-            CUSTOM_TEXT=$(echo "$RESPONSE" | jq -r '.result[-1].message.text // "null"')
-            if [ "$CUSTOM_TEXT" != "null" ] && [ ${#CUSTOM_TEXT} -gt 10 ]; then
-              echo "action=custom" >> $GITHUB_OUTPUT
-              echo "custom_text<<EOF" >> $GITHUB_OUTPUT
-              echo "$CUSTOM_TEXT" >> $GITHUB_OUTPUT
-              echo "EOF" >> $GITHUB_OUTPUT
-              echo "✅ 收到自訂修改稿"
-            else
-              echo "action=none" >> $GITHUB_OUTPUT
-              echo "⏳ 未收到指令"
-            fi
+            echo "action=none" >> $GITHUB_OUTPUT
+            echo "⏳ 未收到有效指令"
           fi
           
           echo "update_id=$UPDATE_ID" >> $GITHUB_OUTPUT
@@ -61,14 +63,13 @@ jobs:
 
       - name: Save Custom Text
         if: steps.check.outputs.action == 'custom'
-        env:
-          CUSTOM_TEXT: ${{ steps.check.outputs.custom_text }}
         run: |
-          # 將修改稿寫入檔案並 Commit，等下一步可以讀取
-          echo "$CUSTOM_TEXT" > custom_post.txt
+          # 將修改稿寫入根目錄的 custom_post.txt
+          cp /tmp/custom_text.txt custom_post.txt
           git add custom_post.txt
           git commit -m "Add custom IG post text" || echo "No changes"
           git push
+          echo "✅ 已將修改稿儲存為 custom_post.txt"
 
       - name: Trigger Publish
         if: steps.check.outputs.action != 'none'
@@ -76,7 +77,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           gh workflow run ig-publish.yml --ref main
-          echo "✅ 已觸發發佈"
+          echo "✅ 已觸發 Instagram Publish"
 
       - name: Notify Telegram
         if: steps.check.outputs.action != 'none'
