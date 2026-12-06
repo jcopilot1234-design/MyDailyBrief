@@ -4,10 +4,7 @@ const path = require('path');
 
 async function generateImages() {
   const newsData = JSON.parse(process.env.NEWS_DATA || '[]');
-  const label = process.env.IG_LABEL || 'MARKET UPDATE';
-  const emoji = process.env.IG_EMOJI || '📊';
-  
-  // 強制使用香港時區並格式化為 YYYY-MM-DD
+  // 強制使用香港時區
   const date = new Date().toLocaleDateString('zh-HK', { timeZone: 'Asia/Hong_Kong', year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/\//g, '-'); 
   
   const outputDir = path.join(__dirname, '..', 'ig-output');
@@ -24,17 +21,16 @@ async function generateImages() {
   });
   
   const page = await browser.newPage();
-  await page.setViewport({ width: 1080, height: 1350 });
+  // 設定為 Story 尺寸 1080x1920
+  await page.setViewport({ width: 1080, height: 1920 });
   
-  // 強制用正則表達式全局替換 (加咗 /g)
-  let html = template
-    .replace(/\{\{LABEL\}\}/g, label)
-    .replace(/\{\{EMOJI\}\}/g, emoji)
-    .replace(/\{\{DATE\}\}/g, date); 
+  let html = template.replace(/\{\{DATE\}\}/g, date);
   
-  for (let i = 1; i <= 5; i++) {
+  // 替換 3 個 Point 同 Detail
+  for (let i = 1; i <= 3; i++) {
     const item = newsData[i - 1] || {};
     html = html.replace(new RegExp(`\\{\\{POINT_${i}\\}\\}`, 'g'), item.point || '暫無數據');
+    html = html.replace(new RegExp(`\\{\\{DETAIL_${i}\\}\\}`, 'g'), item.detail || '');
   }
   
   try {
@@ -42,7 +38,7 @@ async function generateImages() {
     await new Promise(resolve => setTimeout(resolve, 500));
     
     await page.screenshot({ path: path.join(outputDir, 'summary.png'), type: 'png' });
-    console.log(`✅ 生成 summary.png 成功 (日期: ${date}, Emoji: ${emoji})`);
+    console.log(`✅ 生成 Story 圖片成功 (日期: ${date})`);
   } catch (err) {
     console.error('❌ 生成失敗：', err.message);
   }
