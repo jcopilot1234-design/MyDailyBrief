@@ -41,8 +41,8 @@ jobs:
           NEWS=""
           IFS='|' read -ra SRC_ARRAY <<< "$SOURCES"
           for SRC in "${SRC_ARRAY[@]}"; do
-            # 🌟 加入 when:1d 確保只抓過去 24 小時新聞
-            RSS=$(curl -s "https://news.google.com/rss/search?q=site:${SRC}+stock+market+when:1d&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
+            # 🌟 改為 when:12h
+            RSS=$(curl -s "https://news.google.com/rss/search?q=site:${SRC}+stock+market+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
             ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -3)
             while IFS= read -r ITEM; do
               TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//')
@@ -60,7 +60,8 @@ jobs:
       - name: Fetch AI news with URLs
         id: ainews
         run: |
-          RSS=$(curl -s "https://news.google.com/rss/search?q=artificial+intelligence+stock+when:1d&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
+          # 🌟 改為 when:12h
+          RSS=$(curl -s "https://news.google.com/rss/search?q=artificial+intelligence+stock+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
           AINEWS=""
           ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10)
           while IFS= read -r ITEM; do
@@ -120,7 +121,6 @@ jobs:
         run: |
           DATE=$(TZ=Asia/Hong_Kong date +%Y-%m-%d)
           
-          # 將 JSON 排成靚靚嘅文字格式
           DRAFT_TEXT=$(echo '${{ steps.ai_draft.outputs.draft_json }}' | jq -r 'to_entries | map("\(.key + 1). 【\(.value.point)】\n\(.value.detail)") | join("\n\n")')
           
           cat > /tmp/msg.txt << MSG_EOF
@@ -132,7 +132,7 @@ jobs:
           
           ---
           👉 如滿意，請回覆「OK」。
-          👉 如不滿意，請回覆修改意見（例如：1. 第一點太長...）。
+          👉 如不滿意，請回覆修改意見。
           👉 如想自己寫，請直接回覆 1. 到 5. 的內容。
           MSG_EOF
           
