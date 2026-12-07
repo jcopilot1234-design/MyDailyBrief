@@ -8,11 +8,7 @@ on:
 jobs:
   send-hk-brief:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
-      - uses: actions/checkout@v4
-
       - name: Fetch HK market data
         id: fetch
         run: |
@@ -45,11 +41,12 @@ jobs:
           NEWS=""
           IFS='|' read -ra SRC_ARRAY <<< "$SOURCES"
           for SRC in "${SRC_ARRAY[@]}"; do
+            # 🌟 強制限制過去 12 小時
             RSS=$(curl -s "https://news.google.com/rss/search?q=site:${SRC}+stock+market+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
-            ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10 || true)
+            ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10)
             while IFS= read -r ITEM; do
-              TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//' || true)
-              LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+' || true)
+              TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//')
+              LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+')
               SOURCE_NAME=$(echo "$SRC" | cut -d'.' -f1 | tr '[:lower:]' '[:upper:]')
               if [[ "$TITLE" =~ (Quote|Real-time|Streaming|Stock Code|printmgr|Download|Login|Sign Up|Subscribe|Home Page|Site Map|Cookie|Privacy) ]]; then continue; fi
               if [ ${#TITLE} -lt 20 ]; then continue; fi
@@ -64,13 +61,14 @@ jobs:
       - name: Fetch AI news with URLs
         id: ainews
         run: |
+          # 🌟 強制限制過去 12 小時
           RSS=$(curl -s "https://news.google.com/rss/search?q=artificial+intelligence+stock+hk+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
           AINEWS=""
-          ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10 || true)
+          ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10)
           while IFS= read -r ITEM; do
-            TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//' || true)
-            LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+' || true)
-            SOURCE_NAME=$(echo "$ITEM" | grep -oP '(?<=<source url="[^"]*">)[^<]+' | head -1 || true)
+            TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//')
+            LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+')
+            SOURCE_NAME=$(echo "$ITEM" | grep -oP '(?<=<source url="[^"]*">)[^<]+' | head -1)
             [ -z "$SOURCE_NAME" ] && SOURCE_NAME="News"
             if [[ "$TITLE" =~ (Quote|Real-time|Streaming|Stock Code|printmgr|Download|Login|Sign Up) ]]; then continue; fi
             if [ ${#TITLE} -lt 20 ]; then continue; fi
@@ -86,7 +84,7 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
           cat > /tmp/prompt.txt << 'PROMPT_EOF'
-          你是一個香港的財經觀察員。請根據今日港股市場狀況及 AI 監管新聞，挑選 5 個最需要大家關注的『數據私隱現象』、『合規動態』或『財經重點』。
+          你是一個香港女生（暖心閨蜜人設），10年金融營運經驗，現修讀法學碩士。你真心關心朋友，最怕身邊的人中伏。請根據今日港股市場狀況及 AI 監管新聞，挑選 5 個最需要提醒大家注意的『數據私隱陷阱』、『合規風險』或『財經重點』。
 
           【今日數據】
           ${{ steps.fetch.outputs.data }}
@@ -97,17 +95,17 @@ jobs:
           【今日 AI 新聞】
           ${{ steps.ainews.outputs.ainews }}
 
-          【⚠️ 絕對合規與語氣紅線（非常重要）】：
-          1. 絕對不可以提供任何「投資建議」、「操作指示」或「目標價」。
-          2. 絕對不可以出現「記住」、「唔好」、「應該」、「建議」、「不妨」等帶有引導性或建議性質的詞語。
-          3. 請保持絕對客觀，只做客觀事實的陳述與現象解讀，不預測後市。
-          4. 如果今日沒有官方 AI 監管公告，直接寫「今日無官方公告」，絕不可虛構。
+          【⚠️ 絕對合規紅線與格式要求】：
+          1. 絕對不可以提供任何「投資建議」、「目標價」或「買入/賣出」的建議。
+          2. 涉及政策或法規，只能客觀解讀，不可提供具體法律意見。
+          3. 如果今日沒有官方 AI 監管公告，直接寫「今日無官方公告」，絕不可虛構。
+          4. 🚨 絕對禁止在 point 或 detail 中包含任何網址 (URL)、來源名稱或 HTML 標籤！只可以輸出純文字！🚨
 
-          【語氣要求】：溫暖、踏實，像朋友分享新聞資訊一樣，用『人話』客觀解釋發生咗咩事。
+          【語氣要求】：像跟朋友講電話一樣，溫暖、貼地、帶點關心。不要用生硬的法律字眼，用『人話』解釋。
 
           請用嚴格的 JSON 格式輸出，不要包含 markdown 標記。格式如下：
           [
-            {"point":"約25字重點標題（客觀描述）", "detail":"約60字客觀陳述新聞現象", "url":"請直接照抄該則新聞對應嘅完整網址"}
+            {"point":"約25字重點標題", "detail":"約60字深入淺出解釋，用溫暖的人話講解"}
           ]
           總共必須是 5 則新聞。
           PROMPT_EOF
@@ -117,13 +115,6 @@ jobs:
           SUMMARY=$(echo "$RESPONSE" | jq -r '.choices[0].message.content')
           CLEAN_JSON=$(echo "$SUMMARY" | sed -n '/\[/,/\]/p')
           
-          echo "$CLEAN_JSON" > latest_post.json
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add latest_post.json
-          git commit -m "Update latest post draft" || echo "No changes"
-          git push
-          
           echo "draft_json<<EOF" >> $GITHUB_OUTPUT
           echo "$CLEAN_JSON" >> $GITHUB_OUTPUT
           echo "EOF" >> $GITHUB_OUTPUT
@@ -132,7 +123,7 @@ jobs:
         run: |
           DATE=$(TZ=Asia/Hong_Kong date +%Y-%m-%d)
           
-          DRAFT_TEXT=$(echo '${{ steps.ai_draft.outputs.draft_json }}' | jq -r 'to_entries | map("\(.key + 1). 【\(.value.point)】\n\(.value.detail)\n🔗 新聞來源: \(.value.url)") | join("\n\n")')
+          DRAFT_TEXT=$(echo '${{ steps.ai_draft.outputs.draft_json }}' | jq -r 'to_entries | map("\(.key + 1). 【\(.value.point)】\n\(.value.detail)") | join("\n\n")')
           
           cat > /tmp/msg.txt << MSG_EOF
           📝 【IG 初稿審批 - 港股】（${DATE}）
