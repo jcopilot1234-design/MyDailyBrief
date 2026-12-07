@@ -117,7 +117,6 @@ jobs:
           SUMMARY=$(echo "$RESPONSE" | jq -r '.choices[0].message.content')
           CLEAN_JSON=$(echo "$SUMMARY" | sed -n '/\[/,/\]/p')
           
-          # 將初稿存檔，確保出圖時 100% 同步
           echo "$CLEAN_JSON" > latest_post.json
           git config user.name "github-actions"
           git config user.email "actions@github.com"
