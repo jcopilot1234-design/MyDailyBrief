@@ -41,7 +41,6 @@ jobs:
           NEWS=""
           IFS='|' read -ra SRC_ARRAY <<< "$SOURCES"
           for SRC in "${SRC_ARRAY[@]}"; do
-            # 🌟 強制限制過去 12 小時
             RSS=$(curl -s "https://news.google.com/rss/search?q=site:${SRC}+stock+market+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
             ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10)
             while IFS= read -r ITEM; do
@@ -61,7 +60,6 @@ jobs:
       - name: Fetch AI news with URLs
         id: ainews
         run: |
-          # 🌟 強制限制過去 12 小時
           RSS=$(curl -s "https://news.google.com/rss/search?q=artificial+intelligence+stock+hk+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
           AINEWS=""
           ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10)
@@ -84,28 +82,30 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
           cat > /tmp/prompt.txt << 'PROMPT_EOF'
-          你是一個香港女生（暖心閨蜜人設），10年金融營運經驗，現修讀法學碩士。你真心關心朋友，最怕身邊的人中伏。請根據今日港股市場狀況及 AI 監管新聞，挑選 5 個最需要提醒大家注意的『數據私隱陷阱』、『合規風險』或『財經重點』。
+          你是一個香港女生（暖心閨蜜人設），10年金融營運經驗，現修讀法學碩士。你真心關心朋友，最怕身邊的人中伏。
+          請根據以下提供的資料，挑選 5 個最需要提醒大家注意的『數據私隱陷阱』、『合規風險』或『財經重點』。
 
           【今日數據】
           ${{ steps.fetch.outputs.data }}
 
-          【今日財經新聞】
+          【今日財經新聞（只可從此列表中挑選，不可自己上網搵）】
           ${{ steps.news.outputs.news }}
 
-          【今日 AI 新聞】
+          【今日 AI 新聞（只可從此列表中挑選，不可自己上網搵）】
           ${{ steps.ainews.outputs.ainews }}
 
           【⚠️ 絕對合規紅線與格式要求】：
           1. 絕對不可以提供任何「投資建議」、「目標價」或「買入/賣出」的建議。
           2. 涉及政策或法規，只能客觀解讀，不可提供具體法律意見。
           3. 如果今日沒有官方 AI 監管公告，直接寫「今日無官方公告」，絕不可虛構。
-          4. 🚨 絕對禁止在 point 或 detail 中包含任何網址 (URL)、來源名稱或 HTML 標籤！只可以輸出純文字！🚨
+          4. 🚨 絕對禁止在 point 或 detail 中包含任何網址 (URL) 或 HTML 標籤！只可輸出純文字！🚨
+          5. 字數嚴格限制：point 約 20 字內；detail 必須在 40 字以內（必須能顯示在兩行以內）。
 
           【語氣要求】：像跟朋友講電話一樣，溫暖、貼地、帶點關心。不要用生硬的法律字眼，用『人話』解釋。
 
           請用嚴格的 JSON 格式輸出，不要包含 markdown 標記。格式如下：
           [
-            {"point":"約25字重點標題", "detail":"約60字深入淺出解釋，用溫暖的人話講解"}
+            {"point":"20字內重點標題", "detail":"40字內深入淺出解釋"}
           ]
           總共必須是 5 則新聞。
           PROMPT_EOF
