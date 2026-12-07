@@ -56,11 +56,10 @@
   .card {
     background: #ffffff; border-radius: 16px; padding: 30px 35px;
     border: 3px solid #4a6b5d; box-shadow: 6px 6px 0px rgba(74, 107, 93, 0.15);
-    /* 確保卡片唔會被撐爆 */
     overflow: hidden; 
   }
   .card-title {
-    font-size: 36px; font-weight: 800; color: #4a6b5d; margin-bottom: 15px;
+    font-size: 36px; font-weight: 800; color: #4a6b5d; margin-bottom: 12px;
     display: flex; align-items: flex-start; gap: 15px; line-height: 1.3;
     word-break: break-word;
   }
@@ -69,11 +68,11 @@
     flex-shrink: 0; margin-top: 4px;
   }
   .card-text {
-    font-size: 30px; line-height: 1.5; color: #34495e;
+    font-size: 32px; line-height: 1.5; color: #34495e;
     word-break: break-word;
-    /* 🌟 限制最多顯示 3 行，超過會變 ... */
+    /* 🌟 強制限制最多顯示 2 行，超過自動變 ... */
     display: -webkit-box;
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
