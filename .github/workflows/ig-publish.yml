@@ -53,7 +53,11 @@ jobs:
         if: steps.check.outputs.publish == 'true'
         id: gen_news
         run: |
-          # 🌟 如果 Telegram 有回覆修改稿，優先使用
+          # 🌟 核心修正：喺任何 git 操作之前，先設定 Git 身份
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+
+          # 1. 如果 Telegram 有回覆修改稿，優先使用
           if [ -f "custom_post.txt" ]; then
             echo "📝 發現自訂修改稿，將使用你的文字！"
             node scripts/process-custom-text.js
@@ -61,7 +65,8 @@ jobs:
             echo "news_json=$CUSTOM_JSON" >> $GITHUB_OUTPUT
             rm custom_post.txt
             git rm custom_post.txt; git commit -m "Remove custom text"; git push || true
-          # 🌟 否則，直接讀取 Telegram 發送嘅 latest_post.json
+            
+          # 2. 否則，直接讀取 Telegram 發送嘅 latest_post.json
           elif [ -f "latest_post.json" ]; then
             echo "📄 讀取最新初稿 (latest_post.json)..."
             CUSTOM_JSON=$(cat latest_post.json | jq -c .)
