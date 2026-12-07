@@ -42,7 +42,6 @@ jobs:
           IFS='|' read -ra SRC_ARRAY <<< "$SOURCES"
           for SRC in "${SRC_ARRAY[@]}"; do
             RSS=$(curl -s "https://news.google.com/rss/search?q=site:${SRC}+stock+market+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
-            # 🌟 修正：加 || true 避免搵唔到新聞時報錯
             ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10 || true)
             while IFS= read -r ITEM; do
               TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//' || true)
@@ -103,7 +102,7 @@ jobs:
 
           請用嚴格的 JSON 格式輸出，不要包含 markdown 標記。格式如下：
           [
-            {"point":"約25字重點標題", "detail":"約60字深入淺出解釋，用溫暖的人話講解"}
+            {"point":"約25字重點標題", "detail":"約60字深入淺出解釋", "url":"請直接照抄該則新聞對應嘅完整網址"}
           ]
           總共必須是 5 則新聞。
           PROMPT_EOF
@@ -121,7 +120,8 @@ jobs:
         run: |
           DATE=$(TZ=Asia/Hong_Kong date +%Y-%m-%d)
           
-          DRAFT_TEXT=$(echo '${{ steps.ai_draft.outputs.draft_json }}' | jq -r 'to_entries | map("\(.key + 1). 【\(.value.point)】\n\(.value.detail)") | join("\n\n")')
+          # 🌟 喺 Telegram 顯示標題、解釋同埋來源網址
+          DRAFT_TEXT=$(echo '${{ steps.ai_draft.outputs.draft_json }}' | jq -r 'to_entries | map("\(.key + 1). 【\(.value.point)】\n\(.value.detail)\n🔗 新聞來源: \(.value.url)") | join("\n\n")')
           
           cat > /tmp/msg.txt << MSG_EOF
           📝 【IG 初稿審批 - 港股】（${DATE}）
