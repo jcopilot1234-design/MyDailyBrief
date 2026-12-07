@@ -49,17 +49,20 @@
     color: #1a252f; letter-spacing: -1px;
   }
 
-  /* 內容卡片 (縮小間距以容納 5 則新聞) */
+  /* 內容卡片 */
   .news-list {
     display: flex; flex-direction: column; gap: 25px; flex-grow: 1;
   }
   .card {
     background: #ffffff; border-radius: 16px; padding: 30px 35px;
     border: 3px solid #4a6b5d; box-shadow: 6px 6px 0px rgba(74, 107, 93, 0.15);
+    /* 確保卡片唔會被撐爆 */
+    overflow: hidden; 
   }
   .card-title {
     font-size: 36px; font-weight: 800; color: #4a6b5d; margin-bottom: 15px;
     display: flex; align-items: flex-start; gap: 15px; line-height: 1.3;
+    word-break: break-word;
   }
   .card-title span {
     background: #e8f0ea; padding: 2px 15px; border-radius: 10px; font-size: 30px;
@@ -67,6 +70,12 @@
   }
   .card-text {
     font-size: 30px; line-height: 1.5; color: #34495e;
+    word-break: break-word;
+    /* 🌟 限制最多顯示 3 行，超過會變 ... */
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
   /* 底部 CTA */
@@ -93,17 +102,14 @@
   <div class="bg-texture"></div>
   
   <div class="content">
-    <!-- 頂部：大頭像與日期 -->
     <div class="header">
       <div class="avatar"></div>
       <div class="date">{{DATE}} | 試行版</div>
     </div>
 
-    <!-- 主標題 (動態顯示港股/美股) -->
     <div class="title">{{HEADER_TITLE}}</div>
 
     <div class="news-list">
-      <!-- 5 個重點卡片 -->
       <div class="card">
         <div class="card-title"><span>1</span> {{POINT_1}}</div>
         <div class="card-text">{{DETAIL_1}}</div>
@@ -126,7 +132,6 @@
       </div>
     </div>
 
-    <!-- 底部：CTA + Slogan + 免責聲明 -->
     <div class="footer">
       <div class="cta">👉 追蹤 @PlainTalk.AI</div>
       <div class="slogan">不教發達，只教你防伏</div>
