@@ -41,41 +41,39 @@ jobs:
           NEWS=""
           IFS='|' read -ra SRC_ARRAY <<< "$SOURCES"
           for SRC in "${SRC_ARRAY[@]}"; do
-            RSS=$(curl -s "https://news.google.com/rss/search?q=site:${SRC}+stock+market&hl=en-US&gl=US&ceid=US:en&tbs=qdr:d" -H "User-Agent: Mozilla/5.0")
+            RSS=$(curl -s "https://news.google.com/rss/search?q=site:${SRC}+stock+market+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
             ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10)
             while IFS= read -r ITEM; do
               TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//')
               LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+')
-              PUB_DATE=$(echo "$ITEM" | grep -oP '(?<=<pubDate>)[^<]+')
               SOURCE_NAME=$(echo "$SRC" | cut -d'.' -f1 | tr '[:lower:]' '[:upper:]')
               if [[ "$TITLE" =~ (Quote|Real-time|Streaming|Stock Code|printmgr|Download|Login|Sign Up|Subscribe|Home Page|Site Map|Cookie|Privacy) ]]; then continue; fi
               if [ ${#TITLE} -lt 20 ]; then continue; fi
               if [[ "$TITLE" =~ ^[0-9]+$ ]] || [[ "$TITLE" =~ ^[A-Z0-9]+$ ]]; then continue; fi
-              [ -n "$TITLE" ] && [ -n "$LINK" ] && NEWS="${NEWS}• ${TITLE} [時間: ${PUB_DATE}]"$'\n'"來源: ${SOURCE_NAME}"$'\n'
+              [ -n "$TITLE" ] && [ -n "$LINK" ] && NEWS="${NEWS}• ${TITLE}\n來源: ${SOURCE_NAME}\n連結: ${LINK}\n\n"
             done <<< "$ITEMS"
           done
           echo "news<<EOF" >> $GITHUB_OUTPUT
-          echo "$NEWS" >> $GITHUB_OUTPUT
+          echo -e "$NEWS" >> $GITHUB_OUTPUT
           echo "EOF" >> $GITHUB_OUTPUT
 
       - name: Fetch AI news with URLs
         id: ainews
         run: |
-          RSS=$(curl -s "https://news.google.com/rss/search?q=artificial+intelligence+stock+hk&hl=en-US&gl=US&ceid=US:en&tbs=qdr:d" -H "User-Agent: Mozilla/5.0")
+          RSS=$(curl -s "https://news.google.com/rss/search?q=artificial+intelligence+stock+hk+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
           AINEWS=""
           ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10)
           while IFS= read -r ITEM; do
             TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//')
             LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+')
-            PUB_DATE=$(echo "$ITEM" | grep -oP '(?<=<pubDate>)[^<]+')
             SOURCE_NAME=$(echo "$ITEM" | grep -oP '(?<=<source url="[^"]*">)[^<]+' | head -1)
             [ -z "$SOURCE_NAME" ] && SOURCE_NAME="News"
             if [[ "$TITLE" =~ (Quote|Real-time|Streaming|Stock Code|printmgr|Download|Login|Sign Up) ]]; then continue; fi
             if [ ${#TITLE} -lt 20 ]; then continue; fi
-            [ -n "$TITLE" ] && [ -n "$LINK" ] && AINEWS="${AINEWS}• ${TITLE} [時間: ${PUB_DATE}]"$'\n'"來源: ${SOURCE_NAME}"$'\n'
+            [ -n "$TITLE" ] && [ -n "$LINK" ] && AINEWS="${AINEWS}• ${TITLE}\n來源: ${SOURCE_NAME}\n連結: ${LINK}\n\n"
           done <<< "$ITEMS"
           echo "ainews<<EOF" >> $GITHUB_OUTPUT
-          echo "$AINEWS" >> $GITHUB_OUTPUT
+          echo -e "$AINEWS" >> $GITHUB_OUTPUT
           echo "EOF" >> $GITHUB_OUTPUT
 
       - name: Generate Agent AI Draft
@@ -85,33 +83,32 @@ jobs:
         run: |
           cat > /tmp/prompt.txt << 'PROMPT_EOF'
           你是一個香港女生（暖心閨蜜人設），10年金融營運經驗，現修讀法學碩士。你真心關心朋友，最怕身邊的人中伏。
-          請根據以下提供的資料，挑選 5 個最需要提醒大家注意的『數據私隱陷阱』、『合規風險』或『財經重點』。
+
+          【任務】請根據今日港股數據及新聞，挑選 5 則最重要的新聞。必須嚴格模仿以下【參考範例】的格式與語氣。
+
+          【參考範例】
+          1. 【AI股急跌，唔好見平就衝動撈底】
+          Nvidia單日跌近6%，Tesla更插水10%，連帶拖低大市。閨蜜提醒：AI概念波動好大，唔好因為『跌咗好多』就覺得抵買，先睇清楚自己承受能力。
+          🔗 新聞來源: [請填入對應的新聞連結]
+
+          【嚴格規則】
+          1. 每則新聞必須包含【】括號的標題。
+          2. 內容平舖直敘，必須包含具體數據（如跌/升百分比），最多兩句話，總字數不超過 50 字。
+          3. 結尾必須有一句「閨蜜提醒」或「投資者應留意」的客觀建議。
+          4. 必須附上對應的新聞 URL（請從提供的資料中提取，如果找不到請填「無」）。
+          5. 絕對不可以提供具體投資建議或目標價。
+
+          請以嚴格的 JSON 格式輸出：[{"point":"標題(不需包含編號)","detail":"內容(不含URL)","url":"新聞連結"}]
+          總共 5 則。
 
           【今日數據】
           ${{ steps.fetch.outputs.data }}
 
-          【財經新聞（請注意每則新聞附帶的 [時間]）】
+          【今日財經新聞】
           ${{ steps.news.outputs.news }}
 
-          【AI 新聞（請注意每則新聞附帶的 [時間]）】
+          【今日 AI 新聞】
           ${{ steps.ainews.outputs.ainews }}
-
-          【🚨 最優先過濾條件：必須是今天的新聞！🚨】
-          請嚴格檢查每則新聞的 [時間] 欄位。如果該新聞的發佈時間超過今天（以系統當前日期為準），或者看起來是舊聞，**請直接丟棄，絕對不能選用！** 如果不夠 5 則今天的新聞，就寧願只輸出 3 則，絕不可用舊聞充數！
-
-          【⚠️ 絕對合規紅線與格式要求】：
-          1. 絕對不可以提供任何「投資建議」、「目標價」或「買入/賣出」的建議。
-          2. 涉及政策或法規，只能客觀解讀，不可提供具體法律意見。
-          3. 如果今日沒有官方 AI 監管公告，直接寫「今日無官方公告」，絕不可虛構。
-          4. 🚨 絕對禁止在 point 或 detail 中包含任何網址 (URL) 或 HTML 標籤！只可輸出純文字！🚨
-          5. 字數嚴格限制：point 約 20 字內；detail 必須在 40 字以內（必須能顯示在兩行以內）。
-
-          【語氣要求】：像跟朋友講電話一樣，溫暖、貼地、帶點關心。
-
-          請用嚴格的 JSON 格式輸出：
-          [
-            {"point":"20字內重點標題", "detail":"40字內深入淺出解釋"}
-          ]
           PROMPT_EOF
 
           PAYLOAD=$(jq -n --arg model "deepseek-chat" --rawfile content /tmp/prompt.txt '{model: $model, messages: [{role: "user", content: $content}], temperature: 0.7}')
@@ -127,12 +124,12 @@ jobs:
         run: |
           DATE=$(TZ=Asia/Hong_Kong date +%Y-%m-%d)
           
-          DRAFT_TEXT=$(echo '${{ steps.ai_draft.outputs.draft_json }}' | jq -r 'to_entries | map("\(.key + 1). 【\(.value.point)】\n\(.value.detail)") | join("\n\n")')
+          DRAFT_TEXT=$(echo '${{ steps.ai_draft.outputs.draft_json }}' | jq -r 'to_entries | map("\(.key + 1). 【\(.value.point)】\n\(.value.detail)\n🔗 新聞來源: \(.value.url // "無")") | join("\n\n")')
           
           cat > /tmp/msg.txt << MSG_EOF
           📝 【IG 初稿審批 - 港股】（${DATE}）
 
-          以下是準備出 IG 的新聞：
+          以下是準備出 IG 的 5 則新聞：
 
           $DRAFT_TEXT
           
