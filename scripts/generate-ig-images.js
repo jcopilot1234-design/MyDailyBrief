@@ -2,13 +2,22 @@ const puppeteer = require('puppeteer');
 const fs = require('fs');
 const path = require('path');
 
-// 輔助函數：強制刪除字串中的任何網址及多餘空白
-function cleanText(text) {
+// 輔助函數：刪除網址，並嚴格截斷字數（確保不出現 ... ）
+function cleanText(text, maxLen) {
   if (!text) return '';
-  return text
-    .replace(/https?:\/\/[^\s]+/g, '') // 刪除所有 http/https 網址
-    .replace(/\s+/g, ' ')              // 將多個空格合併為一個
-    .trim();
+  let cleaned = text.replace(/https?:\/\/[^\s]+/g, '').replace(/🔗.*$/gm, '').trim();
+  
+  // 如果太長，切斷並補句號
+  if (cleaned.length > maxLen) {
+    let truncated = cleaned.substring(0, maxLen);
+    let lastPunctuation = Math.max(truncated.lastIndexOf('。'), truncated.lastIndexOf('，'), truncated.lastIndexOf('！'), truncated.lastIndexOf('？'));
+    if (lastPunctuation > maxLen - 10) {
+      cleaned = truncated.substring(0, lastPunctuation + 1);
+    } else {
+      cleaned = truncated + '。';
+    }
+  }
+  return cleaned;
 }
 
 async function generateImages() {
@@ -36,11 +45,11 @@ async function generateImages() {
     .replace(/\{\{DATE\}\}/g, date)
     .replace(/\{\{HEADER_TITLE\}\}/g, headerTitle);
   
-  // 🌟 替換時呼叫 cleanText 函數，保證唔會有網址漏網
   for (let i = 1; i <= 5; i++) {
     const item = newsData[i - 1] || {};
-    const cleanPoint = cleanText(item.point) || '暫無數據';
-    const cleanDetail = cleanText(item.detail) || '';
+    // 🌟 出圖時，只保留 point 和 detail，強制清洗 URL，標題限 20 字，內文限 55 字（兩句）
+    const cleanPoint = cleanText(item.point, 20) || '暫無數據';
+    const cleanDetail = cleanText(item.detail, 55) || '';
     
     html = html.replace(new RegExp(`\\{\\{POINT_${i}\\}\\}`, 'g'), cleanPoint);
     html = html.replace(new RegExp(`\\{\\{DETAIL_${i}\\}\\}`, 'g'), cleanDetail);
@@ -51,7 +60,7 @@ async function generateImages() {
     await new Promise(resolve => setTimeout(resolve, 500));
     
     await page.screenshot({ path: path.join(outputDir, 'summary.png'), type: 'png' });
-    console.log(`✅ 生成 Story 圖片成功 (已自動清理網址)`);
+    console.log(`✅ 生成 Story 圖片成功 (已清理網址並限制字數)`);
   } catch (err) {
     console.error('❌ 生成失敗：', err.message);
   }
