@@ -49,31 +49,134 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y fonts-noto-cjk
 
-      - name: Get Draft JSON
+      # 🌟 加入抓取數據步驟，確保手動觸發時也有最新數據
+      - name: Fetch Market Data & News
+        if: steps.check.outputs.publish == 'true'
+        id: fetch_data
+        run: |
+          if [ "${{ steps.check.outputs.market }}" = "us" ]; then
+            SYMBOLS="^DJI,^GSPC,^IXIC,AAPL,MSFT,NVDA,GOOGL,TSLA,META,GC=F,CL=F,HG=F,^VIX,^TNX,DXY,BTC-USD,ETH-USD"
+            SOURCES="wsj.com|bloomberg.com|reuters.com|cnbc.com|morningstar.com|marketwatch.com"
+            AI_QUERY="artificial+intelligence+stock+when:12h&hl=en-US&gl=US&ceid=US:en"
+          else
+            SYMBOLS="^HSI,^HSCE,0700.HK,9988.HK,3690.HK,1810.HK,BABA,PDD,JD,000001.SS,399001.SZ,GC=F,CL=F,HG=F"
+            SOURCES="etnet.com.hk|hkej.com|scmp.com|bloomberg.com|reuters.com|aastocks.com"
+            AI_QUERY="artificial+intelligence+stock+hk+when:12h&hl=en-US&gl=US&ceid=US:en"
+          fi
+
+          # 1. 抓取數據
+          DATA=""
+          IFS=',' read -ra SYM_ARRAY <<< "$SYMBOLS"
+          for SYM in "${SYM_ARRAY[@]}"; do
+            RESULT=$(curl -s "https://query1.finance.yahoo.com/v8/finance/chart/${SYM}?interval=1d&range=5d" -H "User-Agent: Mozilla/5.0")
+            CLOSES=$(echo "$RESULT" | jq -r '.chart.result[0].indicators.quote[0].close[]? | select(. != null)')
+            CLOSE_ARRAY=($CLOSES)
+            COUNT=${#CLOSE_ARRAY[@]}
+            NAME=$(echo "$RESULT" | jq -r '.chart.result[0].meta.symbol // "N/A"')
+            if [ "$COUNT" -ge 2 ]; then
+              CURRENT=${CLOSE_ARRAY[-1]}
+              PREVIOUS=${CLOSE_ARRAY[-2]}
+              CHANGE=$(awk "BEGIN {printf \"%.2f\", (($CURRENT - $PREVIOUS) / $PREVIOUS) * 100}")
+              DATA="${DATA}${NAME}: ${CURRENT} (${CHANGE}%)\n"
+            fi
+          done
+          echo "data<<EOF" >> $GITHUB_OUTPUT
+          echo -e "$DATA" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+
+          # 2. 抓取財經新聞
+          NEWS=""
+          IFS='|' read -ra SRC_ARRAY <<< "$SOURCES"
+          for SRC in "${SRC_ARRAY[@]}"; do
+            RSS=$(curl -s "https://news.google.com/rss/search?q=site:${SRC}+stock+market+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
+            ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -3)
+            while IFS= read -r ITEM; do
+              TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//')
+              LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+')
+              SOURCE_NAME=$(echo "$SRC" | cut -d'.' -f1 | tr '[:lower:]' '[:upper:]')
+              if [[ "$TITLE" =~ (Quote|Real-time|Streaming|Stock Code|printmgr|Download|Login|Sign Up|Subscribe) ]]; then continue; fi
+              if [ ${#TITLE} -lt 20 ]; then continue; fi
+              [ -n "$TITLE" ] && [ -n "$LINK" ] && NEWS="${NEWS}• ${TITLE}\n來源: ${SOURCE_NAME}\n連結: ${LINK}\n\n"
+            done <<< "$ITEMS"
+          done
+          echo "news<<EOF" >> $GITHUB_OUTPUT
+          echo -e "$NEWS" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+
+          # 3. 抓取 AI 新聞
+          RSS_AI=$(curl -s "https://news.google.com/rss/search?q=${AI_QUERY}" -H "User-Agent: Mozilla/5.0")
+          AINEWS=""
+          ITEMS_AI=$(echo "$RSS_AI" | grep -oP '<item>.*?</item>' | head -10)
+          while IFS= read -r ITEM; do
+            TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//')
+            LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+')
+            SOURCE_NAME=$(echo "$ITEM" | grep -oP '(?<=<source url="[^"]*">)[^<]+' | head -1)
+            [ -z "$SOURCE_NAME" ] && SOURCE_NAME="News"
+            if [[ "$TITLE" =~ (Quote|Real-time|Streaming|Stock Code|printmgr|Download|Login|Sign Up) ]]; then continue; fi
+            if [ ${#TITLE} -lt 20 ]; then continue; fi
+            [ -n "$TITLE" ] && [ -n "$LINK" ] && AINEWS="${AINEWS}• ${TITLE}\n來源: ${SOURCE_NAME}\n連結: ${LINK}\n\n"
+          done <<< "$ITEMS_AI"
+          echo "ainews<<EOF" >> $GITHUB_OUTPUT
+          echo -e "$AINEWS" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+
+      - name: Generate Draft
         if: steps.check.outputs.publish == 'true'
         id: gen_news
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
-          # 🌟 核心修正：喺任何 git 操作之前，先設定 Git 身份
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-
-          # 1. 如果 Telegram 有回覆修改稿，優先使用
           if [ -f "custom_post.txt" ]; then
             echo "📝 發現自訂修改稿，將使用你的文字！"
             node scripts/process-custom-text.js
             CUSTOM_JSON=$(cat /tmp/custom_news.json | jq -c .)
             echo "news_json=$CUSTOM_JSON" >> $GITHUB_OUTPUT
             rm custom_post.txt
+            git config user.name "github-actions"
+            git config user.email "actions@github.com"
             git rm custom_post.txt; git commit -m "Remove custom text"; git push || true
-            
-          # 2. 否則，直接讀取 Telegram 發送嘅 latest_post.json
-          elif [ -f "latest_post.json" ]; then
-            echo "📄 讀取最新初稿 (latest_post.json)..."
-            CUSTOM_JSON=$(cat latest_post.json | jq -c .)
-            echo "news_json=$CUSTOM_JSON" >> $GITHUB_OUTPUT
           else
-            echo "❌ 找不到任何初稿"
-            exit 1
+            echo "🤖 使用 AI 生成專屬初稿..."
+            MARKET="${{ steps.check.outputs.market }}"
+            if [ "$MARKET" = "us" ]; then MARKET_NAME="美股"; else MARKET_NAME="港股"; fi
+
+            cat > /tmp/prompt.txt << 'PROMPT_EOF'
+            你是一個香港女生（暖心閨蜜人設），10年金融營運經驗，現修讀法學碩士。你真心關心朋友，最怕身邊的人中伏。
+
+            【任務】請根據今日市場數據及新聞，挑選 5 則最重要的新聞。必須嚴格模仿以下【參考範例】的格式與語氣。
+
+            【參考範例】
+            1. 【AI股急跌，唔好見平就衝動撈底】
+            Nvidia單日跌近6%，Tesla更插水10%，連帶拖低大市。閨蜜提醒：AI概念波動好大，唔好因為『跌咗好多』就覺得抵買，先睇清楚自己承受能力。
+            🔗 新聞來源: [請填入對應的新聞連結]
+
+            【嚴格規則】
+            1. 每則新聞必須包含【】括號的標題。
+            2. 內容平舖直敘，必須包含具體數據（如跌/升百分比），最多兩句話，總字數不超過 50 字。
+            3. 結尾必須有一句「閨蜜提醒」或「投資者應留意」的客觀建議。
+            4. 必須附上對應的新聞 URL（請從提供的資料中提取，如果找不到請填「無」）。
+            5. 絕對不可以提供具體投資建議或目標價。
+
+            請以嚴格的 JSON 格式輸出：[{"point":"標題(不需包含編號)","detail":"內容(不含URL)","url":"新聞連結"}]
+            總共 5 則。
+
+            【今日數據】
+            ${{ steps.fetch_data.outputs.data }}
+
+            【今日財經新聞】
+            ${{ steps.fetch_data.outputs.news }}
+
+            【今日 AI 新聞】
+            ${{ steps.fetch_data.outputs.ainews }}
+            PROMPT_EOF
+
+            PAYLOAD=$(jq -n --arg model "deepseek-chat" --rawfile content /tmp/prompt.txt '{model: $model, messages: [{role: "user", content: $content}], temperature: 0.7}')
+            RESPONSE=$(curl -s -X POST "https://api.deepseek.com/v1/chat/completions" -H "Authorization: Bearer ${DEEPSEEK_API_KEY}" -H "Content-Type: application/json" -d "$PAYLOAD")
+            SUMMARY=$(echo "$RESPONSE" | jq -r '.choices[0].message.content')
+            CLEAN_JSON=$(echo "$SUMMARY" | sed -n '/\[/,/\]/p')
+            
+            CLEAN_JSON_ONE_LINE=$(echo "$CLEAN_JSON" | jq -c .)
+            echo "news_json=$CLEAN_JSON_ONE_LINE" >> $GITHUB_OUTPUT
           fi
 
       - name: Generate Story Image
@@ -93,7 +196,7 @@ jobs:
           curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendDocument" \
             -F "chat_id=${{ secrets.TELEGRAM_CHAT_ID }}" \
             -F "document=@ig-output/summary.png" \
-            -F "caption=📱 你的 5 則新聞高清 Story 圖片已準備好！"
+            -F "caption=📱 你的 5 則新聞高清 Story 圖片已準備好！(已過濾網址)"
           echo "✅ 已發送！"
 
       - name: Reset approval status
