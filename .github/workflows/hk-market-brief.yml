@@ -42,14 +42,22 @@ jobs:
           IFS='|' read -ra SRC_ARRAY <<< "$SOURCES"
           for SRC in "${SRC_ARRAY[@]}"; do
             RSS=$(curl -s "https://news.google.com/rss/search?q=site:${SRC}+stock+market+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
-            ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10)
+            # 🌟 加入 || true 防止 grep 找不到東西時崩潰
+            ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10 || true)
             while IFS= read -r ITEM; do
-              TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//')
-              LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+')
+              TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//' || true)
+              LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+' || true)
               SOURCE_NAME=$(echo "$SRC" | cut -d'.' -f1 | tr '[:lower:]' '[:upper:]')
+              
+              # 如果抓不到標題或連結，直接跳過
+              if [ -z "$TITLE" ] || [ -z "$LINK" ]; then
+                continue
+              fi
+
               if [[ "$TITLE" =~ (Quote|Real-time|Streaming|Stock Code|printmgr|Download|Login|Sign Up|Subscribe|Home Page|Site Map|Cookie|Privacy) ]]; then continue; fi
               if [ ${#TITLE} -lt 20 ]; then continue; fi
               if [[ "$TITLE" =~ ^[0-9]+$ ]] || [[ "$TITLE" =~ ^[A-Z0-9]+$ ]]; then continue; fi
+              
               [ -n "$TITLE" ] && [ -n "$LINK" ] && NEWS="${NEWS}• ${TITLE}\n來源: ${SOURCE_NAME}\n連結: ${LINK}\n\n"
             done <<< "$ITEMS"
           done
@@ -62,12 +70,15 @@ jobs:
         run: |
           RSS=$(curl -s "https://news.google.com/rss/search?q=artificial+intelligence+stock+hk+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
           AINEWS=""
-          ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10)
+          ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10 || true)
           while IFS= read -r ITEM; do
-            TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//')
-            LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+')
-            SOURCE_NAME=$(echo "$ITEM" | grep -oP '(?<=<source url="[^"]*">)[^<]+' | head -1)
-            [ -z "$SOURCE_NAME" ] && SOURCE_NAME="News"
+            TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//' || true)
+            LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+' || true)
+            SOURCE_NAME=$(echo "$ITEM" | grep -oP '(?<=<source url="[^"]*">)[^<]+' | head -1 || true)
+            
+            if [ -z "$SOURCE_NAME" ]; then SOURCE_NAME="News"; fi
+            if [ -z "$TITLE" ] || [ -z "$LINK" ]; then continue; fi
+            
             if [[ "$TITLE" =~ (Quote|Real-time|Streaming|Stock Code|printmgr|Download|Login|Sign Up) ]]; then continue; fi
             if [ ${#TITLE} -lt 20 ]; then continue; fi
             [ -n "$TITLE" ] && [ -n "$LINK" ] && AINEWS="${AINEWS}• ${TITLE}\n來源: ${SOURCE_NAME}\n連結: ${LINK}\n\n"
