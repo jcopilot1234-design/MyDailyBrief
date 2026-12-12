@@ -1,150 +1,59 @@
-name: US Market Brief (8AM HKT)
+name: US Market Brief (07:30 HKT Mon-Fri)
 
 on:
   schedule:
-    - cron: '0 0 * * 1-5'
+    # 07:30 HKT Mon-Fri = 23:30 UTC Sun-Thu
+    - cron: '30 23 * * 0-4'
   workflow_dispatch:
 
+env:
+  TZ: 'Asia/Hong_Kong'
+  MARKET: 'US'
+  LOOKBACK_HOURS: '12'
+  MAX_ITEMS: '5'
+  OUTPUT_LANG: 'zh-HK'
+
 jobs:
-  send-us-brief:
+  generate-us-brief:
     runs-on: ubuntu-latest
     steps:
-      - name: Fetch US market data
-        id: fetch
-        run: |
-          SYMBOLS="^DJI,^GSPC,^IXIC,AAPL,MSFT,NVDA,GOOGL,TSLA,META,GC=F,CL=F,HG=F,^VIX,^TNX,DXY,BTC-USD,ETH-USD"
-          DATA=""
-          IFS=',' read -ra SYM_ARRAY <<< "$SYMBOLS"
-          for SYM in "${SYM_ARRAY[@]}"; do
-            RESULT=$(curl -s "https://query1.finance.yahoo.com/v8/finance/chart/${SYM}?interval=1d&range=5d" -H "User-Agent: Mozilla/5.0")
-            CLOSES=$(echo "$RESULT" | jq -r '.chart.result[0].indicators.quote[0].close[]? | select(. != null)')
-            CLOSE_ARRAY=($CLOSES)
-            COUNT=${#CLOSE_ARRAY[@]}
-            NAME=$(echo "$RESULT" | jq -r '.chart.result[0].meta.symbol // "N/A"')
-            if [ "$COUNT" -ge 2 ]; then
-              CURRENT=${CLOSE_ARRAY[-1]}
-              PREVIOUS=${CLOSE_ARRAY[-2]}
-              CHANGE=$(awk "BEGIN {printf \"%.2f\", (($CURRENT - $PREVIOUS) / $PREVIOUS) * 100}")
-              DATA="${DATA}${NAME}: ${CURRENT} (${CHANGE}%)\n"
-            else
-              DATA="${DATA}${NAME}: N/A\n"
-            fi
-          done
-          echo "data<<EOF" >> $GITHUB_OUTPUT
-          echo -e "$DATA" >> $GITHUB_OUTPUT
-          echo "EOF" >> $GITHUB_OUTPUT
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Fetch financial news with URLs
-        id: news
+      - name: Enforce HKT Mon-Fri Only (No Weekends)
         run: |
-          SOURCES="wsj.com|bloomberg.com|reuters.com|cnbc.com|morningstar.com|marketwatch.com"
-          NEWS=""
-          IFS='|' read -ra SRC_ARRAY <<< "$SOURCES"
-          for SRC in "${SRC_ARRAY[@]}"; do
-            RSS=$(curl -s "https://news.google.com/rss/search?q=site:${SRC}+stock+market+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
-            ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10 || true)
-            while IFS= read -r ITEM; do
-              TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//' || true)
-              LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+' || true)
-              SOURCE_NAME=$(echo "$SRC" | cut -d'.' -f1 | tr '[:lower:]' '[:upper:]')
-              
-              if [ -z "$TITLE" ] || [ -z "$LINK" ]; then continue; fi
-              if [[ "$TITLE" =~ (Quote|Real-time|Streaming|Stock Code|printmgr|Download|Login|Sign Up|Subscribe) ]]; then continue; fi
-              if [ ${#TITLE} -lt 20 ]; then continue; fi
-              
-              [ -n "$TITLE" ] && [ -n "$LINK" ] && NEWS="${NEWS}• ${TITLE}\n來源: ${SOURCE_NAME}\n連結: ${LINK}\n\n"
-            done <<< "$ITEMS"
-          done
-          echo "news<<EOF" >> $GITHUB_OUTPUT
-          echo -e "$NEWS" >> $GITHUB_OUTPUT
-          echo "EOF" >> $GITHUB_OUTPUT
+          DOW=$(date +%u)
+          if [ "$DOW" -gt 5 ]; then
+            echo "HKT Weekend (day $DOW) — skipping."
+            exit 0
+          fi
 
-      - name: Fetch AI news with URLs
-        id: ainews
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
         run: |
-          RSS=$(curl -s "https://news.google.com/rss/search?q=artificial+intelligence+stock+when:12h&hl=en-US&gl=US&ceid=US:en" -H "User-Agent: Mozilla/5.0")
-          AINEWS=""
-          ITEMS=$(echo "$RSS" | grep -oP '<item>.*?</item>' | head -10 || true)
-          while IFS= read -r ITEM; do
-            TITLE=$(echo "$ITEM" | grep -oP '(?<=<title>)[^<]+' | sed 's/ - .*//' || true)
-            LINK=$(echo "$ITEM" | grep -oP '(?<=<link>)[^<]+' || true)
-            SOURCE_NAME=$(echo "$ITEM" | grep -oP '(?<=<source url="[^"]*">)[^<]+' | head -1 || true)
-            
-            if [ -z "$SOURCE_NAME" ]; then SOURCE_NAME="News"; fi
-            if [ -z "$TITLE" ] || [ -z "$LINK" ]; then continue; fi
-            
-            if [[ "$TITLE" =~ (Quote|Real-time|Streaming|Stock Code|printmgr|Download|Login|Sign Up) ]]; then continue; fi
-            if [ ${#TITLE} -lt 20 ]; then continue; fi
-            [ -n "$TITLE" ] && [ -n "$LINK" ] && AINEWS="${AINEWS}• ${TITLE}\n來源: ${SOURCE_NAME}\n連結: ${LINK}\n\n"
-          done <<< "$ITEMS"
-          echo "ainews<<EOF" >> $GITHUB_OUTPUT
-          echo -e "$AINEWS" >> $GITHUB_OUTPUT
-          echo "EOF" >> $GITHUB_OUTPUT
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          pip install opencc-python-reimplemented
 
-      - name: Generate Agent AI Draft
-        id: ai_draft
+      - name: Fetch Last 12h US News & Send to Telegram for Approval
         env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SYSTEM_RULES: |
+            你必須嚴格遵守以下規則：
+            1. 永遠只使用「繁體中文」（香港常用財經用語），嚴禁出現任何簡體字。
+            2. 只篩選過去 12 小時內發布的重要美股財經新聞，最多 5 則。
+            3. 嚴禁編造新聞、數字或來源；若不足 5 則，有多少則出多少則。
+            4. 嚴禁輸出「等待資料」、「待補充」、「暫無資料」等字眼。
         run: |
-          cat > /tmp/prompt.txt << 'PROMPT_EOF'
-          你是一個香港女生（暖心閨蜜人設），10年金融營運經驗，現修讀法學碩士。你真心關心朋友，最怕身邊的人中伏。
-
-          【任務】請根據今日美股數據及新聞，挑選 5 則最重要的新聞。必須嚴格模仿以下【參考範例】的格式與語氣。
-
-          【參考範例】
-          1. 【AI股急跌，唔好見平就衝動撈底】
-          Nvidia單日跌近6%，Tesla更插水10%，連帶拖低大市。閨蜜提醒：AI概念波動好大，唔好因為『跌咗好多』就覺得抵買，先睇清楚自己承受能力。
-          🔗 新聞來源: [請填入對應的新聞連結]
-
-          【嚴格規則】
-          1. 每則新聞必須包含【】括號的標題。
-          2. 內容平舖直敘，必須包含具體數據（如跌/升百分比），最多兩句話，總字數不超過 50 字。
-          3. 結尾必須有一句「閨蜜提醒」或「投資者應留意」的客觀建議。
-          4. 必須附上對應的新聞 URL（請從提供的資料中提取，如果找不到請填「無」）。
-          5. 絕對不可以提供具體投資建議或目標價。
-
-          請以嚴格的 JSON 格式輸出：[{"point":"標題(不需包含編號)","detail":"內容(不含URL)","url":"新聞連結"}]
-          總共 5 則。
-
-          【今日數據】
-          ${{ steps.fetch.outputs.data }}
-
-          【今日財經新聞】
-          ${{ steps.news.outputs.news }}
-
-          【今日 AI 新聞】
-          ${{ steps.ainews.outputs.ainews }}
-          PROMPT_EOF
-
-          PAYLOAD=$(jq -n --arg model "deepseek-chat" --rawfile content /tmp/prompt.txt '{model: $model, messages: [{role: "user", content: $content}], temperature: 0.7}')
-          RESPONSE=$(curl -s -X POST "https://api.deepseek.com/v1/chat/completions" -H "Authorization: Bearer ${DEEPSEEK_API_KEY}" -H "Content-Type: application/json" -d "$PAYLOAD")
-          SUMMARY=$(echo "$RESPONSE" | jq -r '.choices[0].message.content')
-          CLEAN_JSON=$(echo "$SUMMARY" | sed -n '/\[/,/\]/p')
-          
-          echo "draft_json<<EOF" >> $GITHUB_OUTPUT
-          echo "$CLEAN_JSON" >> $GITHUB_OUTPUT
-          echo "EOF" >> $GITHUB_OUTPUT
-
-      - name: Send Draft to Telegram
-        run: |
-          DATE=$(TZ=Asia/Hong_Kong date +%Y-%m-%d)
-          
-          DRAFT_TEXT=$(echo '${{ steps.ai_draft.outputs.draft_json }}' | jq -r 'to_entries | map("\(.key + 1). 【\(.value.point)】\n\(.value.detail)\n🔗 新聞來源: \(.value.url // "無")") | join("\n\n")')
-          
-          cat > /tmp/msg.txt << MSG_EOF
-          📝 【IG 初稿審批 - 美股】（${DATE}）
-
-          以下是準備出 IG 的 5 則新聞：
-
-          $DRAFT_TEXT
-          
-          ---
-          👉 如滿意，請回覆「OK」。
-          👉 如不滿意，請回覆修改意見。
-          👉 如想自己寫，請直接回覆 1. 到 5. 的內容。
-          MSG_EOF
-          
-          curl -s -X POST "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/sendMessage" \
-            --data-urlencode "chat_id=${{ secrets.TELEGRAM_CHAT_ID }}" \
-            --data-urlencode "disable_web_page_preview=true" \
-            --data-urlencode "text@/tmp/msg.txt"
+          python scripts/generate_brief.py \
+            --market us \
+            --hours 12 \
+            --max-items 5 \
+            --lang zh-HK
