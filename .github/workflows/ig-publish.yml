@@ -23,9 +23,9 @@ jobs:
         run: |
           US_APPROVED=$(jq -r '.us_approved' ig-status.json)
           HK_APPROVED=$(jq -r '.hk_approved' ig-status.json)
-          
+
           INPUT_MARKET="${{ github.event.inputs.market }}"
-          
+
           if [ "$INPUT_MARKET" = "us" ] || [ "$US_APPROVED" = "true" ]; then
             echo "publish=true" >> $GITHUB_OUTPUT
             echo "market=us" >> $GITHUB_OUTPUT
@@ -45,49 +45,38 @@ jobs:
       - name: Install dependencies
         if: steps.check.outputs.publish == 'true'
         run: |
-          npm install puppeteer
+          npm install puppeteer opencc-js
           sudo apt-get update
           sudo apt-get install -y fonts-noto-cjk
 
-      - name: Generate Draft (Custom or AI)
+      - name: Load Approved Content (No AI Rewrite)
         if: steps.check.outputs.publish == 'true'
         id: gen_news
-        env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
-          # 🌟 第一步：檢查有沒有 custom_post.txt
           if [ -f "custom_post.txt" ]; then
-            echo "📝 發現自訂修改稿，跳過抓取數據與 AI 生成，直接使用你的文字！"
-            
+            echo "📝 使用 custom_post.txt 審批／重寫內容，不經 AI 重新改寫"
             node scripts/process-custom-text.js
             CUSTOM_JSON=$(cat /tmp/custom_news.json | jq -c .)
             echo "news_json=$CUSTOM_JSON" >> $GITHUB_OUTPUT
-            
-            # 用完即刪
-            rm custom_post.txt
+
+            rm -f custom_post.txt
             git config user.name "github-actions"
             git config user.email "actions@github.com"
-            git rm custom_post.txt
+            git rm -f custom_post.txt || true
             git commit -m "Remove custom text after use" || echo "No changes"
             git push
-            
           else
-            echo "🤖 沒有自訂稿，使用 AI 生成初稿..."
+            echo "📌 讀取已審批稿件，不重新呼叫 AI 生成新內容"
             MARKET="${{ steps.check.outputs.market }}"
-            
-            if [ "$MARKET" = "us" ]; then
-              PROMPT="請生成5則美股新聞的JSON。格式：[{\"point\":\"標題\",\"detail\":\"解釋\"}]。要求：平舖直敘，包含數據，最多兩句，總結一句閨蜜提醒。"
+            APPROVED_FILE="approved_${MARKET}.json"
+
+            if [ -f "$APPROVED_FILE" ]; then
+              APPROVED_JSON=$(jq -c '.' "$APPROVED_FILE")
+              echo "news_json=$APPROVED_JSON" >> $GITHUB_OUTPUT
             else
-              PROMPT="請生成5則港股新聞的JSON。格式：[{\"point\":\"標題\",\"detail\":\"解釋\"}]。要求：平舖直敘，包含數據，最多兩句，總結一句閨蜜提醒。"
+              echo "[]" > /tmp/empty_news.json
+              echo "news_json=[]" >> $GITHUB_OUTPUT
             fi
-            
-            PAYLOAD=$(jq -n --arg model "deepseek-chat" --arg content "$PROMPT" '{model: $model, messages: [{role: "user", content: $content}], temperature: 0.7}')
-            RESPONSE=$(curl -s -X POST "https://api.deepseek.com/v1/chat/completions" -H "Authorization: Bearer ${DEEPSEEK_API_KEY}" -H "Content-Type: application/json" -d "$PAYLOAD")
-            SUMMARY=$(echo "$RESPONSE" | jq -r '.choices[0].message.content')
-            CLEAN_JSON=$(echo "$SUMMARY" | sed -n '/\[/,/\]/p')
-            
-            CLEAN_JSON_ONE_LINE=$(echo "$CLEAN_JSON" | jq -c .)
-            echo "news_json=$CLEAN_JSON_ONE_LINE" >> $GITHUB_OUTPUT
           fi
 
       - name: Generate Story Image
@@ -95,6 +84,7 @@ jobs:
         env:
           NEWS_DATA: ${{ steps.gen_news.outputs.news_json }}
           HEADER_TITLE: ${{ steps.check.outputs.market == 'us' && '今日AI財經快報 - 美股' || '今日AI財經快報 - 港股' }}
+          MARKET_LABEL: ${{ steps.check.outputs.market == 'us' && 'US MARKET' || 'HK MARKET' }}
         run: |
           node scripts/generate-ig-images.js
 
@@ -102,12 +92,14 @@ jobs:
         if: steps.check.outputs.publish == 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          echo "📤 正在將高清 Story 圖片以文件形式發送到 Telegram..."
+          COUNT=$(echo "${{ steps.gen_news.outputs.news_json }}" | jq 'length')
+          echo "📤 發送高清 Story 圖片（共 ${COUNT} 則新聞）到 Telegram..."
           curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendDocument" \
-            -F "chat_id=${{ secrets.TELEGRAM_CHAT_ID }}" \
+            -F "chat_id=${TELEGRAM_CHAT_ID}" \
             -F "document=@ig-output/summary.png" \
-            -F "caption=📱 你的 5 則新聞高清 Story 圖片已準備好！"
+            -F "caption=📱 你的 ${COUNT} 則已審批新聞高清 Story 圖片已準備好（繁體中文）！"
           echo "✅ 已發送！"
 
       - name: Reset approval status
@@ -119,3 +111,142 @@ jobs:
           git add ig-status.json
           git commit -m "Reset approval status" || echo "No changes"
           git push origin main
+```[cite: 10]
+
+---
+
+### 2. `scripts/generate-ig-images.js`（完整版）
+
+```javascript
+const puppeteer = require('puppeteer');
+const fs = require('fs');
+const path = require('path');
+const OpenCC = require('opencc-js');
+
+const converter = OpenCC.Converter({ from: 'cn', to: 'hk' });
+const FORBIDDEN_PHRASES = ['等待資料', '待補充', '暫無資料', '暫無新聞', '暫無數據'];
+
+function toTraditionalHK(text) {
+  if (!text) return '';
+  let converted = converter(String(text));
+  for (const phrase of FORBIDDEN_PHRASES) {
+    converted = converted.split(phrase).join('');
+  }
+  return converted.replace(/https?:\/\/[^\s]+/g, '').replace(/🔗.*$/gm, '').trim();
+}
+
+function escapeHtml(text) {
+  return String(text || '')
+    .replace(/&/g, '&')
+    .replace(/</g, '<')
+    .replace(/>/g, '>')
+    .replace(/"/g, '"');
+}
+
+function normalizeItems(rawData) {
+  if (!Array.isArray(rawData)) return [];
+  const items = [];
+
+  for (const entry of rawData) {
+    if (items.length >= 5) break;
+
+    if (typeof entry === 'string') {
+      const point = toTraditionalHK(entry);
+      if (point) items.push({ point, detail: '' });
+      continue;
+    }
+
+    if (entry && typeof entry === 'object') {
+      const point = toTraditionalHK(entry.point || entry.title || entry.headline || '');
+      const detail = toTraditionalHK(entry.detail || entry.summary || entry.body || '');
+      if (point || detail) {
+        items.push({ point: point || detail, detail: point ? detail : '' });
+      }
+    }
+  }
+
+  return items;
+}
+
+function buildNewsHtml(items) {
+  if (!items.length) return '';
+  return items
+    .map((item, idx) => {
+      const num = idx + 1;
+      const pointHtml = escapeHtml(item.point);
+      const detailHtml = item.detail
+        ? `<div class="detail">${escapeHtml(item.detail)}</div>`
+        : '';
+      return `
+        <div class="news-item">
+          <div class="number">${num}</div>
+          <div class="content">
+            <div class="headline">${pointHtml}</div>
+            ${detailHtml}
+          </div>
+        </div>
+      `;
+    })
+    .join('\n');
+}
+
+async function generateImages() {
+  let parsed = [];
+  try {
+    parsed = JSON.parse(process.env.NEWS_DATA || '[]');
+  } catch (e) {
+    parsed = [];
+  }
+
+  const items = normalizeItems(parsed);
+  if (items.length === 0) {
+    throw new Error('沒有有效新聞項目，已中止出圖（不會輸出等待資料或空白佔位）。');
+  }
+
+  const headerTitle = toTraditionalHK(process.env.HEADER_TITLE || '今日市場焦點速覽');
+  const marketLabel = toTraditionalHK(process.env.MARKET_LABEL || 'MARKET BRIEF');
+  const dateStr = new Date().toLocaleDateString('zh-HK', {
+    timeZone: 'Asia/Hong_Kong',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  });
+
+  const outputDir = path.join(__dirname, '..', 'ig-output');
+  if (!fs.existsSync(outputDir)) {
+    fs.mkdirSync(outputDir, { recursive: true });
+  }
+
+  const templatePath = path.join(__dirname, '..', 'ig-template.html');
+  const template = fs.readFileSync(templatePath, 'utf-8');
+  const newsListHtml = buildNewsHtml(items);
+
+  const html = template
+    .replace(/\{\{DATE\}\}/g, escapeHtml(dateStr))
+    .replace(/\{\{LABEL\}\}/g, escapeHtml(marketLabel))
+    .replace(/\{\{HEADER_TITLE\}\}/g, escapeHtml(headerTitle))
+    .replace(/\{\{NEWS_ITEMS\}\}/g, newsListHtml);
+
+  const browser = await puppeteer.launch({
+    headless: 'new',
+    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
+  });
+
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 2 });
+    await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await new Promise((resolve) => setTimeout(resolve, 400));
+
+    const outFile = path.join(outputDir, 'summary.png');
+    await page.screenshot({ path: outFile, type: 'png', fullPage: true });
+    console.log(`✅ 已生成 ${items.length} 則新聞高清圖片（繁體中文）：${outFile}`);
+  } finally {
+    await browser.close();
+  }
+}
+
+generateImages().catch((err) => {
+  console.error('❌ 出圖失敗：', err.message);
+  process.exit(1);
+});
