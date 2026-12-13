@@ -6,7 +6,7 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     width: 1080px;
-    height: 1350px;
+    min-height: 1350px;
     font-family: 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
     background: linear-gradient(135deg, #0a1628 0%, #1a2a4a 50%, #0d1f3c 100%);
     color: #ffffff;
@@ -15,7 +15,8 @@
   }
   .bg-grid {
     position: absolute; top: 0; left: 0; right: 0; bottom: 0;
-    background-image: linear-gradient(rgba(100, 150, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(100, 150, 255, 0.05) 1px, transparent 1px);
+    background-image: linear-gradient(rgba(100, 150, 255, 0.05) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(100, 150, 255, 0.05) 1px, transparent 1px);
     background-size: 60px 60px;
   }
   .glow-top {
@@ -25,68 +26,93 @@
   }
   .container {
     position: relative; z-index: 10;
-    padding: 70px 60px; height: 100%;
+    padding: 70px 60px;
     display: flex; flex-direction: column;
   }
   .top-row {
-    display: flex; justify-content: space-between; align-items: center; margin-bottom: 50px;
+    display: flex; justify-content: space-between; align-items: center; margin-bottom: 44px;
   }
   .label {
-    padding: 12px 28px; background: rgba(255, 200, 80, 0.15); border: 2px solid rgba(255, 200, 80, 0.6); border-radius: 30px;
-    font-size: 28px; font-weight: 600; color: #ffc850; letter-spacing: 2px;
+    padding: 12px 28px;
+    background: rgba(255, 200, 80, 0.15);
+    border: 2px solid rgba(255, 200, 80, 0.6);
+    border-radius: 30px;
+    font-size: 26px; font-weight: 600; color: #ffc850; letter-spacing: 2px;
   }
   .brand { font-size: 30px; font-weight: 700; text-align: right; }
   .brand-sub { font-size: 20px; color: #8899bb; margin-top: 4px; letter-spacing: 3px; }
-  
-  .main-title { font-size: 72px; font-weight: 900; color: #ffffff; margin-bottom: 60px; line-height: 1.1; }
-  
+
+  .main-title {
+    font-size: 64px; font-weight: 900; color: #ffffff;
+    margin-bottom: 48px; line-height: 1.15;
+  }
+
   .news-list {
-    display: flex; flex-direction: column; gap: 40px; flex-grow: 1;
+    display: flex; flex-direction: column; gap: 28px;
   }
   .news-item {
-    display: flex; align-items: flex-start; gap: 25px;
-    background: rgba(255, 255, 255, 0.05); padding: 35px 30px; border-radius: 15px; border-left: 8px solid #ffc850;
+    display: flex; align-items: flex-start; gap: 24px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 28px 30px;
+    border-radius: 16px;
+    border-left: 8px solid #ffc850;
   }
   .number {
-    font-size: 64px; font-weight: 900; color: #ffc850; line-height: 0.9;
+    font-size: 52px; font-weight: 900; color: #ffc850; line-height: 1;
+    min-width: 44px;
+  }
+  .content {
+    display: flex; flex-direction: column; gap: 8px; flex: 1;
   }
   .headline {
-    font-size: 48px; font-weight: 700; color: #ffffff; line-height: 1.3;
+    font-size: 38px; font-weight: 700; color: #ffffff; line-height: 1.3;
   }
-  
+  .detail {
+    font-size: 26px; font-weight: 400; color: #d5dfef; line-height: 1.45;
+  }
+
   .footer {
     display: flex; justify-content: space-between; align-items: center;
-    padding-top: 30px; border-top: 1px solid rgba(100, 150, 255, 0.2); font-size: 24px; color: #8899bb;
+    margin-top: 44px; padding-top: 28px;
+    border-top: 1px solid rgba(100, 150, 255, 0.2);
+    font-size: 24px; color: #8899bb;
   }
 </style>
 </head>
 <body>
   <div class="bg-grid"></div>
   <div class="glow-top"></div>
-  
+
   <div class="container">
     <div class="top-row">
       <div class="label">{{LABEL}}</div>
       <div>
-        <div class="brand">AI 日報</div>
-        <div class="brand-sub">DAILY BRIEF</div>
+        <div class="brand">財經快報</div>
+        <div class="brand-sub">MARKET BRIEF</div>
       </div>
     </div>
-    
-    <div class="main-title">今日市場焦點速覽</div>
-    
+
+    <div class="main-title">{{HEADER_TITLE}}</div>
+
     <div class="news-list">
-      <div class="news-item"><div class="number">1</div><div class="headline">{{POINT_1}}</div></div>
-      <div class="news-item"><div class="number">2</div><div class="headline">{{POINT_2}}</div></div>
-      <div class="news-item"><div class="number">3</div><div class="headline">{{POINT_3}}</div></div>
-      <div class="news-item"><div class="number">4</div><div class="headline">{{POINT_4}}</div></div>
-      <div class="news-item"><div class="number">5</div><div class="headline">{{POINT_5}}</div></div>
+      {{NEWS_ITEMS}}
     </div>
-    
+
     <div class="footer">
-      <div>來源：各大財經媒體</div>
+      <div>已按審批內容生成</div>
       <div>{{DATE}}</div>
     </div>
   </div>
 </body>
 </html>
+```[cite: 12]
+
+---
+
+### 兩面檢視
+
+* **好處**：出圖前直接做 `opencc-js` 簡轉繁（`cn` $\rightarrow$ `hk`），而且按你實際提供嘅則數動態產生 `.news-item` 卡片（得 4 則就只出 4 格，唔會再出現 `'暫無數據'` 或 `'等待資料'`），同時唔會喺出圖階段再叫 AI 改寫你已批核嘅文字[cite: 10, 11, 12]。
+* **留意位**：你原本 `ig-publish.yml` 喺 `else` 分支會直接 call DeepSeek 生成初稿[cite: 10]；而家改做優先讀 `approved_us.json` / `approved_hk.json`（若未有則出 `[]` 並中止出圖，避免未經你審批就亂出街）。如果你嘅 Telegram 審批流程係將批核內容寫入其他檔名（例如 `scripts/process-custom-text.js` 輸出嘅檔案），只要保持輸出係 JSON 陣列或 `custom_post.txt` 即可無縫接軌[cite: 10]。
+
+**評估信心度：高 (95%)**  
+*說明：已直接基於你貼出的 `ig-publish.yml`、`scripts/generate-ig-images.js` 與 `ig-template.html` 重寫完整版本，未見 `scripts/process-custom-text.js` 細節故保留其呼叫介面。*
