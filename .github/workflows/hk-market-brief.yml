@@ -2,29 +2,26 @@ name: HK Market Brief (17:00 HKT Mon-Fri)
 
 on:
   schedule:
-    # 17:00 HKT Mon-Fri = 09:00 UTC Mon-Fri
+    # 09:00 UTC = 17:00 HKT (Monday to Friday only)
     - cron: '0 9 * * 1-5'
   workflow_dispatch:
 
-env:
-  TZ: 'Asia/Hong_Kong'
-  MARKET: 'HK'
-  LOOKBACK_HOURS: '12'
-  MAX_ITEMS: '5'
-  OUTPUT_LANG: 'zh-HK'
+permissions:
+  contents: write
 
 jobs:
   generate-hk-brief:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Enforce HKT Mon-Fri Only (No Weekends)
         run: |
-          DOW=$(date +%u)
-          if [ "$DOW" -gt 5 ]; then
-            echo "HKT Weekend (day $DOW) — skipping."
+          DAY=$(TZ='Asia/Hong_Kong' date +%u)
+          if [ "$DAY" -gt 5 ]; then
+            echo "Weekend in HKT ($DAY). Skipping."
             exit 0
           fi
 
@@ -33,27 +30,18 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install dependencies
-        run: |
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-          pip install opencc-python-reimplemented
-
       - name: Fetch Last 12h HK News & Send to Telegram for Approval
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MARKET: HK
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SYSTEM_RULES: |
-            你必須嚴格遵守以下規則：
-            1. 永遠只使用「繁體中文」（香港常用財經用語），嚴禁出現任何簡體字。
-            2. 只篩選過去 12 小時內發布的重要港股財經新聞，最多 5 則。
-            3. 嚴禁編造新聞、數字或來源；若不足 5 則，有多少則出多少則。
-            4. 嚴禁輸出「等待資料」、「待補充」、「暫無資料」等字眼。
+        run: python scripts/generate_brief.py
+
+      - name: Save Draft to Repository
         run: |
-          python scripts/generate_brief.py \
-            --market hk \
-            --hours 12 \
-            --max-items 5 \
-            --lang zh-HK
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add latest_post.json
+          git diff --staged --quiet || git commit -m "Update latest HK brief draft"
+          git push
