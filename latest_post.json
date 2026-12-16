@@ -1,6 +1,78 @@
 {
   "market": "US",
-  "generated_at_hkt": "2026-12-16 09:08:43 HKT",
+  "generated_at_hkt": "2026-12-16 09:12:50 HKT",
   "status": "pending_approval",
-  "text": "【美股市場快訊｜過去12小時】\n\n• 道指與納指全數回吐2026年以來的升幅，標普500指數早段上升後走勢逆轉，收市顯著下跌。\n• 大型科技股表現不穩，能源股拖累大市，華爾街股市再度下跌。\n• 銀行股受壓；甲骨文業績公布後股價急升，惟未能扭轉大市跌勢。\n• 市場對聯儲局加息的預期升溫，亞洲股市開市料將下跌。\n• 輝瑞發布2027年指引低於華爾街預期，股價下跌。"
+  "candidates": [
+    {
+      "index": 1,
+      "summary": "美股收市顯著下跌，道指與納指抹去年內升幅，銀行股受壓，甲骨文公布業績後股價急升。",
+      "source": "MarketWatch",
+      "published_hkt": "2026-12-16 06:53 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUZHdkpvbnpxM3Y2ZXRhZHFUcXpaV2ZQSUt1Zk0tLTc2ZlNBZS1vcGtVeEcxaFV2b1QyM0syQ0V4Q3hQU2tMRnlCM2R6eGN6ZjFkekNJcVBMMmpUM1FsNEF1ZE01aEhhZGdCTTh6ajloQ2JocGpEUENtZDNST19xeklZaXkxTzhSQlRmUmtzUmRkMVZSbzFNa2k5TDdLTnpWOFp5X2s2UnJfZw?oc=5"
+    },
+    {
+      "index": 2,
+      "summary": "受科技股及通脹憂慮拖累，道指與納指雙雙抹去2026年以來的全部升幅。",
+      "source": "WSJ",
+      "published_hkt": "2026-12-16 05:47 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVB2dGJMVzNrdUpJeC1FWEJBMmN0S3FMbUZTcC1FWUl5aS12UUFuSWxuUGhaME13TVNvTm9FRUJ1bVRRQlF2WjNQYjJmYTNEQjJpeUhPc2ZxNmpnbnlEMG9HWk1OdjA4VUdJbWowWUdCcmxaQnZvMGJOQUdrMDJkeGdMX2l4OEJEWWZCUjVPQTJrYnhNaUdueVVrSjk0RFgxWWc?oc=5"
+    },
+    {
+      "index": 3,
+      "summary": "甲骨文股價急升，但能源股拖累美股收市下跌。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-16 08:00 HKT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5"
+    },
+    {
+      "index": 4,
+      "summary": "大型科技股表現不穩，華爾街股市再度下跌。",
+      "source": "AP News",
+      "published_hkt": "2026-12-16 05:37 HKT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5"
+    },
+    {
+      "index": 5,
+      "summary": "聯儲局加息預期升溫，亞洲股市料將下跌。",
+      "source": "Bloomberg",
+      "published_hkt": "2026-12-16 07:20 HKT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5"
+    },
+    {
+      "index": 6,
+      "summary": "市場關注美股能否在2027年反彈，華爾街對標普500指數一年後走勢作出預測。",
+      "source": "Yahoo Finance",
+      "published_hkt": "2026-12-16 04:36 HKT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVkN0cnBpZXlCMXF0MS1YNFVHbjdXSmNrd0V5aEJoWXp1UjZ6SDZIYklud2dIcW1TRHluRmYycWR6bzcwZVJqbkpodkQ4UUxuRm1VOUh2cXE3YUlac1hrYVFGeEd0Z0l0Ul9BbHhGMlV0MzkxTTREdGRvb2RyLXlVUWxETEN4RWQ0a0o1akRycnVsdFpLTlNLYXFB?oc=5"
+    },
+    {
+      "index": 7,
+      "summary": "大型科技股走勢不穩，華爾街股市再度下滑。",
+      "source": "Toledo Blade",
+      "published_hkt": "2026-12-16 07:06 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYnJaTUVUOVZPVVRaY2I3S0gzdV9OZEhUaGdKLXhmR1FqT0R2U184TUl1VDVrRElVbnBuOG4zX2FQOEw5NzdYVDF4NDd0OG91cms3dkJ6a1Z5bHd5NC0tazM4VDNQd2FRMXlybDhHU3BwRks5QU43bTlkRVhuSk80dzNHRWkwS0ZISG5WRXZtcGUwOU9JeHlCNjNZWHMtRmpVSEhsNWhlVXE0dXNyMVEyckZnbE5tbUwxcS1CaktCdUhoOHFtcTJHdnktQ1ZPRzlBMGFpbXJB?oc=5"
+    },
+    {
+      "index": 8,
+      "summary": "輝瑞公布2027年業績指引低於華爾街預期，股價隨之下跌。",
+      "source": "The Motley Fool",
+      "published_hkt": "2026-12-16 06:38 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQjhPRjRLSTF6NVRDNWtxVWVMb2xBYXBxNGZNOEtYVU5CX19JakhsZUNJdFRLbFd5NWdpNF9hNkVPUDFyMFhydTNYczB2WHRIZUlhRkRNbndyVnA0ZjhHLTRxYlpxNVgxeUk3cGUyNW1iT0V1bFpXUDFGdGp0T20wc0kzdklxM0s5WUVpR1dsZm1Ib1V5U3gxZ3J5UHQyRFg3WUdXczkyVUE2TjhuTnBIMGFkWDQxdWZoT29CTTRQNnY2ODY4WTBDbTVDeTZ2a0toTlo0dXdjdzF3c1hhVUhVc2JkSzJxV21ueTc4?oc=5"
+    },
+    {
+      "index": 9,
+      "summary": "美國證交會向WisdomTree發出「不採取行動」函件，批准其核心美股指數ETF代幣化。",
+      "source": "CNBC",
+      "published_hkt": "2026-12-16 05:48 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0JjdXVveFFGVEpBeElJM1hVZktRYXp5RTl0QU5HVXpNSVVLUmJjTEZ2YmpQSjlYOU5KRkM0VktWQnliUHhfenJnOVFTSzM4bVRDVTdjSFZFTERyb1VaSUNDZDhNTGhFZkduVHZFYjgta2FoSEx0Yk1fNzctaUxXa1Nfa2s0aWN1NmfSAY8BQVVfeXFMT0d6TUY2a3UzMG5wMXRQa0hMajVJS1ZFSHVYVU5GUlZfaGc3WVRqQVI1RFJCTW1oeWZKMzMtRUZFRUZCUVJreTNIbjdwUmk0QkdBSjFoOUNSMFlKbEstWU54Q2pPSzRzMmJudEozaFRGZ0RhLTFnMFpWbGY1NGozdGtQYkhTQWpLeG5jVEdPbEk?oc=5"
+    },
+    {
+      "index": 10,
+      "summary": "華爾街面臨的新問題是股票供應過多。",
+      "source": "Bloomberg",
+      "published_hkt": "2026-12-15 23:24 HKT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjlmbDlCTnVpaGlScU9Rb2pHYTFtY1VPSUxlYjRveW5CUlJ3SjRyWWMwVmZieW1fQ1UxclN0alZLcTl1ZjBKdDc4Z0kyRlBETjFJdXllVXl2QTlQR0pwWDl6V3kzQy1jTmpKanc5bEJxTHF0ZnlrTGc0a2FvaUZCd3l5S3ZXekwzeWlmTUVkRkdNY0d3ZjJ2MjhuT0Y2Zw?oc=5"
+    }
+  ],
+  "text": "【美股市場快訊｜過去12小時】\n\n- 美股收市顯著下跌，道指與納指抹去年內升幅，銀行股受壓，甲骨文公布業績後股價急升。\n- 受科技股及通脹憂慮拖累，道指與納指雙雙抹去2026年以來的全部升幅。\n- 甲骨文股價急升，但能源股拖累美股收市下跌。\n- 大型科技股表現不穩，華爾街股市再度下跌。\n- 聯儲局加息預期升溫，亞洲股市料將下跌。"
 }
