@@ -14,11 +14,12 @@ from email.utils import parsedate_to_datetime
 DEEPSEEK_API_KEY = os.environ.get("DEEPSEEK_API_KEY", "").strip()
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-MARKET = os.environ.get("MARKET", "HK").strip().upper()  # "HK" or "US"
+MARKET = os.environ.get("MARKET", "HK").strip().upper()  # "HK", "US", or "WEEKLY"
 
 HKT = timezone(timedelta(hours=8))
 NOW_HKT = datetime.now(HKT)
-CUTOFF_UTC = datetime.now(timezone.utc) - timedelta(hours=12)
+LOOKBACK_HOURS = 120 if MARKET == "WEEKLY" else 12
+CUTOFF_UTC = datetime.now(timezone.utc) - timedelta(hours=LOOKBACK_HOURS)
 
 # Public RSS feeds (reliable, no paywall blocks)
 RSS_FEEDS = {
@@ -33,13 +34,21 @@ RSS_FEEDS = {
 }
 
 
-def fetch_last_12h_news(market: str) -> list[dict]:
-    """Fetch up to 15 RSS items published within the last 12 hours, including URLs."""
-    urls = RSS_FEEDS.get(market, RSS_FEEDS["HK"])
+def get_feeds_for_market(market: str) -> list[tuple[str, str]]:
+    """Return list of (region_tag, feed_url) pairs for the requested mode."""
+    if market == "WEEKLY":
+        return [("港股", u) for u in RSS_FEEDS["HK"]] + [("美股", u) for u in RSS_FEEDS["US"]]
+    tag = "港股" if market == "HK" else "美股"
+    return [(tag, u) for u in RSS_FEEDS.get(market, RSS_FEEDS["HK"])]
+
+
+def fetch_news(market: str) -> list[dict]:
+    """Fetch RSS items within the lookback window (12h for HK/US, 120h Mon-Fri for WEEKLY)."""
+    feed_pairs = get_feeds_for_market(market)
     seen_titles = set()
     articles = []
 
-    for url in urls:
+    for region_tag, url in feed_pairs:
         req = urllib.request.Request(
             url,
             headers={"User-Agent": "Mozilla/5.0 (compatible; MyDailyBriefBot/1.0)"},
@@ -84,6 +93,7 @@ def fetch_last_12h_news(market: str) -> list[dict]:
                 source = source_el.text.strip() if (source_el is not None and source_el.text) else "新聞來源"
                 articles.append(
                     {
+                        "region": region_tag,
                         "title": title,
                         "url": link,
                         "source": source,
@@ -91,7 +101,9 @@ def fetch_last_12h_news(market: str) -> list[dict]:
                     }
                 )
 
-    return articles[:15]
+    # Sort newest first and cap at 20 candidates before selecting top 10
+    articles.sort(key=lambda x: x["published_hkt"], reverse=True)
+    return articles[:20]
 
 
 def summarize_with_deepseek(market: str, articles: list[dict]) -> list[dict]:
@@ -105,24 +117,43 @@ def summarize_with_deepseek(market: str, articles: list[dict]) -> list[dict]:
     if not DEEPSEEK_API_KEY:
         raise RuntimeError("Missing DEEPSEEK_API_KEY environment variable.")
 
-    target_articles = articles[:10]
+    if market == "WEEKLY":
+        hk_pool = [a for a in articles if a["region"] == "港股"][:5]
+        us_pool = [a for a in articles if a["region"] == "美股"][:5]
+        target_articles = hk_pool + us_pool
+        if len(target_articles) < 10:
+            used_urls = {a["url"] for a in target_articles}
+            for a in articles:
+                if a["url"] not in used_urls:
+                    target_articles.append(a)
+                if len(target_articles) >= 10:
+                    break
+    else:
+        target_articles = articles[:10]
+
     indexed_news_text = "\n".join(
-        f"[{i}] ({a['published_hkt']} | {a['source']}) {a['title']}"
+        f"[{i}] ({a['region']} | {a['published_hkt']} | {a['source']}) {a['title']}"
         for i, a in enumerate(target_articles, start=1)
     )
 
+    scope_note = (
+        "本週（週一至週五）港股及美股焦點回顧"
+        if market == "WEEKLY"
+        else "過去 12 小時市場快訊"
+    )
+
     system_prompt = (
-        "你是一位嚴謹的香港財經編輯。請為提供的每一條新聞撰寫一句簡潔、客觀的繁體中文重點摘要。\n"
+        f"你是一位嚴謹的香港財經編輯。請為提供的每一條新聞撰寫一句簡潔、客觀的繁體中文重點摘要（用於{scope_note}）。\n"
         "嚴格規則：\n"
         "1. 全程必須使用標準香港繁體中文，絕對不可出現任何簡體字。\n"
         "2. 只能根據該條新聞標題的事實撰寫，嚴禁自行編造、猜測或補充未在標題中出現的數據、股價或事件。\n"
         "3. 絕對不可寫「等待資料」、「暫無數據」或類似佔位字眼。\n"
-        "4. 每條摘要約 25 至 45 字，適合直接用於 Instagram 財經簡報。\n"
+        "4. 若為週報項目，可在句首保留簡短市場標記（如「【港股】」或「【美股】」），每條摘要約 25 至 45 字。\n"
         "5. 必須嚴格按照 JSON 陣列格式輸出，每個元素包含 \"id\" (整數，對應輸入編號) 與 \"summary\" (繁體中文摘要字串)，不要輸出任何多餘文字或 Markdown 標記。"
     )
 
     user_prompt = (
-        f"以下為過去 12 小時實際抓取的 {len(target_articles)} 條新聞：\n"
+        f"以下為實際抓取的 {len(target_articles)} 條新聞：\n"
         f"{indexed_news_text}\n\n"
         "請輸出 JSON 陣列："
     )
@@ -135,7 +166,7 @@ def summarize_with_deepseek(market: str, articles: list[dict]) -> list[dict]:
                 {"role": "user", "content": user_prompt},
             ],
             "temperature": 0.1,
-            "max_tokens": 1200,
+            "max_tokens": 1300,
         }
     ).encode("utf-8")
 
@@ -153,7 +184,6 @@ def summarize_with_deepseek(market: str, articles: list[dict]) -> list[dict]:
         result = json.loads(resp.read().decode("utf-8"))
 
     raw_content = result["choices"][0]["message"]["content"].strip()
-    # Strip markdown code fences if present
     raw_content = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_content, flags=re.MULTILINE).strip()
 
     parsed_items = json.loads(raw_content)
@@ -167,6 +197,7 @@ def summarize_with_deepseek(market: str, articles: list[dict]) -> list[dict]:
         enriched_items.append(
             {
                 "index": i,
+                "region": art["region"],
                 "summary": summary,
                 "source": art["source"],
                 "published_hkt": art["published_hkt"],
@@ -177,17 +208,26 @@ def summarize_with_deepseek(market: str, articles: list[dict]) -> list[dict]:
     return enriched_items
 
 
+def get_market_header(market: str) -> str:
+    if market == "WEEKLY":
+        return "【每週財經週報｜港股及美股一週焦點】"
+    if market == "US":
+        return "【美股市場快訊｜過去12小時】"
+    return "【港股市場快訊｜過去12小時】"
+
+
 def format_telegram_approval_message(market: str, items: list[dict]) -> str:
     """Format 10 numbered items with clickable verification links for Telegram."""
-    market_title = "【港股市場快訊｜過去12小時】" if market == "HK" else "【美股市場快訊｜過去12小時】"
+    market_title = get_market_header(market)
     date_str = NOW_HKT.strftime("%Y-%m-%d %H:%M HKT")
+    window_label = "本週（週一至週五）" if market == "WEEKLY" else "過去 12 小時"
 
     if not items:
         return (
             f"📝 【待審批簡報｜請確認內容後再出圖發佈】\n\n"
             f"{market_title}\n"
             f"🕒 {date_str}\n\n"
-            f"過去 12 小時內未錄得符合條件的主要公開財經新聞更新。\n"
+            f"{window_label}內未錄得符合條件的主要公開財經新聞更新。\n"
             f"（本則訊息僅根據實際抓取結果生成，未作任何推斷或補充。）"
         )
 
@@ -201,7 +241,7 @@ def format_telegram_approval_message(market: str, items: list[dict]) -> str:
 
     for item in items:
         lines.append(f"{item['index']}. {item['summary']}")
-        lines.append(f"   🔗 {item['source']} ({item['published_hkt']}): {item['url']}")
+        lines.append(f"   🔗 [{item['region']}] {item['source']} ({item['published_hkt']}): {item['url']}")
         lines.append("")
 
     return "\n".join(lines).strip()
@@ -233,14 +273,13 @@ def send_telegram_message(text: str) -> None:
 
 
 def main() -> None:
-    print(f"Running market brief for {MARKET} at {NOW_HKT.isoformat()}...")
-    articles = fetch_last_12h_news(MARKET)
-    print(f"Fetched {len(articles)} articles from last 12 hours.")
+    print(f"Running market brief for {MARKET} (lookback {LOOKBACK_HOURS}h) at {NOW_HKT.isoformat()}...")
+    articles = fetch_news(MARKET)
+    print(f"Fetched {len(articles)} articles.")
 
     items = summarize_with_deepseek(MARKET, articles)
 
-    # Save structured 10 candidates + default top-5 clean IG text to latest_post.json
-    market_title = "【港股市場快訊｜過去12小時】" if MARKET == "HK" else "【美股市場快訊｜過去12小時】"
+    market_title = get_market_header(MARKET)
     top5_lines = [market_title, ""] + [f"- {item['summary']}" for item in items[:5]]
 
     draft_payload = {
