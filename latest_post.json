@@ -1,7 +1,24 @@
 {
-  "market": "US",
-  "generated_at_hkt": "2026-12-16 18:14:55 HKT",
+  "market": "HK",
+  "generated_at_hkt": "2026-12-17 03:22:33 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【美股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "港股",
+      "summary": "MINIMAX股價急升逾5%，比亞迪跌逾4%，光通信股集體造好。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-16 18:10 HKT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2ZpUTlxWnhpWlFadkZSY3Rpajc5WGdWNEpDTFBwRFdZNXF4QlRRNHY1UnR5TzItSTlab2dJSHVDTW1rOEpkYmRva09RY1VGRENjeWpSSEVkYTV0dEJJVmhlM0t0V1R5TEtBV3ZZdnpvYVJhSlBLWm5IUFNLWW0zZF9zdGtBdkdNUWRyNEExYWhXRmR4b0ZuSHR0MDRhT0k?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "港股",
+      "summary": "港股三大指數全線收跌，科技指數跌1.10%，美團跌逾2%、比亞迪跌逾4%，煤炭及部分機械人概念股受關注。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-16 16:26 HKT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVkyeENfXzFta09QcFkzVlpaVjlTbTBnbUFpMGlGWFNuR0FQVVBEX0FLdjVLNGFzazhIN19JQ1ROdGtWcmdKOHVLMnBmMlAzcUtmRFRwc1o3eVZxR3BVUmJ6S3lZWF9QbEFrM1BiZEhrdHZCWU93eDNwU05ZTHUzUkJrX3RUOUlfbTRxektsTW9RZnBDcDhxZDY2aDczSzQ?oc=5"
+    }
+  ],
+  "text": "【港股市場快訊｜過去12小時】\n\n- MINIMAX股價急升逾5%，比亞迪跌逾4%，光通信股集體造好。\n- 港股三大指數全線收跌，科技指數跌1.10%，美團跌逾2%、比亞迪跌逾4%，煤炭及部分機械人概念股受關注。"
 }
