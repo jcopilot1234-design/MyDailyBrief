@@ -1,16 +1,7 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-16 17:00:36 HKT",
+  "market": "US",
+  "generated_at_hkt": "2026-12-16 18:14:55 HKT",
   "status": "pending_approval",
-  "candidates": [
-    {
-      "index": 1,
-      "region": "港股",
-      "summary": "【港股】三大指數全線收跌，科技指數跌1.10%；美團跌逾2%、比亞迪跌逾4%，煤炭及部分機器人概念股逆市造好。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-16 16:26 HKT",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVkyeENfXzFta09QcFkzVlpaVjlTbTBnbUFpMGlGWFNuR0FQVVBEX0FLdjVLNGFzazhIN19JQ1ROdGtWcmdKOHVLMnBmMlAzcUtmRFRwc1o3eVZxR3BVUmJ6S3lZWF9QbEFrM1BiZEhrdHZCWU93eDNwU05ZTHUzUkJrX3RUOUlfbTRxektsTW9RZnBDcDhxZDY2aDczSzQ?oc=5"
-    }
-  ],
-  "text": "【港股市場快訊｜過去12小時】\n\n- 【港股】三大指數全線收跌，科技指數跌1.10%；美團跌逾2%、比亞迪跌逾4%，煤炭及部分機器人概念股逆市造好。"
+  "candidates": [],
+  "text": "【美股市場快訊｜過去12小時】"
 }
