@@ -1,7 +1,7 @@
 {
   "market": "HK",
   "generated_at_hkt": "2026-12-18 00:27:56 HKT",
-  "status": "pending_approval",
+  "status": "approved",
   "candidates": [
     {
       "index": 1,
@@ -20,5 +20,9 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2tEQTJZaXFxc01tWFZYNlRveEJ5R3FfY2NlelVOS2FIUjhScEd4WWpEcE9CYVRfYzE3N1Z5YXZsRER4c2EtRlRsb0pUUDIzekFscjY3aExiQ3RBd1lOZjEyYWJneEJPdXhKbTdZbGhSY3dWc3NIVkZ6d2VIaldrUUVxci1kTGlsVXNpcjljRGhka2QxT0lEaE10d0xHbWp4VFNVMFNn?oc=5"
     }
   ],
-  "text": "【港股市場快訊｜過去12小時】\n\n- 【港股】TradingView 列出上交所 520820 ETF 的持倉清單，供投資者查閱該基金成分股配置。\n- 【港股】港股三大指數齊跌，恒指跌 0.38%，科技指數微跌 0.08%；科技股走弱，網易跌逾 2%，小米跌近 2%。"
+  "text": "【港股市場快訊｜過去12小時】\n\n- 【港股】TradingView 列出上交所 520820 ETF 的持倉清單，供投資者查閱該基金成分股配置。\n- 【港股】港股三大指數齊跌，恒指跌 0.38%，科技指數微跌 0.08%；科技股走弱，網易跌逾 2%，小米跌近 2%。",
+  "selected_indices": [
+    1,
+    2
+  ]
 }
