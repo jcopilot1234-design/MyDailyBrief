@@ -68,30 +68,7 @@ jobs:
             git push origin main
           elif [ -f "latest_post.json" ]; then
             echo "📌 custom_post.txt 不存在，改為讀取 latest_post.json 已選項目"
-            python3 - << 'EOF'
-            import json
-            with open("latest_post.json", "r", encoding="utf-8") as f:
-                data = json.load(f)
-
-            items = []
-            # If user selected specific indices, use those; otherwise use top 5 candidates
-            candidates = {int(c["index"]): c for c in data.get("candidates", []) if "index" in c}
-            selected = data.get("selected_indices") or list(candidates.keys())[:5]
-            for idx in selected:
-                c = candidates.get(int(idx))
-                if c and c.get("summary"):
-                    items.append({"point": c["summary"], "detail": ""})
-
-            # Fallback to parsing `text` bullets if candidates is empty
-            if not items and data.get("text"):
-                for line in data["text"].splitlines():
-                    line = line.strip()
-                    if line.startswith("- "):
-                        items.append({"point": line[2:].strip(), "detail": ""})
-
-            with open("/tmp/latest_news.json", "w", encoding="utf-8") as out:
-                json.dump(items[:5], out, ensure_ascii=False)
-            EOF
+            python3 -c 'import json; d=json.load(open("latest_post.json", encoding="utf-8")); cs={int(c["index"]):c for c in d.get("candidates",[]) if "index" in c}; sel=d.get("selected_indices") or list(cs.keys())[:5]; items=[{"point":cs[int(i)]["summary"],"detail":""} for i in sel if int(i) in cs and cs[int(i)].get("summary")]; items=items or [{"point":l.strip()[2:].strip(),"detail":""} for l in d.get("text","").splitlines() if l.strip().startswith("- ")]; json.dump(items[:5], open("/tmp/latest_news.json","w",encoding="utf-8"), ensure_ascii=False)'
             LATEST_JSON=$(cat /tmp/latest_news.json | jq -c .)
             echo "news_json=$LATEST_JSON" >> "$GITHUB_OUTPUT"
           else
