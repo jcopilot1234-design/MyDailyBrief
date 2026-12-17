@@ -88,10 +88,11 @@ jobs:
       - name: Send Story to Telegram
         if: steps.check.outputs.publish == 'true'
         env:
+          NEWS_DATA: ${{ steps.gen_news.outputs.news_json }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          COUNT=$(echo "${{ steps.gen_news.outputs.news_json }}" | jq 'length')
+          COUNT=$(printf '%s' "$NEWS_DATA" | jq 'length')
           echo "📤 發送高清 Story 圖片（共 ${COUNT} 則新聞）到 Telegram..."
           curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendDocument" \
             -F "chat_id=${TELEGRAM_CHAT_ID}" \
