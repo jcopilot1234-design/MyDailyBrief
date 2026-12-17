@@ -98,14 +98,24 @@ async function generateImages() {
   }
 
   const templatePath = path.join(__dirname, '..', 'ig-template.html');
-  const template = fs.readFileSync(templatePath, 'utf-8');
-  const newsListHtml = buildNewsHtml(items);
+  let html = fs.readFileSync(templatePath, 'utf-8');
 
-  const html = template
+  // 基本標題與日期
+  html = html
     .replace(/\{\{DATE\}\}/g, escapeHtml(dateStr))
     .replace(/\{\{LABEL\}\}/g, escapeHtml(marketLabel))
     .replace(/\{\{HEADER_TITLE\}\}/g, escapeHtml(headerTitle))
-    .replace(/\{\{NEWS_ITEMS\}\}/g, newsListHtml);
+    .replace(/\{\{NEWS_ITEMS\}\}/g, buildNewsHtml(items));
+
+  // 逐條替換 {{POINT_1}} ~ {{POINT_5}} 及 {{DETAIL_1}} ~ {{DETAIL_5}}
+  for (let i = 1; i <= 5; i++) {
+    const item = items[i - 1];
+    const pointVal = item ? escapeHtml(item.point) : '';
+    const detailVal = item ? escapeHtml(item.detail) : '';
+    html = html
+      .replace(new RegExp(`\\{\\{POINT_${i}\\}\\}`, 'g'), pointVal)
+      .replace(new RegExp(`\\{\\{DETAIL_${i}\\}\\}`, 'g'), detailVal);
+  }
 
   const browser = await puppeteer.launch({
     headless: 'new',
