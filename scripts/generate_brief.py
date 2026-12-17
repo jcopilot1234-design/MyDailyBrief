@@ -21,21 +21,21 @@ NOW_HKT = datetime.now(HKT)
 LOOKBACK_HOURS = 120 if MARKET == "WEEKLY" else 12
 CUTOFF_UTC = datetime.now(timezone.utc) - timedelta(hours=LOOKBACK_HOURS)
 
-# Public RSS feeds (reliable, no paywall blocks)
+# 拓寬關鍵字，確保 HK / US 穩定抓到足夠新聞
 RSS_FEEDS = {
     "HK": [
-        "https://news.google.com/rss/search?q=香港股市+OR+恒生指數+OR+港股&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+        "https://news.google.com/rss/search?q=港股+OR+恒生指數+OR+科技股+OR+中概股&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+        "https://news.google.com/rss/search?q=香港股市+OR+財經+OR+恒指+OR+國企指數&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
         "https://news.google.com/rss/search?q=Hong+Kong+stock+market+OR+Hang+Seng&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
     ],
     "US": [
-        "https://news.google.com/rss/search?q=美股+OR+納斯達克+OR+標普500+OR+聯儲局&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
-        "https://news.google.com/rss/search?q=US+stock+market+OR+Federal+Reserve+OR+Wall+Street&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=美股+OR+納斯達克+OR+標普500+OR+道指+OR+聯儲局&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+        "https://news.google.com/rss/search?q=US+stock+market+OR+S%26P+500+OR+Nasdaq+OR+Federal+Reserve&hl=en-US&gl=US&ceid=US:en",
     ],
 }
 
 
 def get_feeds_for_market(market: str) -> list[tuple[str, str]]:
-    """Return list of (region_tag, feed_url) pairs for the requested mode."""
     if market == "WEEKLY":
         return [("港股", u) for u in RSS_FEEDS["HK"]] + [("美股", u) for u in RSS_FEEDS["US"]]
     tag = "港股" if market == "HK" else "美股"
@@ -43,7 +43,6 @@ def get_feeds_for_market(market: str) -> list[tuple[str, str]]:
 
 
 def fetch_news(market: str) -> list[dict]:
-    """Fetch RSS items within the lookback window (12h for HK/US, 120h Mon-Fri for WEEKLY)."""
     feed_pairs = get_feeds_for_market(market)
     seen_titles = set()
     articles = []
@@ -101,16 +100,12 @@ def fetch_news(market: str) -> list[dict]:
                     }
                 )
 
-    # Sort newest first and cap at 20 candidates before selecting top 10
     articles.sort(key=lambda x: x["published_hkt"], reverse=True)
     return articles[:20]
 
 
 def summarize_with_deepseek(market: str, articles: list[dict]) -> list[dict]:
-    """
-    Summarize up to 10 distinct items in Traditional Chinese and pair each summary
-    with its exact source URL from the fetched list.
-    """
+    """輸出兩層結構：point（短標題）＋ detail（內文細節），對齊舊版 IG Story 靚排版。"""
     if not articles:
         return []
 
@@ -136,20 +131,15 @@ def summarize_with_deepseek(market: str, articles: list[dict]) -> list[dict]:
         for i, a in enumerate(target_articles, start=1)
     )
 
-    scope_note = (
-        "本週（週一至週五）港股及美股焦點回顧"
-        if market == "WEEKLY"
-        else "過去 12 小時市場快訊"
-    )
-
     system_prompt = (
-        f"你是一位嚴謹的香港財經編輯。請為提供的每一條新聞撰寫一句簡潔、客觀的繁體中文重點摘要（用於{scope_note}）。\n"
+        "你是一位嚴謹的香港財經編輯。請為提供的每一條新聞，整理出適合 Instagram Story 卡片的兩層結構：\n"
+        "- point：簡短有力的粗體主標題（約 12 至 18 字，唔好加句號）\n"
+        "- detail：簡潔客觀的內文說明（約 25 至 45 字，補充該標題提到的關鍵數據或背景）\n"
         "嚴格規則：\n"
         "1. 全程必須使用標準香港繁體中文，絕對不可出現任何簡體字。\n"
-        "2. 只能根據該條新聞標題的事實撰寫，嚴禁自行編造、猜測或補充未在標題中出現的數據、股價或事件。\n"
+        "2. 只能根據該條新聞標題的事實撰寫，嚴禁自行編造、猜測或補充未出現的股價或數據。\n"
         "3. 絕對不可寫「等待資料」、「暫無數據」或類似佔位字眼。\n"
-        "4. 若為週報項目，可在句首保留簡短市場標記（如「【港股】」或「【美股】」），每條摘要約 25 至 45 字。\n"
-        "5. 必須嚴格按照 JSON 陣列格式輸出，每個元素包含 \"id\" (整數，對應輸入編號) 與 \"summary\" (繁體中文摘要字串)，不要輸出任何多餘文字或 Markdown 標記。"
+        "4. 必須嚴格按照 JSON 陣列格式輸出，每個元素包含 \"id\" (整數)、\"point\" (字串)、\"detail\" (字串)，不要輸出任何多餘文字或 Markdown 標記。"
     )
 
     user_prompt = (
@@ -166,7 +156,7 @@ def summarize_with_deepseek(market: str, articles: list[dict]) -> list[dict]:
                 {"role": "user", "content": user_prompt},
             ],
             "temperature": 0.1,
-            "max_tokens": 1300,
+            "max_tokens": 1600,
         }
     ).encode("utf-8")
 
@@ -187,18 +177,24 @@ def summarize_with_deepseek(market: str, articles: list[dict]) -> list[dict]:
     raw_content = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_content, flags=re.MULTILINE).strip()
 
     parsed_items = json.loads(raw_content)
-    id_to_summary = {int(item["id"]): str(item["summary"]).strip() for item in parsed_items}
+    id_to_item = {int(item["id"]): item for item in parsed_items}
 
     enriched_items = []
     for i, art in enumerate(target_articles, start=1):
-        summary = id_to_summary.get(i)
-        if not summary:
+        entry = id_to_item.get(i)
+        if not entry:
+            continue
+        point = str(entry.get("point", "")).strip()
+        detail = str(entry.get("detail", "")).strip()
+        if not point:
             continue
         enriched_items.append(
             {
                 "index": i,
                 "region": art["region"],
-                "summary": summary,
+                "point": point,
+                "detail": detail,
+                "summary": f"{point} — {detail}" if detail else point,
                 "source": art["source"],
                 "published_hkt": art["published_hkt"],
                 "url": art["url"],
@@ -217,7 +213,6 @@ def get_market_header(market: str) -> str:
 
 
 def format_telegram_approval_message(market: str, items: list[dict]) -> str:
-    """Format 10 numbered items with clickable verification links for Telegram."""
     market_title = get_market_header(market)
     date_str = NOW_HKT.strftime("%Y-%m-%d %H:%M HKT")
     window_label = "本週（週一至週五）" if market == "WEEKLY" else "過去 12 小時"
@@ -227,8 +222,7 @@ def format_telegram_approval_message(market: str, items: list[dict]) -> str:
             f"📝 【待審批簡報｜請確認內容後再出圖發佈】\n\n"
             f"{market_title}\n"
             f"🕒 {date_str}\n\n"
-            f"{window_label}內未錄得符合條件的主要公開財經新聞更新。\n"
-            f"（本則訊息僅根據實際抓取結果生成，未作任何推斷或補充。）"
+            f"{window_label}內未錄得符合條件的主要公開財經新聞更新。"
         )
 
     lines = [
@@ -240,7 +234,9 @@ def format_telegram_approval_message(market: str, items: list[dict]) -> str:
     ]
 
     for item in items:
-        lines.append(f"{item['index']}. {item['summary']}")
+        lines.append(f"{item['index']}. {item['point']}")
+        if item.get("detail"):
+            lines.append(f"   {item['detail']}")
         lines.append(f"   🔗 [{item['region']}] {item['source']} ({item['published_hkt']}): {item['url']}")
         lines.append("")
 
@@ -248,7 +244,6 @@ def format_telegram_approval_message(market: str, items: list[dict]) -> str:
 
 
 def send_telegram_message(text: str) -> None:
-    """Send message to Telegram (auto-splits if message exceeds Telegram's 4096-char limit)."""
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
         raise RuntimeError("Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID environment variable.")
 
@@ -294,7 +289,7 @@ def main() -> None:
 
     tg_message = format_telegram_approval_message(MARKET, items)
     send_telegram_message(tg_message)
-    print(f"Successfully sent {len(items)} items with verification URLs to Telegram.")
+    print(f"Successfully sent {len(items)} items with point+detail to Telegram.")
 
 
 if __name__ == "__main__":
