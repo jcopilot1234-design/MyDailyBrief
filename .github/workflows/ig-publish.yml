@@ -66,18 +66,37 @@ jobs:
             git commit -m "Remove custom text after use" || echo "No changes"
             git pull --rebase origin main
             git push origin main
-          else
-            echo "📌 讀取已審批稿件，不重新呼叫 AI 生成新內容"
-            MARKET="${{ steps.check.outputs.market }}"
-            APPROVED_FILE="approved_${MARKET}.json"
+          elif [ -f "latest_post.json" ]; then
+            echo "📌 custom_post.txt 不存在，改為讀取 latest_post.json 已選項目"
+            python3 - << 'EOF'
+            import json
+            with open("latest_post.json", "r", encoding="utf-8") as f:
+                data = json.load(f)
 
-            if [ -f "$APPROVED_FILE" ]; then
-              APPROVED_JSON=$(jq -c '.' "$APPROVED_FILE")
-              echo "news_json=$APPROVED_JSON" >> "$GITHUB_OUTPUT"
-            else
-              echo "[]" > /tmp/empty_news.json
-              echo "news_json=[]" >> "$GITHUB_OUTPUT"
-            fi
+            items = []
+            # If user selected specific indices, use those; otherwise use top 5 candidates
+            candidates = {int(c["index"]): c for c in data.get("candidates", []) if "index" in c}
+            selected = data.get("selected_indices") or list(candidates.keys())[:5]
+            for idx in selected:
+                c = candidates.get(int(idx))
+                if c and c.get("summary"):
+                    items.append({"point": c["summary"], "detail": ""})
+
+            # Fallback to parsing `text` bullets if candidates is empty
+            if not items and data.get("text"):
+                for line in data["text"].splitlines():
+                    line = line.strip()
+                    if line.startswith("- "):
+                        items.append({"point": line[2:].strip(), "detail": ""})
+
+            with open("/tmp/latest_news.json", "w", encoding="utf-8") as out:
+                json.dump(items[:5], out, ensure_ascii=False)
+            EOF
+            LATEST_JSON=$(cat /tmp/latest_news.json | jq -c .)
+            echo "news_json=$LATEST_JSON" >> "$GITHUB_OUTPUT"
+          else
+            echo "[]" > /tmp/empty_news.json
+            echo "news_json=[]" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Generate Story Image
