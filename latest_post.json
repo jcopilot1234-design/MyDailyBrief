@@ -1,7 +1,16 @@
 {
-  "market": "US",
-  "generated_at_hkt": "2026-12-17 11:24:09 HKT",
+  "market": "HK",
+  "generated_at_hkt": "2026-12-17 17:00:54 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【美股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "港股",
+      "summary": "【港股】恒指及科技指數中午齊跌近0.2%，AI大模型股MINIMAX升逾6%、智譜升逾4%，物理AI股凱樂士科技飆近20%。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-17 12:09 HKT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlVNTnh5c3N4Yk54bG9lTldoaHhnRm1pR3pnNHBoTnc2cVBQWmtvakFZYVUtV3E2LVlxUEhoeUNUR1BmLTRkT3lwMmtHQkpHLVV4bUYyWW1PM3hfd1NqSkc2MHJjWGV6eXpqeWhHaXZNSDJOMmxuNWFTNXFGWGIzMDVwV3A1cUJzQlBlYzBTTlQ5bXl6U3NZYVB1ZEV5UQ?oc=5"
+    }
+  ],
+  "text": "【港股市場快訊｜過去12小時】\n\n- 【港股】恒指及科技指數中午齊跌近0.2%，AI大模型股MINIMAX升逾6%、智譜升逾4%，物理AI股凱樂士科技飆近20%。"
 }
