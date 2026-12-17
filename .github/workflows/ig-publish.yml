@@ -64,7 +64,8 @@ jobs:
             git config user.email "actions@github.com"
             git rm -f custom_post.txt || true
             git commit -m "Remove custom text after use" || echo "No changes"
-            git push
+            git pull --rebase origin main
+            git push origin main
           else
             echo "📌 讀取已審批稿件，不重新呼叫 AI 生成新內容"
             MARKET="${{ steps.check.outputs.market }}"
@@ -106,6 +107,7 @@ jobs:
         if: steps.check.outputs.publish == 'true'
         run: |
           git checkout main
+          git pull --rebase origin main
           jq '.us_approved = false | .hk_approved = false' ig-status.json > /tmp/ig-status.json
           mv /tmp/ig-status.json ig-status.json
           git add ig-status.json
