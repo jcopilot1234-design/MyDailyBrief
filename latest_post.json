@@ -1,16 +1,32 @@
 {
   "market": "HK",
-  "generated_at_hkt": "2026-12-17 17:00:54 HKT",
+  "generated_at_hkt": "2026-12-17 23:41:42 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
       "region": "港股",
-      "summary": "【港股】恒指及科技指數中午齊跌近0.2%，AI大模型股MINIMAX升逾6%、智譜升逾4%，物理AI股凱樂士科技飆近20%。",
+      "summary": "TradingView 列出上交所代碼 520820 的 ETF 持倉清單，供投資者查閱該基金成分股配置。",
+      "source": "TradingView",
+      "published_hkt": "2026-12-17 16:39 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVcnlCQXZCQkIyR0NTSmJ0WXlCbERaV2tfeDREcGhvbDhOeTJidDhjSXBPY0tNTVpoSzZYSEw2UHFQVHFmMGt5WVRBcDV6cE53NG9lc2pkQVhlaERZYW5weVZaVEE3UQ?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "港股",
+      "summary": "港股三大指數齊跌，恒指跌0.38%，科技指數微跌0.08%；網易跌逾2%，小米跌近2%，科技股走弱。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-17 16:28 HKT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2tEQTJZaXFxc01tWFZYNlRveEJ5R3FfY2NlelVOS2FIUjhScEd4WWpEcE9CYVRfYzE3N1Z5YXZsRER4c2EtRlRsb0pUUDIzekFscjY3aExiQ3RBd1lOZjEyYWJneEJPdXhKbTdZbGhSY3dWc3NIVkZ6d2VIaldrUUVxci1kTGlsVXNpcjljRGhka2QxT0lEaE10d0xHbWp4VFNVMFNn?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "港股",
+      "summary": "港股午市恒指及科技指數均跌近0.2%；MINIMAX升逾6%，智譜升逾4%，凱拉斯科技急升近20%。",
       "source": "富途牛牛",
       "published_hkt": "2026-12-17 12:09 HKT",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlVNTnh5c3N4Yk54bG9lTldoaHhnRm1pR3pnNHBoTnc2cVBQWmtvakFZYVUtV3E2LVlxUEhoeUNUR1BmLTRkT3lwMmtHQkpHLVV4bUYyWW1PM3hfd1NqSkc2MHJjWGV6eXpqeWhHaXZNSDJOMmxuNWFTNXFGWGIzMDVwV3A1cUJzQlBlYzBTTlQ5bXl6U3NZYVB1ZEV5UQ?oc=5"
     }
   ],
-  "text": "【港股市場快訊｜過去12小時】\n\n- 【港股】恒指及科技指數中午齊跌近0.2%，AI大模型股MINIMAX升逾6%、智譜升逾4%，物理AI股凱樂士科技飆近20%。"
+  "text": "【港股市場快訊｜過去12小時】\n\n- TradingView 列出上交所代碼 520820 的 ETF 持倉清單，供投資者查閱該基金成分股配置。\n- 港股三大指數齊跌，恒指跌0.38%，科技指數微跌0.08%；網易跌逾2%，小米跌近2%，科技股走弱。\n- 港股午市恒指及科技指數均跌近0.2%；MINIMAX升逾6%，智譜升逾4%，凱拉斯科技急升近20%。"
 }
