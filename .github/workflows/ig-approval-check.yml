@@ -18,39 +18,90 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
-          # 直接讀取最新一條訊息
           RESPONSE=$(curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates")
           UPDATE_ID=$(echo "$RESPONSE" | jq -r '.result[-1].update_id // "null"')
-          
-          # 提取文字內容
-          TEXT=$(echo "$RESPONSE" | jq -r '.result[-1].message.text // ""')
+          TEXT=$(echo "$RESPONSE" | jq -r '.result[-1].message.text // ""' | tr -d '\r' | xargs)
           echo "收到的文字: $TEXT"
-          
-          # 判斷是 OK 還是 自訂修改稿
+
           if [[ "$TEXT" =~ ^[Oo][Kk]$ ]]; then
-            echo "action=approve" >> $GITHUB_OUTPUT
+            echo "action=approve" >> "$GITHUB_OUTPUT"
             echo "✅ 收到批准指令 (OK)"
+          elif [[ "$TEXT" =~ ^[0-9]+([[:space:],，、]+[0-9]+)*$ ]]; then
+            echo "action=select" >> "$GITHUB_OUTPUT"
+            echo "$TEXT" > /tmp/selected_ids.txt
+            echo "✅ 收到篩選編號指令: $TEXT"
           elif [ ${#TEXT} -gt 10 ]; then
-            echo "action=custom" >> $GITHUB_OUTPUT
-            # 將文字寫入檔案，避免特殊字元作怪
+            echo "action=custom" >> "$GITHUB_OUTPUT"
             echo "$TEXT" > /tmp/custom_text.txt
             echo "✅ 收到自訂修改稿，長度: ${#TEXT} 字"
           else
-            echo "action=none" >> $GITHUB_OUTPUT
+            echo "action=none" >> "$GITHUB_OUTPUT"
             echo "⏳ 未收到有效指令"
           fi
-          
-          echo "update_id=$UPDATE_ID" >> $GITHUB_OUTPUT
+
+          echo "update_id=$UPDATE_ID" >> "$GITHUB_OUTPUT"
+
+      - name: Build Selected Post from latest_post.json
+        if: steps.check.outputs.action == 'select'
+        run: |
+          python3 - << 'EOF'
+          import json, re
+
+          with open("/tmp/selected_ids.txt", "r", encoding="utf-8") as f:
+              raw = f.read().strip()
+
+          # Parse numbers separated by comma, Chinese comma, space, or pause mark
+          selected_ids = [int(x) for x in re.findall(r"\d+", raw)]
+          # Preserve order and remove duplicates
+          seen = set()
+          selected_ids = [x for x in selected_ids if not (x in seen or seen.add(x))]
+
+          with open("latest_post.json", "r", encoding="utf-8") as f:
+              data = json.load(f)
+
+          candidates = {int(item["index"]): item for item in data.get("candidates", [])}
+          chosen = [candidates[i] for i in selected_ids if i in candidates]
+
+          market = data.get("market", "HK").upper()
+          if market == "WEEKLY":
+              header = "【每週財經週報｜港股及美股一週焦點】"
+          elif market == "US":
+              header = "【美股市場快訊｜過去12小時】"
+          else:
+              header = "【港股市場快訊｜過去12小時】"
+
+          lines = [header, ""] + [f"- {item['summary']}" for item in chosen]
+          final_text = "\n".join(lines).strip()
+
+          data["status"] = "approved"
+          data["selected_indices"] = [item["index"] for item in chosen]
+          data["text"] = final_text
+
+          with open("latest_post.json", "w", encoding="utf-8") as f:
+              json.dump(data, f, ensure_ascii=False, indent=2)
+
+          with open("custom_post.txt", "w", encoding="utf-8") as f:
+              f.write(final_text)
+
+          print("Selected text written:")
+          print(final_text)
+          EOF
+
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add latest_post.json custom_post.txt
+          git commit -m "Apply selected news items for IG post" || echo "No changes"
+          git push
 
       - name: Update Status
         if: steps.check.outputs.action != 'none'
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          
+
           TODAY=$(TZ=Asia/Hong_Kong date +%Y-%m-%d)
           HOUR=$(TZ=Asia/Hong_Kong date +%H)
-          
+
           if [ "$HOUR" -lt "12" ]; then
             jq --arg date "$TODAY" '.us_approved = true | .us_approved_date = $date' ig-status.json > /tmp/ig-status.json
           else
@@ -64,7 +115,8 @@ jobs:
       - name: Save Custom Text
         if: steps.check.outputs.action == 'custom'
         run: |
-          # 將修改稿寫入根目錄的 custom_post.txt
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
           cp /tmp/custom_text.txt custom_post.txt
           git add custom_post.txt
           git commit -m "Add custom IG post text" || echo "No changes"
@@ -81,17 +133,24 @@ jobs:
 
       - name: Notify Telegram
         if: steps.check.outputs.action != 'none'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           MSG="✅ 已收到指令！正在準備發佈..."
-          if [ "${{ steps.check.outputs.action }}" = "custom" ]; then
+          if [ "${{ steps.check.outputs.action }}" = "select" ]; then
+            MSG="✅ 已收到你揀選嘅新聞編號！系統將照此生成 IG Post 並發佈。"
+          elif [ "${{ steps.check.outputs.action }}" = "custom" ]; then
             MSG="✍️ 已收到你的修改稿！系統將照此出 IG Post。"
           fi
-          curl -s -X POST "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/sendMessage" \
-            --data-urlencode "chat_id=${{ secrets.TELEGRAM_CHAT_ID }}" \
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
             --data-urlencode "text=$MSG"
 
       - name: Clear Telegram Updates
         if: steps.check.outputs.update_id != 'null'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           NEXT_OFFSET=$((${{ steps.check.outputs.update_id }} + 1))
-          curl -s "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/getUpdates?offset=${NEXT_OFFSET}" > /dev/null
+          curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates?offset=${NEXT_OFFSET}" > /dev/null
