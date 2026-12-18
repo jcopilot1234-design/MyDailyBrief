@@ -1,28 +1,108 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-18 00:27:56 HKT",
-  "status": "approved",
+  "market": "US",
+  "generated_at_hkt": "2026-12-18 08:00:40 HKT",
+  "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
-      "region": "港股",
-      "summary": "【港股】TradingView 列出上交所 520820 ETF 的持倉清單，供投資者查閱該基金成分股配置。",
-      "source": "TradingView",
-      "published_hkt": "2026-12-17 16:39 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVcnlCQXZCQkIyR0NTSmJ0WXlCbERaV2tfeDREcGhvbDhOeTJidDhjSXBPY0tNTVpoSzZYSEw2UHFQVHFmMGt5WVRBcDV6cE53NG9lc2pkQVhlaERZYW5weVZaVEE3UQ?oc=5"
+      "region": "美股",
+      "point": "納指急升逾4% 科技股領漲",
+      "detail": "美股科技股帶動大市上揚，納斯達克指數升幅超過4%，成為本輪反彈的主要動力。",
+      "summary": "納指急升逾4% 科技股領漲 — 美股科技股帶動大市上揚，納斯達克指數升幅超過4%，成為本輪反彈的主要動力。",
+      "source": "Free Malaysia Today",
+      "published_hkt": "2026-12-18 05:51 HKT",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHhmbE9ERnhsOHlJT2F2UHZaR0t2NDZvQjNJSnkyZ3lLZVBCTGlwaDh3MEhMQ00zUFRFS29sN1VObXRMWS1xMExlUmEzUkVUT0hjVTl0Qy1fN3JGTVVtZm1SdW9lcWQzRVI3a3hGQU5OYWVBODBQWjc3cFFwVEc1ZEtiT1FIenJyMEFKYjZzNUtWYnBWdUlFenByVFVfY2xGVVB4VElTNl80MG16?oc=5"
     },
     {
       "index": 2,
-      "region": "港股",
-      "summary": "【港股】港股三大指數齊跌，恒指跌 0.38%，科技指數微跌 0.08%；科技股走弱，網易跌逾 2%，小米跌近 2%。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-17 16:28 HKT",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2tEQTJZaXFxc01tWFZYNlRveEJ5R3FfY2NlelVOS2FIUjhScEd4WWpEcE9CYVRfYzE3N1Z5YXZsRER4c2EtRlRsb0pUUDIzekFscjY3aExiQ3RBd1lOZjEyYWJneEJPdXhKbTdZbGhSY3dWc3NIVkZ6d2VIaldrUUVxci1kTGlsVXNpcjljRGhka2QxT0lEaE10d0xHbWp4VFNVMFNn?oc=5"
+      "region": "美股",
+      "point": "AI樂觀情緒推升晶片股",
+      "detail": "市場對人工智能前景轉趨樂觀，帶動晶片製造商股價上揚，美股整體走高。",
+      "summary": "AI樂觀情緒推升晶片股 — 市場對人工智能前景轉趨樂觀，帶動晶片製造商股價上揚，美股整體走高。",
+      "source": "Nasdaq",
+      "published_hkt": "2026-12-18 05:49 HKT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsQ01zN0h1VTRONHg4SWJidjVCUkxpOFZieWdIY1pwS2Z0REhDTnhLWERlOUdwaEFaYkM1cTdMZ3B3cjFaRTJ2Zm5JZW1oMlVLbVozVDAyNlV1VC1QYUJhelNpSmgxMzBjSEpIam53QmROUkw1c0VmRkFuTGtRUQ?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "科技股發力 納指飆逾4%",
+      "detail": "美股大幅上漲，納斯達克指數升逾4%，科技板塊成為推動大市的主要力量。",
+      "summary": "科技股發力 納指飆逾4% — 美股大幅上漲，納斯達克指數升逾4%，科技板塊成為推動大市的主要力量。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-18 05:44 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "AI交易熱潮帶動美股大漲",
+      "detail": "市場對人工智能相關交易的熱情升溫，推動美國股市全面上揚。",
+      "summary": "AI交易熱潮帶動美股大漲 — 市場對人工智能相關交易的熱情升溫，推動美國股市全面上揚。",
+      "source": "Bloomberg.com",
+      "published_hkt": "2026-12-18 05:35 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "美股今日上升原因剖析",
+      "detail": "報道分析美股當日上升的背後因素，聚焦市場走勢與推動大市的主要動力。",
+      "summary": "美股今日上升原因剖析 — 報道分析美股當日上升的背後因素，聚焦市場走勢與推動大市的主要動力。",
+      "source": "Around Prague",
+      "published_hkt": "2026-12-18 05:32 HKT",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb3AwVHN0bkF2dzdhcVFmY2hlQWhnLW9nNEFUc2xfdHhvODFTaGtUWm1obVdrc2dDYnB3dFFmWVpQaVBNY19oZ3pvWlhudGZPYXdiM1JuZjg2YnYzZjIzRDNmT0hCZzVBWW1IeXdZY3c2Q2ljdDRab2RJNjl0VHJNc3BLVWFpS2kxRVdUR05RU2Mya2F1X1FtVVJVV0hNX2V2YUZnem4yaElQSDV5b3FxbXFR?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "晶片股領漲 標指升3.11%",
+      "detail": "晶片股推動華爾街錄得數月來最強勁反彈，標普500指數上升3.11%。",
+      "summary": "晶片股領漲 標指升3.11% — 晶片股推動華爾街錄得數月來最強勁反彈，標普500指數上升3.11%。",
+      "source": "CEO Economy",
+      "published_hkt": "2026-12-18 05:24 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0ZfdEI5SElBZjRaaE5FQ29fOG1MemRlSXFCb0ZpOGhBTUFZZjJGN1RsNFlFR0ZadTRfQ1RFTFhVV2d2YUFWaVFxUkNPNnFsMklZOS1WUnFLSFdjd1pKRkRBeGtIRzNqSXdQNHF0bjhjX1B3Nll3VXJCcGFKSDJ6dDhnWUdZTnJyUWpSV3dLTnhFZHVzZUxpRDZ0ZVZma1lOUXFB?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "科技股領軍 納指升約4%",
+      "detail": "美股大幅上揚，納斯達克指數升約4%，科技板塊帶動整體市場走高。",
+      "summary": "科技股領軍 納指升約4% — 美股大幅上揚，納斯達克指數升約4%，科技板塊帶動整體市場走高。",
+      "source": "The Detroit News",
+      "published_hkt": "2026-12-18 05:13 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEtJZDdPc3pOYVJDaHRDNFFSV0ljUkh6VjNHNDlBcUVMa0NGeVpPMVNqaWRydWxDZjJYbkFyMmppS0h6ZE9DS3Y2b3U2UE5nWFVHMWlDckxKc3NuRlR6eHpFdWFFVWo4T0l6ZDAwU2hDYnRSSlUyV2VvZHJrSkVuT0xpNlRrTjVWVlRGemY4QnVwZnpELUhPT1V2SDdrRXA0d09kRVZ4YU9DdEp1UF83el9VZXlhdzY5NWZYUDN4RVk0dVJRb2dfVGt6aFZUb3ZuaXc?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "納指收升4% 科技股撐市",
+      "detail": "納斯達克指數收市上升4%，美股在科技股帶動下維持升勢。",
+      "summary": "納指收升4% 科技股撐市 — 納斯達克指數收市上升4%，美股在科技股帶動下維持升勢。",
+      "source": "TradingView",
+      "published_hkt": "2026-12-18 05:08 HKT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlVJd293Z3lDb3lMb0NJajAtaWxYNG1FLXk1Ukd3Y1o0aEtVWkg0bm93R0MxTE85aktfX1F4cGs5XzViR0c4VFVlUWdBZndDQzQ0SDdpZjRZZ1NFOUw1ZW9XYjRSMTNHcnRBQTFDdkFJbnJWeE93OTJ1c0RpLVhQekRzMzc2OUVPUlNjNjJSR3FKQ0ZxZFYybHJ5UzdKSzBraGxIVUVUcGFDalZXQjdneUl6ZlV0QQ?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "特朗普對聯儲局沃什感失望",
+      "detail": "特朗普表示至今對聯儲局沃什感到失望，並稱減息或有助償還債務。",
+      "summary": "特朗普對聯儲局沃什感失望 — 特朗普表示至今對聯儲局沃什感到失望，並稱減息或有助償還債務。",
+      "source": "Yahoo Finance",
+      "published_hkt": "2026-12-18 04:27 HKT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUlZheklrc0QxQkVyODlLYUtIdlhsa2NJMzhfN2djWFEycFM0YlhfUVFFSHVqWGpSejE2Z1RRVU9SNl9hdEtMSEJNU0xfaHVuTDFfNmFTYjBjUlVaRVp2THJZS2VfVjBYXzh4aS1pQWY2LVVDWjR1ZWZIcW9SNXAtX2s1VTYzLVhFUzZmOFJZdVY0aGZUNUE4NjZGVWRYVzg?oc=5"
+    },
+    {
+      "index": 10,
+      "region": "美股",
+      "point": "聯儲局官員團結抗通脹",
+      "detail": "聯儲局官員在對抗通脹問題上立場一致，但對利率前景保持審慎，未輕易表態。",
+      "summary": "聯儲局官員團結抗通脹 — 聯儲局官員在對抗通脹問題上立場一致，但對利率前景保持審慎，未輕易表態。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-18 01:56 HKT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5"
     }
   ],
-  "text": "【港股市場快訊｜過去12小時】\n\n- 【港股】TradingView 列出上交所 520820 ETF 的持倉清單，供投資者查閱該基金成分股配置。\n- 【港股】港股三大指數齊跌，恒指跌 0.38%，科技指數微跌 0.08%；科技股走弱，網易跌逾 2%，小米跌近 2%。",
-  "selected_indices": [
-    1,
-    2
-  ]
+  "text": "【美股市場快訊｜過去12小時】\n\n- 納指急升逾4% 科技股領漲 — 美股科技股帶動大市上揚，納斯達克指數升幅超過4%，成為本輪反彈的主要動力。\n- AI樂觀情緒推升晶片股 — 市場對人工智能前景轉趨樂觀，帶動晶片製造商股價上揚，美股整體走高。\n- 科技股發力 納指飆逾4% — 美股大幅上漲，納斯達克指數升逾4%，科技板塊成為推動大市的主要力量。\n- AI交易熱潮帶動美股大漲 — 市場對人工智能相關交易的熱情升溫，推動美國股市全面上揚。\n- 美股今日上升原因剖析 — 報道分析美股當日上升的背後因素，聚焦市場走勢與推動大市的主要動力。"
 }
