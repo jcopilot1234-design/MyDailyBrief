@@ -1,18 +1,18 @@
 {
   "market": "HK",
-  "generated_at_hkt": "2026-12-18 17:00:42 HKT",
+  "generated_at_hkt": "2026-12-18 23:40:34 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
       "region": "港股",
       "point": "恒指半日升0.83% 藥股造好",
-      "detail": "恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股上揚，金斯瑞生物科技升逾7%，晶科電子上市首日急升逾50%。",
-      "summary": "恒指半日升0.83% 藥股造好 — 恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股上揚，金斯瑞生物科技升逾7%，晶科電子上市首日急升逾50%。",
+      "detail": "恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股向上，金斯瑞生物科技升逾7%。",
+      "summary": "恒指半日升0.83% 藥股造好 — 恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股向上，金斯瑞生物科技升逾7%。",
       "source": "富途牛牛",
       "published_hkt": "2026-12-18 12:10 HKT",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZklVQ19MaVpOU0JKR0MwU25GM2UyZDFJellzZHVEdWlyQm1OSU1iRHZsRlhEUEJvVjFxY0xNc3JLeHZYcmd0ZzdndVE3enFkOHB1bFQtV3JYRjVCX1V5Y1RmeThlOXNPblJmR3FCNEF0QTJDdEVBTFBWTlFtREpxbndrUDBNNDJINUJzNDJZNkJCNHcwdmdxU3dBTTRNVVl2?oc=5"
     }
   ],
-  "text": "【港股市場快訊｜過去12小時】\n\n- 恒指半日升0.83% 藥股造好 — 恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股上揚，金斯瑞生物科技升逾7%，晶科電子上市首日急升逾50%。"
+  "text": "【港股市場快訊｜過去12小時】\n\n- 恒指半日升0.83% 藥股造好 — 恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股向上，金斯瑞生物科技升逾7%。"
 }
