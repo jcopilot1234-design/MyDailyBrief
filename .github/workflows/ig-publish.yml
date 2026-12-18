@@ -49,17 +49,22 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y fonts-noto-cjk
 
-      - name: Load Approved Content (No AI Rewrite)
+      - name: Load Approved Content (Direct from latest_post.json)
         if: steps.check.outputs.publish == 'true'
         id: gen_news
         run: |
-          if [ -f "custom_post.txt" ]; then
-            echo "📝 使用 custom_post.txt 審批／重寫內容，不經 AI 重新改寫"
-            node scripts/process-custom-text.js
-            CUSTOM_JSON=$(cat /tmp/custom_news.json | jq -c .)
-            echo "news_json=$CUSTOM_JSON" >> "$GITHUB_OUTPUT"
+          if [ -f "latest_post.json" ]; then
+            echo "📌 直接讀取 latest_post.json 的已選項目（包含 point + detail，不經舊版 script）"
+            python3 -c 'import json; d=json.load(open("latest_post.json", encoding="utf-8")); cs={int(c["index"]):c for c in d.get("candidates",[]) if "index" in c}; sel=d.get("selected_indices") or list(cs.keys())[:5]; items=[{"point":cs[int(i)].get("point") or cs[int(i)].get("summary",""),"detail":cs[int(i)].get("detail","")} for i in sel if int(i) in cs]; items=items or [{"point":l.strip()[2:].strip(),"detail":""} for l in d.get("text","").splitlines() if l.strip().startswith("- ")]; json.dump(items[:5], open("/tmp/latest_news.json","w",encoding="utf-8"), ensure_ascii=False)'
+            LATEST_JSON=$(cat /tmp/latest_news.json | jq -c .)
+            echo "news_json=$LATEST_JSON" >> "$GITHUB_OUTPUT"
+          else
+            echo "[]" > /tmp/empty_news.json
+            echo "news_json=[]" >> "$GITHUB_OUTPUT"
+          fi
 
-            rm -f custom_post.txt
+          # 順便清理暫存 custom_post.txt（如有）
+          if [ -f "custom_post.txt" ]; then
             git config user.name "github-actions"
             git config user.email "actions@github.com"
             git checkout -- package.json package-lock.json || true
@@ -67,14 +72,6 @@ jobs:
             git commit -m "Remove custom text after use" || echo "No changes"
             git pull --rebase origin main
             git push origin main
-          elif [ -f "latest_post.json" ]; then
-            echo "📌 custom_post.txt 不存在，改為讀取 latest_post.json 已選項目"
-            python3 -c 'import json; d=json.load(open("latest_post.json", encoding="utf-8")); cs={int(c["index"]):c for c in d.get("candidates",[]) if "index" in c}; sel=d.get("selected_indices") or list(cs.keys())[:5]; items=[{"point":cs[int(i)]["summary"],"detail":""} for i in sel if int(i) in cs and cs[int(i)].get("summary")]; items=items or [{"point":l.strip()[2:].strip(),"detail":""} for l in d.get("text","").splitlines() if l.strip().startswith("- ")]; json.dump(items[:5], open("/tmp/latest_news.json","w",encoding="utf-8"), ensure_ascii=False)'
-            LATEST_JSON=$(cat /tmp/latest_news.json | jq -c .)
-            echo "news_json=$LATEST_JSON" >> "$GITHUB_OUTPUT"
-          else
-            echo "[]" > /tmp/empty_news.json
-            echo "news_json=[]" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Generate Story Image
