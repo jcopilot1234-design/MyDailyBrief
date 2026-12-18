@@ -1,18 +1,7 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-18 23:40:34 HKT",
+  "market": "WEEKLY",
+  "generated_at_hkt": "2026-12-19 00:01:28 HKT",
   "status": "pending_approval",
-  "candidates": [
-    {
-      "index": 1,
-      "region": "港股",
-      "point": "恒指半日升0.83% 藥股造好",
-      "detail": "恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股向上，金斯瑞生物科技升逾7%。",
-      "summary": "恒指半日升0.83% 藥股造好 — 恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股向上，金斯瑞生物科技升逾7%。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-18 12:10 HKT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZklVQ19MaVpOU0JKR0MwU25GM2UyZDFJellzZHVEdWlyQm1OSU1iRHZsRlhEUEJvVjFxY0xNc3JLeHZYcmd0ZzdndVE3enFkOHB1bFQtV3JYRjVCX1V5Y1RmeThlOXNPblJmR3FCNEF0QTJDdEVBTFBWTlFtREpxbndrUDBNNDJINUJzNDJZNkJCNHcwdmdxU3dBTTRNVVl2?oc=5"
-    }
-  ],
-  "text": "【港股市場快訊｜過去12小時】\n\n- 恒指半日升0.83% 藥股造好 — 恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股向上，金斯瑞生物科技升逾7%。"
+  "candidates": [],
+  "text": "【每週財經週報｜港股及美股一週焦點】"
 }
