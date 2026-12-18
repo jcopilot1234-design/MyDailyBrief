@@ -1,108 +1,18 @@
 {
-  "market": "US",
-  "generated_at_hkt": "2026-12-18 10:34:32 HKT",
+  "market": "HK",
+  "generated_at_hkt": "2026-12-18 17:00:42 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
-      "region": "美股",
-      "point": "道指飆升逾1050點 納指大漲4%",
-      "detail": "美股在科技股帶動下大幅上揚，道瓊斯指數升逾1050點，納斯達克指數漲幅達4%。",
-      "summary": "道指飆升逾1050點 納指大漲4% — 美股在科技股帶動下大幅上揚，道瓊斯指數升逾1050點，納斯達克指數漲幅達4%。",
-      "source": "Honolulu Star-Advertiser",
-      "published_hkt": "2026-12-18 08:22 HKT",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2QzTldta08wc0otTzRycWpta0VYRlBtZmJjWllyQTdsdGpTa1IwR19tZ0s0TkhBLTZaX0xFejRsWnhLci1hNEFqTlNFYTlWSU1tY0lLeVdNa2ZXSjczdW9OMnR1VFFWUEZONV9XQXlkWldob1pTbFYwREx6MWg5N05HWmZrS3VsZVZVcXZ5eHRHSS01SEl3V3V5V3A4aDVpVGJDQUZiNWJ0aFJNQThNRG53?oc=5"
-    },
-    {
-      "index": 2,
-      "region": "美股",
-      "point": "科技股領漲 納指升逾4%",
-      "detail": "美股全線造好，納斯達克指數在科技股推動下升逾4%，市場氣氛明顯轉強。",
-      "summary": "科技股領漲 納指升逾4% — 美股全線造好，納斯達克指數在科技股推動下升逾4%，市場氣氛明顯轉強。",
-      "source": "Reuters",
-      "published_hkt": "2026-12-18 08:17 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
-    },
-    {
-      "index": 3,
-      "region": "美股",
-      "point": "AI交易熱潮推動美股急升",
-      "detail": "市場對人工智能交易的熱情持續升溫，帶動美國股市全面上揚。",
-      "summary": "AI交易熱潮推動美股急升 — 市場對人工智能交易的熱情持續升溫，帶動美國股市全面上揚。",
-      "source": "Bloomberg",
-      "published_hkt": "2026-12-18 05:35 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
-    },
-    {
-      "index": 4,
-      "region": "美股",
-      "point": "Greenblatt旗下標普500 ETF年均回報約13%",
-      "detail": "Joel Greenblatt旗下公司管理的標普500 ETF，自2020年以來年均回報約13%。",
-      "summary": "Greenblatt旗下標普500 ETF年均回報約13% — Joel Greenblatt旗下公司管理的標普500 ETF，自2020年以來年均回報約13%。",
-      "source": "24/7 Wall St.",
-      "published_hkt": "2026-12-18 05:33 HKT",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWVhMMm5WTFlnQ2xwX3FldFBrTE9WQ0ZVeVFyeXF6TW1pME5sVDQ0aGM5NW1pbjhhblA3b2ZHSFA2TjVtekJEWVFvS0FlWmVnTHQyV3Y5bVVhaC1xTnNCQjRtMW4wT0NhS3MwU2trM3B0RVdMSWZRNkZsUzZTLVk4dnBBekF5SU5LLWUxU0xKSVgtRjEwQy1aakRkYUpoNW54VjZDNHFtaGRieGMwcjhsNkpuVU1uLVFWSnNSdnRfdzgta3ZNQUZua3U0WnlLbWs1QkVRdEQxVm11NGRwcnFIMXB5WDlvMUkyaEhOZnExSm9fb1dVY1hKVDk5TVBUdVRTNnk2UmJ2TEx0QlI1?oc=5"
-    },
-    {
-      "index": 5,
-      "region": "美股",
-      "point": "美股今日上升原因剖析",
-      "detail": "報道分析美國股市當日上升的背後因素，市場整體呈現向好走勢。",
-      "summary": "美股今日上升原因剖析 — 報道分析美國股市當日上升的背後因素，市場整體呈現向好走勢。",
-      "source": "Around Prague",
-      "published_hkt": "2026-12-18 05:32 HKT",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb3AwVHN0bkF2dzdhcVFmY2hlQWhnLW9nNEFUc2xfdHhvODFTaGtUWm1obVdrc2dDYnB3dFFmWVpQaVBNY19oZ3pvWlhudGZPYXdiM1JuZjg2YnYzZjIzRDNmT0hCZzVBWW1IeXdZY3c2Q2ljdDRab2RJNjl0VHJNc3BLVWFpS2kxRVdUR05RU2Mya2F1X1FtVVJVV0hNX2V2YUZnem4yaElQSDV5b3FxbXFR?oc=5"
-    },
-    {
-      "index": 6,
-      "region": "美股",
-      "point": "納指收升4% 科技股主導升勢",
-      "detail": "納斯達克指數收市上升4%，美股在科技股主導下維持強勁升勢。",
-      "summary": "納指收升4% 科技股主導升勢 — 納斯達克指數收市上升4%，美股在科技股主導下維持強勁升勢。",
-      "source": "TradingView",
-      "published_hkt": "2026-12-18 05:08 HKT",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlVJd293Z3lDb3lMb0NJajAtaWxYNG1FLXk1Ukd3Y1o0aEtVWkg0bm93R0MxTE85aktfX1F4cGs5XzViR0c4VFVlUWdBZndDQzQ0SDdpZjRZZ1NFOUw1ZW9XYjRSMTNHcnRBQTFDdkFJbnJWeE93OTJ1c0RpLVhQekRzMzc2OUVPUlNjNjJSR3FKQ0ZxZFYybHJ5UzdKSzBraGxIVUVUcGFDalZXQjdneUl6ZlV0QQ?oc=5"
-    },
-    {
-      "index": 7,
-      "region": "美股",
-      "point": "1%家庭持有半數美股 JD Vance提方案",
-      "detail": "報道指1%家庭持有約一半股票市場，JD Vance就此提出相關改革方案。",
-      "summary": "1%家庭持有半數美股 JD Vance提方案 — 報道指1%家庭持有約一半股票市場，JD Vance就此提出相關改革方案。",
-      "source": "24/7 Wall St.",
-      "published_hkt": "2026-12-18 00:57 HKT",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdktCZ0ZabUhJaW01aEx6dzJSWVJzWXFpWGM2N1NYRHdQbzhhM25jU2o5aTBJMXh6Q0E1VVlsMFc2aWRoS2dHMFAtQTNUSFFZTXJtd2xyb0FpX0ZDZExNNEZnZ2NHdFc2MzRmVWtBNnZhRHJNUG1XLXFqb2RnVmNOanRhVlZmY3hRZXBPZll5b0NvbzVmNWhzci1XVFFKdUk5YnNTTTV3aGxVUktPUUZBbmxxYXhpOEk?oc=5"
-    },
-    {
-      "index": 8,
-      "region": "美股",
-      "point": "標普500 45分鐘增1.5萬億美元",
-      "detail": "美股當日急升，標普500指數在45分鐘內市值增加1.5萬億美元，英偉達、AMD、英特爾及美光等晶片股受關注。",
-      "summary": "標普500 45分鐘增1.5萬億美元 — 美股當日急升，標普500指數在45分鐘內市值增加1.5萬億美元，英偉達、AMD、英特爾及美光等晶片股受關注。",
-      "source": "The Economic Times",
-      "published_hkt": "2026-12-17 23:56 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQckRrbkhSa0x2aXRocGtCRTdEeTY4cEdVbzJJNU1sZ2M2Z21pU1B1TF8ySl9SaDFmOGhaTmp1Zlk1X011aDZTM2U0OVRrREhjOUtycjhuOGo1VVF4U3NjeFhiVkFqM01GVE83by1vLVRHQ3owN2lHX25wM3VpXzNjS3o1ZllsUFdZQmd3OVRyb2hvV0hnNXZRLWJmenkzcExkZ0xEUzJmRjlJWDV1bXN1d3ZZZl93V0pXQnRqWTZYenFXYW5KX29CTk9Xd3VOTGVrVHpRdlByMnBwU1d2Y3N0czVFQWZjUFYtTHlTaC16Q0x6cXA4a3NXeXBHejZob09LdGZ0ZXNVM09XMlRuS2treWc3LUxRcGpGQTJvN1NJQjN2VHo4Z2FwbFBXYndHM0lLODY2TW5YTnhlNXY0eEc2T9IBxgJBVV95cUxNXzZpdGhqeFA5azZ0eGM1SVNKM1N5Qk5NeFE0c2ZOSnZOc1B2MzdCc3V1bllLaW5qRHpmSmpwUHN0elh5Z25EZUM1TFpqaEltZm45MV9XS2Z5el9Fb1JnWTVIRHBtRFdXek9lTFVRb1RBa1R4WTR4aC1JX0Zxcmk3al8ybGFweGxWRkJwT1BDdWIzWUpmcG10TXJLbFJjYUd6ZGZRMEZvRXhlVjNOWjRTWjVYYnRFRzJDQ08tUG14T1lhR2JpbmUzamduM3hvaFEya0VZV1JGcW41N3g3MkdBZVRWckFwcnp3TEh3U3ZYd2dnZEJwSmVtMjByS0lpeEhYMGplNmh3ZlpBUDV4ekRBNU1Md3NGcC00UExOa013elFIVXFzengxQUJpSGJteXZVdUE5RkRVUGRvLUN6QlhjVjJsYW5pdw?oc=5"
-    },
-    {
-      "index": 9,
-      "region": "美股",
-      "point": "標普500與納指急升 30分鐘增1.6萬億美元",
-      "detail": "美國股市當日大幅上揚，標普500及納斯達克指數急升，美股在30分鐘內市值增加1.6萬億美元。",
-      "summary": "標普500與納指急升 30分鐘增1.6萬億美元 — 美國股市當日大幅上揚，標普500及納斯達克指數急升，美股在30分鐘內市值增加1.6萬億美元。",
-      "source": "Coinpaper",
-      "published_hkt": "2026-12-17 23:27 HKT",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZESFdjc2NMcUZVRnFuQkpjYUMzbHhqV3pERTVVR1o3R0hJR2RjbHNWY0FuSW56ZEEtQ3d2UFFQMzFIUGh0eUV6NkRqMVFtOG9DRzhsaDBQVExrd05zVGtQZElIVzY1d25UeFJGRE9HUVhZdm41cUhhX2stS0p4R09PZWNpRmw3SnVwVXJnNDIwbEd5elFBcTVVNkRKUHR5T1ZuTkZn?oc=5"
-    },
-    {
-      "index": 10,
-      "region": "美股",
-      "point": "納指升2.97% 英偉達領漲晶片股",
-      "detail": "納斯達克指數上升2.97%，標普500指數升2.23%，英偉達帶動晶片股造好，市場關注美光表現。",
-      "summary": "納指升2.97% 英偉達領漲晶片股 — 納斯達克指數上升2.97%，標普500指數升2.23%，英偉達帶動晶片股造好，市場關注美光表現。",
-      "source": "Around Prague",
-      "published_hkt": "2026-12-17 23:13 HKT",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZE92SmUxY3lReUtkVGtlTVV0SjJzeU8xd2hKaW0xcHFEWmJ1OUxoVDdxNm1pSUJOSUNpM2ZXVEFaRnBWM05ZLXg2VGZtcGRBVXZxZ2JXVkpzVERlNFVTXzRLaDhRNnp1V0d0ZkRTcm1vcXZJMElUcGpwSVhjN1gycnhnVG10ajV5VXVEclRxbVc0dkhrdXJtdkVkaTIyY3hFUGlKSkVZblRFaXZuQUxlRA?oc=5"
+      "region": "港股",
+      "point": "恒指半日升0.83% 藥股造好",
+      "detail": "恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股上揚，金斯瑞生物科技升逾7%，晶科電子上市首日急升逾50%。",
+      "summary": "恒指半日升0.83% 藥股造好 — 恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股上揚，金斯瑞生物科技升逾7%，晶科電子上市首日急升逾50%。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-18 12:10 HKT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZklVQ19MaVpOU0JKR0MwU25GM2UyZDFJellzZHVEdWlyQm1OSU1iRHZsRlhEUEJvVjFxY0xNc3JLeHZYcmd0ZzdndVE3enFkOHB1bFQtV3JYRjVCX1V5Y1RmeThlOXNPblJmR3FCNEF0QTJDdEVBTFBWTlFtREpxbndrUDBNNDJINUJzNDJZNkJCNHcwdmdxU3dBTTRNVVl2?oc=5"
     }
   ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- 道指飆升逾1050點 納指大漲4% — 美股在科技股帶動下大幅上揚，道瓊斯指數升逾1050點，納斯達克指數漲幅達4%。\n- 科技股領漲 納指升逾4% — 美股全線造好，納斯達克指數在科技股推動下升逾4%，市場氣氛明顯轉強。\n- AI交易熱潮推動美股急升 — 市場對人工智能交易的熱情持續升溫，帶動美國股市全面上揚。\n- Greenblatt旗下標普500 ETF年均回報約13% — Joel Greenblatt旗下公司管理的標普500 ETF，自2020年以來年均回報約13%。\n- 美股今日上升原因剖析 — 報道分析美國股市當日上升的背後因素，市場整體呈現向好走勢。"
+  "text": "【港股市場快訊｜過去12小時】\n\n- 恒指半日升0.83% 藥股造好 — 恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股上揚，金斯瑞生物科技升逾7%，晶科電子上市首日急升逾50%。"
 }
