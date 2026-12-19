@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       market:
-        description: 'Which market to publish? (us or hk)'
+        description: 'Which market to publish? (us, hk, or weekly)'
         required: false
         default: 'auto'
 
@@ -23,10 +23,14 @@ jobs:
         run: |
           US_APPROVED=$(jq -r '.us_approved' ig-status.json)
           HK_APPROVED=$(jq -r '.hk_approved' ig-status.json)
+          WEEKLY_APPROVED=$(jq -r '.weekly_approved // false' ig-status.json)
 
           INPUT_MARKET="${{ github.event.inputs.market }}"
 
-          if [ "$INPUT_MARKET" = "us" ] || [ "$US_APPROVED" = "true" ]; then
+          if [ "$INPUT_MARKET" = "weekly" ] || [ "$WEEKLY_APPROVED" = "true" ]; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+            echo "market=weekly" >> "$GITHUB_OUTPUT"
+          elif [ "$INPUT_MARKET" = "us" ] || [ "$US_APPROVED" = "true" ]; then
             echo "publish=true" >> "$GITHUB_OUTPUT"
             echo "market=us" >> "$GITHUB_OUTPUT"
           elif [ "$INPUT_MARKET" = "hk" ] || [ "$HK_APPROVED" = "true" ]; then
@@ -54,17 +58,22 @@ jobs:
         id: gen_news
         run: |
           if [ -f "latest_post.json" ]; then
-            echo "📌 直接讀取 latest_post.json 的已選項目（包含 point + detail，不經舊版 script）"
+            echo "📌 直接讀取 latest_post.json 的已選項目（point + detail）"
             python3 -c 'import json; d=json.load(open("latest_post.json", encoding="utf-8")); cs={int(c["index"]):c for c in d.get("candidates",[]) if "index" in c}; sel=d.get("selected_indices") or list(cs.keys())[:5]; items=[{"point":cs[int(i)].get("point") or cs[int(i)].get("summary",""),"detail":cs[int(i)].get("detail","")} for i in sel if int(i) in cs]; items=items or [{"point":l.strip()[2:].strip(),"detail":""} for l in d.get("text","").splitlines() if l.strip().startswith("- ")]; json.dump(items[:5], open("/tmp/latest_news.json","w",encoding="utf-8"), ensure_ascii=False)'
             LATEST_JSON=$(cat /tmp/latest_news.json | jq -c .)
             echo "news_json=$LATEST_JSON" >> "$GITHUB_OUTPUT"
+          elif [ -f "custom_post.txt" ]; then
+            echo "📝 使用 custom_post.txt 審批／重寫內容"
+            node scripts/process-custom-text.js
+            CUSTOM_JSON=$(cat /tmp/custom_news.json | jq -c .)
+            echo "news_json=$CUSTOM_JSON" >> "$GITHUB_OUTPUT"
           else
             echo "[]" > /tmp/empty_news.json
             echo "news_json=[]" >> "$GITHUB_OUTPUT"
           fi
 
-          # 順便清理暫存 custom_post.txt（如有）
           if [ -f "custom_post.txt" ]; then
+            rm -f custom_post.txt
             git config user.name "github-actions"
             git config user.email "actions@github.com"
             git checkout -- package.json package-lock.json || true
@@ -78,8 +87,8 @@ jobs:
         if: steps.check.outputs.publish == 'true'
         env:
           NEWS_DATA: ${{ steps.gen_news.outputs.news_json }}
-          HEADER_TITLE: ${{ steps.check.outputs.market == 'us' && '今日AI財經快報 - 美股' || '今日AI財經快報 - 港股' }}
-          MARKET_LABEL: ${{ steps.check.outputs.market == 'us' && 'US MARKET' || 'HK MARKET' }}
+          HEADER_TITLE: ${{ steps.check.outputs.market == 'weekly' && '本週財經週報' || (steps.check.outputs.market == 'us' && '今日AI財經快報 - 美股' || '今日AI財經快報 - 港股') }}
+          MARKET_LABEL: ${{ steps.check.outputs.market == 'weekly' && 'WEEKLY BRIEF' || (steps.check.outputs.market == 'us' && 'US MARKET' || 'HK MARKET') }}
         run: |
           node scripts/generate-ig-images.js
 
@@ -106,7 +115,7 @@ jobs:
           git checkout -- package.json package-lock.json || true
           git checkout main
           git pull --rebase origin main
-          jq '.us_approved = false | .hk_approved = false' ig-status.json > /tmp/ig-status.json
+          jq '.us_approved = false | .hk_approved = false | .weekly_approved = false' ig-status.json > /tmp/ig-status.json
           mv /tmp/ig-status.json ig-status.json
           git add ig-status.json
           git commit -m "Reset approval status" || echo "No changes"
