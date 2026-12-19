@@ -1,7 +1,118 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-19 17:00:39 HKT",
+  "market": "WEEKLY",
+  "generated_at_hkt": "2026-12-20 00:33:19 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【港股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "港股",
+      "point": "恒指半日升0.83% 藥股領漲",
+      "detail": "恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股造好，金斯瑞生物科技升逾7%；晶科電子上市首日暴升逾50%。",
+      "summary": "恒指半日升0.83% 藥股領漲 — 恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股造好，金斯瑞生物科技升逾7%；晶科電子上市首日暴升逾50%。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-18 12:10 HKT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZklVQ19MaVpOU0JKR0MwU25GM2UyZDFJellzZHVEdWlyQm1OSU1iRHZsRlhEUEJvVjFxY0xNc3JLeHZYcmd0ZzdndVE3enFkOHB1bFQtV3JYRjVCX1V5Y1RmeThlOXNPblJmR3FCNEF0QTJDdEVBTFBWTlFtREpxbndrUDBNNDJINUJzNDJZNkJCNHcwdmdxU3dBTTRNVVl2?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "美股",
+      "point": "華爾街最大泡沫非AI正破裂",
+      "detail": "The Motley Fool指華爾街最大泡沫並非AI，而是另一資產類別，正於投資者眼前破裂，惟報道未點名具體資產。",
+      "summary": "華爾街最大泡沫非AI正破裂 — The Motley Fool指華爾街最大泡沫並非AI，而是另一資產類別，正於投資者眼前破裂，惟報道未點名具體資產。",
+      "source": "The Motley Fool",
+      "published_hkt": "2026-12-19 22:06 HKT",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdTA2WnJSYTc2anBnT3FwSmhxc0w1d1RpNTJKNkRINk0tbHVLY0p3OS13R0REamNDeVB0QlBKMmgxb0ZjSDRYX1E3SGpucVdzbFhkSU80WU1FVkNxc040OE82aUhBNzFkNEYweWJrQzhfOC1UX3JINjBKMUh1QWlfWlRlUGh2OG9UaXE5eFR1aFJHcVc1S3p3eVdDODNmYTRPZ2NqVklxRXczQTdTdzMyYzVtQ0dCZ3dJY1I4Z0xTcFI1bTVIUFJodG8yb2lXLXM?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "美股三大指數齊升 納指漲1.92%",
+      "detail": "美股三大指數全線上升，納斯達克指數升1.92%；Anthropic市值突破2萬億美元；記憶體股逆市急挫。",
+      "summary": "美股三大指數齊升 納指漲1.92% — 美股三大指數全線上升，納斯達克指數升1.92%；Anthropic市值突破2萬億美元；記憶體股逆市急挫。",
+      "source": "BigGo Finance",
+      "published_hkt": "2026-12-19 17:05 HKT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5odEUtaFJTU3l4a1R0TmlkYjlId0VMRVdGSmF2QUdCeGwzeUQ2U2hjYlBwZG40NUFFZTBMUnVWRjFFczNhQkVVUDVLY2lJZHpuYjQ3VHNTaUluTnVGV2pRa2N6SWphZFUwVU1USWR0VVRObVFmUlE?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "高盛警告1月初四大支柱齊撤",
+      "detail": "高盛警告支撐美股升勢的四大支柱將於1月初同時撤走；聖誕行情愈強，聯儲局1月加息機會愈高。",
+      "summary": "高盛警告1月初四大支柱齊撤 — 高盛警告支撐美股升勢的四大支柱將於1月初同時撤走；聖誕行情愈強，聯儲局1月加息機會愈高。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-19 14:18 HKT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHpYaGZ2YzhwcUpRVlRmV0w4VjZTcnZ6SHZ0WVpnd1lPbE50aTdXZlNSeGNzYnI2WXlWME1XMVVpWllIbEJyMVZIcU9sM2JuYkhNV1k1OHIwT2RnNnJ6NGg1ME9zbmpQSzhlLWdzLUt2aEo2M0xVa044NzFMRzh4X3JDSWlyQmVYT1RqZS0tbUtYV1pLWGl2eGRB?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "通脹數據領銜假期縮短交易週",
+      "detail": "路透指假期縮短交易週由通脹數據領銜，投資者憧憬聖誕行情，市場聚焦最新通脹讀數。",
+      "summary": "通脹數據領銜假期縮短交易週 — 路透指假期縮短交易週由通脹數據領銜，投資者憧憬聖誕行情，市場聚焦最新通脹讀數。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-19 10:21 HKT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "納指一週暴升5.5% 華爾街歷史性反彈",
+      "detail": "納斯達克指數一週累升5.5%，華爾街展開歷史性反彈，扭轉早前跌勢。",
+      "summary": "納指一週暴升5.5% 華爾街歷史性反彈 — 納斯達克指數一週累升5.5%，華爾街展開歷史性反彈，扭轉早前跌勢。",
+      "source": "Coinpaper",
+      "published_hkt": "2026-12-19 09:58 HKT",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0paT1VDUEY2SVp5NmJyYTBUdEVOZ2pNTmtoQjVtaUItS2xZMDdXanBkWFVwbUdJMjBCSTlYQ2dHNGJVeWI4LTJRNnE5eEZqakNTVUxueEh2VlVVcXFGQWRYa3J2UmplOVA2M2pqdlVsUlZidUtaQ0ktSTJ4Z0lYaktSVDVqV08yMWF0X1F5dzhVWi1IMlFtOUlZVQ?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "標指收市突破7300點",
+      "detail": "美股升逾1%，標普500指數收市突破7,300點關口。",
+      "summary": "標指收市突破7300點 — 美股升逾1%，標普500指數收市突破7,300點關口。",
+      "source": "Anadolu Ajansı",
+      "published_hkt": "2026-12-19 07:42 HKT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3pwV05OU1dwaUQ0dldac3FxOEd2ejNURWhwd2dsSFlVcm5TMHVyY1E1TE50ZGFobmlOY1lPS2pTNFNGYjQ0WTRCa1M3elB4QlFoUVdmZmpNMl9Lcl91YXpOa09PenFQY2RtZGFGTmVtdFJkQ0ZoZUItNWdKZVVyci1vS0liSFVrbnNic25PN3MzZw?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "標指納指三日升幅2025年4月最強",
+      "detail": "標普500指數與納斯達克綜合指數錄得自2025年4月以來最強三日升幅。",
+      "summary": "標指納指三日升幅2025年4月最強 — 標普500指數與納斯達克綜合指數錄得自2025年4月以來最強三日升幅。",
+      "source": "Beinsure",
+      "published_hkt": "2026-12-19 07:04 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWVHYTdrRkhnX1k3bk5ic3hiQ3pEMzdBTVl6enhfMGZxQWVQdzhpOU9ENzBZVDQzbTBiUnNQVXE0NUN3V0U0RUFZZXc2SmpnTHBtMjY4ZXVHVVF2Y0ZYal84cDBMZTRwd1QzaVpoaHY3Tmt2M2RxdzVVb21iUml3bHI1ZE9HeVpiZW13NVh4eEJnbXJOWmk0b1BVeU1SZFA1c1dNVjVFWTF5Zw?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "道指飆846點 標指破7300",
+      "detail": "標普500指數突破7,300點，道瓊斯指數飆升846點，納斯達克指數同步急漲，蘋果等股份帶動升勢。",
+      "summary": "道指飆846點 標指破7300 — 標普500指數突破7,300點，道瓊斯指數飆升846點，納斯達克指數同步急漲，蘋果等股份帶動升勢。",
+      "source": "The Economic Times",
+      "published_hkt": "2026-12-19 02:33 HKT",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNeVh6V0o0YkpkcV9xQXlheXdja2x4S1FkVnc2YUJtTWp3SGg2dFotc1ZEWmIxR28wUXplVy1HZVZMUVNic2RhRkEyd2xDUGhGNUZrVGdKckR1SjNLTFBuMmJieW9kUlA5M3MwX1FqbXkzQXM5ZjlReDRFNzN5SXRlZXk3U3paaDV4U3ZfNVQ0Sng3ZmIzMU9qQkQzU3V3ZkVrZ0ptTmgxUkM4Ql9hMnVQT29TYmdfNEVtdTdVV1F4Z3hQT2oxOHFNMzRiR0tXa20zbFhlRVFjbm53ZzExc3ZUd1dJZ2lNR2RtMmE1R1cxSVA4WHg3ZWw1TVZNYmN4Q1Z4aVFCU3dpc0lKdnVqQldsYU9hdXEycVY3dlFMUE45Y1ZTQXlEZTBCUzlJcTTSAbICQVVfeXFMTjFzRjVJWTdxaUxHUVVLdWZVZHpPeVlnTkU3YUVnWGYxOVVmTDdxUTZCTlhjQzlFTVNwWnQ0SkpwVV9rUUhrbHQ0dkR5TVIyTmFFTlU5OEJ3aTV3TzVwTGExUWktU29kUUZ6bW9vVHVGUEpicWZiWkhweVhCb09pU3poNm9IVGJCMUtIbEw4d3R5SzBLOVRnVkZ3aV9jeDFBSmRlSmxOQTFHcnBUb01GQVp2WTRvRFJ6QUNPc29GdHhqbzVjdkp2bWRqeFBGS1VHMnp6Q0VHUG9fems4YllQUWNDZWJxa0gydkZaWlpBXzFrVkJ2RGRCSEpDbi0zTm84dmIyNXN4UVAtNDczYThTVGpIenkzb2JrUTlFSFg2WGtfV284SDFEZ01BQUFEbFdxU0V3?oc=5"
+    },
+    {
+      "index": 10,
+      "region": "美股",
+      "point": "AI憂慮緩和 標指三日最佳",
+      "detail": "美股反彈，標普500指數邁向自2025年以來最佳三日走勢，AI憂慮緩和帶動市場情緒。",
+      "summary": "AI憂慮緩和 標指三日最佳 — 美股反彈，標普500指數邁向自2025年以來最佳三日走勢，AI憂慮緩和帶動市場情緒。",
+      "source": "Quartz",
+      "published_hkt": "2026-12-19 02:28 HKT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NZlQtMmhKdTFreVVZeGdXRmF3SzhNN0RPdWZhWkl3ZHZKdWQybEItbkkzZE9OenM3WW1uTXpvSXloN1p4NUNtTG1HOUZjdFFpYmxVRU5VcUxlVU5YMUZWRWgzaE5TczVWdWtPUC11VHMxQko5OWRn?oc=5"
+    },
+    {
+      "index": 11,
+      "region": "本週總結",
+      "point": "本週核心",
+      "detail": "美股三日強勢反彈、標指破7,300點與AI憂慮緩和撐場，對比高盛警告1月初四大支柱齊撤及聯儲局加息變數。",
+      "summary": "本週核心 — 美股三日強勢反彈、標指破7,300點與AI憂慮緩和撐場，對比高盛警告1月初四大支柱齊撤及聯儲局加息變數。",
+      "source": "週報摘要",
+      "published_hkt": "2026-12-20 00:33 HKT",
+      "url": ""
+    }
+  ],
+  "text": "【本週財經週報｜港股及美股焦點】\n\n- 恒指半日升0.83% 藥股領漲 — 恒生指數半日升0.83%，科技指數升幅收窄至0.02%；藥股造好，金斯瑞生物科技升逾7%；晶科電子上市首日暴升逾50%。\n- 華爾街最大泡沫非AI正破裂 — The Motley Fool指華爾街最大泡沫並非AI，而是另一資產類別，正於投資者眼前破裂，惟報道未點名具體資產。\n- 美股三大指數齊升 納指漲1.92% — 美股三大指數全線上升，納斯達克指數升1.92%；Anthropic市值突破2萬億美元；記憶體股逆市急挫。\n- 高盛警告1月初四大支柱齊撤 — 高盛警告支撐美股升勢的四大支柱將於1月初同時撤走；聖誕行情愈強，聯儲局1月加息機會愈高。\n- 通脹數據領銜假期縮短交易週 — 路透指假期縮短交易週由通脹數據領銜，投資者憧憬聖誕行情，市場聚焦最新通脹讀數。"
 }
