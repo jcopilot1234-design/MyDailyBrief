@@ -1,30 +1,80 @@
 {
-  "market": "US",
-  "generated_at_hkt": "2026-12-19 08:00:42 HKT",
+  "market": "WEEKLY",
+  "generated_at_hkt": "2026-12-19 15:17:30 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
+      "region": "港股",
+      "point": "恒指半日升0.83% 藥股造好",
+      "detail": "恒生科技指數升幅收窄至0.02%，藥明生物升逾7%，新股晶科儲能科技首日掛牌急升逾50%。",
+      "summary": "恒指半日升0.83% 藥股造好 — 恒生科技指數升幅收窄至0.02%，藥明生物升逾7%，新股晶科儲能科技首日掛牌急升逾50%。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-18 12:10 HKT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZklVQ19MaVpOU0JKR0MwU25GM2UyZDFJellzZHVEdWlyQm1OSU1iRHZsRlhEUEJvVjFxY0xNc3JLeHZYcmd0ZzdndVE3enFkOHB1bFQtV3JYRjVCX1V5Y1RmeThlOXNPblJmR3FCNEF0QTJDdEVBTFBWTlFtREpxbndrUDBNNDJINUJzNDJZNkJCNHcwdmdxU3dBTTRNVVl2?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "港股",
+      "point": "摩根恒生港股通50ETF技術分析",
+      "detail": "摩根恒生港股通50交易所買賣基金單位（上交所：520950）的技術分析報告。",
+      "summary": "摩根恒生港股通50ETF技術分析 — 摩根恒生港股通50交易所買賣基金單位（上交所：520950）的技術分析報告。",
+      "source": "TradingView",
+      "published_hkt": "2026-12-18 04:07 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QSlU1eU9VYnFvMm01OFhjU0lzV3NkU2RpV2NnRk5JQy1GTmZLZlVsdnM1eVlJVmNreVZ1VTJTZVlsNFpxMG11TnZ1NFF1MF82cXVncTFnbWVPd2x3OGh6RDdnTm1LOVkx?oc=5"
+    },
+    {
+      "index": 3,
       "region": "美股",
-      "point": "美股三大指數齊升逾1%",
-      "detail": "標普500指數收市突破7,300點關口，美股整體升幅超過1%。",
-      "summary": "美股三大指數齊升逾1% — 標普500指數收市突破7,300點關口，美股整體升幅超過1%。",
+      "point": "通脹數據成假期短周焦點",
+      "detail": "華爾街本周聚焦通脹數據，投資者期望假期縮短交易周出現聖誕升市。",
+      "summary": "通脹數據成假期短周焦點 — 華爾街本周聚焦通脹數據，投資者期望假期縮短交易周出現聖誕升市。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-19 10:21 HKT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "納指一周急升5.5%",
+      "detail": "納斯達克指數一周內上升5.5%，華爾街股市展開歷史性反彈。",
+      "summary": "納指一周急升5.5% — 納斯達克指數一周內上升5.5%，華爾街股市展開歷史性反彈。",
+      "source": "Coinpaper",
+      "published_hkt": "2026-12-19 09:58 HKT",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0paT1VDUEY2SVp5NmJyYTBUdEVOZ2pNTmtoQjVtaUItS2xZMDdXanBkWFVwbUdJMjBCSTlYQ2dHNGJVeWI4LTJRNnE5eEZqakNTVUxueEh2VlVVcXFGQWRYa3J2UmplOVA2M2pqdlVsUlZidUtaQ0ktSTJ4Z0lYaktSVDVqV08yMWF0X1F5dzhVWi1IMlFtOUlZVQ?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "美股三大指數全周高收",
+      "detail": "人工智能相關交易反彈帶動美股三大指數全周向上，市場關注ANT、BB、MSFT及NKE。",
+      "summary": "美股三大指數全周高收 — 人工智能相關交易反彈帶動美股三大指數全周向上，市場關注ANT、BB、MSFT及NKE。",
+      "source": "TradingView",
+      "published_hkt": "2026-12-19 09:02 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSzZ4Szkzdm45Mzd3WTRYV25PaFRCbHEzLXRYc0dUaUE0YWtlVzV6ZF8xMURqTUprTWhKX1JBZmRkaVRYNUZuTFNjaUpsWGFnMnd4b1E0RnpYZ1BOS1hSclRUVExzeElJYmh0LVJYS3pIMmpwSlJ5SDV1UGFka0dhbTJXNXRZaVJYUXdQV0gyLWNHWFU1NkgzcTFNZEQ4ck5EaFRidERIZEQ1aEdfSlRISTZHcExtN19aN0xtS0Vtbk8tbHZNbHlkdS05Ukx5Uktsejl3N1A3a3RhREk?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "美股連升三日 美光拖累晶片股",
+      "detail": "美股連續第三個交易日收高，但美光科技表現拖累晶片股升勢。",
+      "summary": "美股連升三日 美光拖累晶片股 — 美股連續第三個交易日收高，但美光科技表現拖累晶片股升勢。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-19 08:26 HKT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "標指收市升破7300點",
+      "detail": "美股三大指數升逾1%，標普500指數收市報7,300點以上。",
+      "summary": "標指收市升破7300點 — 美股三大指數升逾1%，標普500指數收市報7,300點以上。",
       "source": "Anadolu Ajansı",
       "published_hkt": "2026-12-19 07:42 HKT",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3pwV05OU1dwaUQ0dldac3FxOEd2ejNURWhwd2dsSFlVcm5TMHVyY1E1TE50ZGFobmlOY1lPS2pTNFNGYjQ0WTRCa1M3elB4QlFoUVdmZmpNMl9Lcl91YXpOa09PenFQY2RtZGFGTmVtdFJkQ0ZoZUItNWdKZVVyci1vS0liSFVrbnNic25PN3MzZw?oc=5"
     },
     {
-      "index": 2,
-      "region": "美股",
-      "point": "通脹數據成假期短周焦點",
-      "detail": "投資者期待聖誕行情，本周焦點落在通脹數據，市場交投因假期縮短。",
-      "summary": "通脹數據成假期短周焦點 — 投資者期待聖誕行情，本周焦點落在通脹數據，市場交投因假期縮短。",
-      "source": "Reuters",
-      "published_hkt": "2026-12-19 07:27 HKT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5"
-    },
-    {
-      "index": 3,
+      "index": 8,
       "region": "美股",
       "point": "標指納指三日升幅最強",
       "detail": "標普500指數與納斯達克綜合指數錄得自2025年4月以來最強三日升幅。",
@@ -34,75 +84,25 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWVHYTdrRkhnX1k3bk5ic3hiQ3pEMzdBTVl6enhfMGZxQWVQdzhpOU9ENzBZVDQzbTBiUnNQVXE0NUN3V0U0RUFZZXc2SmpnTHBtMjY4ZXVHVVF2Y0ZYal84cDBMZTRwd1QzaVpoaHY3Tmt2M2RxdzVVb21iUml3bHI1ZE9HeVpiZW13NVh4eEJnbXJOWmk0b1BVeU1SZFA1c1dNVjVFWTF5Zw?oc=5"
     },
     {
-      "index": 4,
+      "index": 9,
       "region": "美股",
-      "point": "美光拖累晶片股仍無阻升勢",
-      "detail": "華爾街升勢延續，儘管美光股價下挫，納斯達克指數本周仍升5.5%。",
-      "summary": "美光拖累晶片股仍無阻升勢 — 華爾街升勢延續，儘管美光股價下挫，納斯達克指數本周仍升5.5%。",
-      "source": "bloomingbit",
-      "published_hkt": "2026-12-19 06:55 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4walZJb1MyTFVwaXVTN1lVOGJSRGpRdXV1YUF0UlJIc2s0NS1kS0JUS05zYWNqcjRCYlhfUWZ3Ymc3b2Jja3VRYzREQ2hxS1VZMWlSYg?oc=5"
-    },
-    {
-      "index": 5,
-      "region": "美股",
-      "point": "美股三日連升創兩年最佳",
-      "detail": "美股收市走高，錄得自兩年前4月以來最佳三日連續升幅。",
-      "summary": "美股三日連升創兩年最佳 — 美股收市走高，錄得自兩年前4月以來最佳三日連續升幅。",
-      "source": "Toledo Blade",
-      "published_hkt": "2026-12-19 06:45 HKT",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQS1mSHhRS3lESmNHQWZiVGRnZ2JGT18yN1JTTkFoOWEzcHhzYUdnS2tDUjJCbEYzVklpb3lwUldzTkNuQXdRRnlwTDN1QVFIRG5scVJpRXVqSEoyUWZha3ROR3pHS0JkMV9hbEtDQXI0RDQ5QjBudVRYbkpOSGlOSkdmTWFFeEU0SjdTMXBFQWlOanF4WFpLQ3JxTlZhMlgzT1lTa0E1Um9JMWhaR3lWbFlva0s4Y2dYLTZVdlZvOWNGRXFkeHFBaDhBVnZwV05pUDUtYVhjQXBmaUU?oc=5"
-    },
-    {
-      "index": 6,
-      "region": "美股",
-      "point": "美股連升三日美光壓晶片股",
-      "detail": "美股連續第三日收高，但美光表現拖累晶片股升勢。",
-      "summary": "美股連升三日美光壓晶片股 — 美股連續第三日收高，但美光表現拖累晶片股升勢。",
-      "source": "Reuters",
-      "published_hkt": "2026-12-19 05:44 HKT",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5"
-    },
-    {
-      "index": 7,
-      "region": "美股",
-      "point": "標指破7300道指飆846點",
-      "detail": "標普500指數突破7,300點，道指大升846點，納斯達克指數同步上揚。",
-      "summary": "標指破7300道指飆846點 — 標普500指數突破7,300點，道指大升846點，納斯達克指數同步上揚。",
-      "source": "The Economic Times",
-      "published_hkt": "2026-12-19 02:33 HKT",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNeVh6V0o0YkpkcV9xQXlheXdja2x4S1FkVnc2YUJtTWp3SGg2dFotc1ZEWmIxR28wUXplVy1HZVZMUVNic2RhRkEyd2xDUGhGNUZrVGdKckR1SjNLTFBuMmJieW9kUlA5M3MwX1FqbXkzQXM5ZjlReDRFNzN5SXRlZXk3U3paaDV4U3ZfNVQ0Sng3ZmIzMU9qQkQzU3V3ZkVrZ0ptTmgxUkM4Ql9hMnVQT29TYmdfNEVtdTdVV1F4Z3hQT2oxOHFNMzRiR0tXa20zbFhlRVFjbm53ZzExc3ZUd1dJZ2lNR2RtMmE1R1cxSVA4WHg3ZWw1TVZNYmN4Q1Z4aVFCU3dpc0lKdnVqQldsYU9hdXEycVY3dlFMUE45Y1ZTQXlEZTBCUzlJcTTSAbICQVVfeXFMTjFzRjVJWTdxaUxHUVVLdWZVZHpPeVlnTkU3YUVnWGYxOVVmTDdxUTZCTlhjQzlFTVNwWnQ0SkpwVV9rUUhrbHQ0dkR5TVIyTmFFTlU5OEJ3aTV3TzVwTGExUWktU29kUUZ6bW9vVHVGUEpicWZiWkhweVhCb09pU3poNm9IVGJCMUtIbEw4d3R5SzBLOVRnVkZ3aV9jeDFBSmRlSmxOQTFHcnBUb01GQVp2WTRvRFJ6QUNPc29GdHhqbzVjdkp2bWRqeFBGS1VHMnp6Q0VHUG9fems4YllQUWNDZWJxa0gydkZaWlpBXzFrVkJ2RGRCSEpDbi0zTm84dmIyNXN4UVAtNDczYThTVGpIenkzb2JrUTlFSFg2WGtfV284SDFEZ01BQUFEbFdxU0V3?oc=5"
-    },
-    {
-      "index": 8,
-      "region": "美股",
-      "point": "AI憂慮緩和標指迎最佳三日",
-      "detail": "市場對人工智能的憂慮減退，標普500指數邁向自2025年以來最佳三日表現。",
-      "summary": "AI憂慮緩和標指迎最佳三日 — 市場對人工智能的憂慮減退，標普500指數邁向自2025年以來最佳三日表現。",
+      "point": "AI憂慮緩和 標指迎最佳三日",
+      "detail": "人工智能憂慮降溫帶動美股反彈，標普500指數邁向自2025年以來最佳三日表現。",
+      "summary": "AI憂慮緩和 標指迎最佳三日 — 人工智能憂慮降溫帶動美股反彈，標普500指數邁向自2025年以來最佳三日表現。",
       "source": "Quartz",
       "published_hkt": "2026-12-19 02:28 HKT",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NZlQtMmhKdTFreVVZeGdXRmF3SzhNN0RPdWZhWkl3ZHZKdWQybEItbkkzZE9OenM3WW1uTXpvSXloN1p4NUNtTG1HOUZjdFFpYmxVRU5VcUxlVU5YMUZWRWgzaE5TczVWdWtPUC11VHMxQko5OWRn?oc=5"
     },
     {
-      "index": 9,
+      "index": 10,
       "region": "美股",
       "point": "聯儲局2026年第二次加息",
-      "detail": "聯儲局不理總統特朗普反對，於2026年第二次加息，歷史走勢值得關注。",
-      "summary": "聯儲局2026年第二次加息 — 聯儲局不理總統特朗普反對，於2026年第二次加息，歷史走勢值得關注。",
+      "detail": "聯儲局不理會總統特朗普，進行2026年第二次加息，歷史走勢顯示股市後續表現值得關注。",
+      "summary": "聯儲局2026年第二次加息 — 聯儲局不理會總統特朗普，進行2026年第二次加息，歷史走勢顯示股市後續表現值得關注。",
       "source": "The Motley Fool",
       "published_hkt": "2026-12-19 00:15 HKT",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd0hGQmM0OWtLelpFX0FUNEFRVml6alYzdzNEb3RFRXNCR2x0N1lheGpLTHFqbmt5X2ZybmtWTlhIbmpZZ1U0LXdoRVN5QWQ3WEJJdXRkX212YjBkanBNUUE0UTJGb1JITXQ1Q3hrNVRkbi04U1FTaHBQanhXMzB3bDh0eFEwdjRkVFJZUzNvN25tU241OE5fTnM5amZZeHpza2Q5a3g1WjBGeTh6SWxnX1VjS0loeVFWd010UzVEc2JNU2wwVWVOMW9SaVd5VjFrWWVZTXZyOTIzNHdkZll2aHl4OXpJWFRSUzRrSXh3?oc=5"
-    },
-    {
-      "index": 10,
-      "region": "美股",
-      "point": "道指標指納指連升三日",
-      "detail": "道瓊斯指數、標普500指數及納斯達克綜合指數連續第三個交易日上升。",
-      "summary": "道指標指納指連升三日 — 道瓊斯指數、標普500指數及納斯達克綜合指數連續第三個交易日上升。",
-      "source": "CNBC TV18",
-      "published_hkt": "2026-12-18 23:15 HKT",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZXJMaEN6ZWgyMEZ2UXZBcllyWnlLRjF0Tkk1UzFWSmROYW15Q3BQUTdFSjVRUGtWZ0tJVjhMaXZWRmx6ZG93T0dGLVJSSUpmWEtEQ2ZnVzFGS1JLS3Q2a09UM1RmNGk5RzJrdFpwVUhPSGJ4QV9xNmJpT1hwU28zN0lhSUVTa3dqcU9jZ3Z1ZTBRbHotdW12bVlFcGpjczh5VllxMzIyOUFoQWpaOGpmcVM4cmo1bG1GX2lOTXlHbGdqMU1uTlNN0gHMAUFVX3lxTE53ZElvbzM0a1dPdHZ2bnBIYzItbXZfOTktaVRMei1mdjRQZk45b1RVVkdWVm9VWnF4R2FESlNGY3gxeUdpVW1YcHVlb2dvUENfOTk2VG5LUGNaNzRIT3NiN2x1V2ROVEpwZTNCOVA2ZW43MlR5Wnc5SHd5YW9CZ1pvRFh5aW82VkJheWNhcV9LUF9lekNKcjdUZjdWWjV3R2dENEppcDd3aTJwVy1pVDVHRVNNbjBHa0VrQUFCNG92VVFBcWZrM0stM3hEZw?oc=5"
     }
   ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- 美股三大指數齊升逾1% — 標普500指數收市突破7,300點關口，美股整體升幅超過1%。\n- 通脹數據成假期短周焦點 — 投資者期待聖誕行情，本周焦點落在通脹數據，市場交投因假期縮短。\n- 標指納指三日升幅最強 — 標普500指數與納斯達克綜合指數錄得自2025年4月以來最強三日升幅。\n- 美光拖累晶片股仍無阻升勢 — 華爾街升勢延續，儘管美光股價下挫，納斯達克指數本周仍升5.5%。\n- 美股三日連升創兩年最佳 — 美股收市走高，錄得自兩年前4月以來最佳三日連續升幅。"
+  "text": "【每週財經週報｜港股及美股一週焦點】\n\n- 恒指半日升0.83% 藥股造好 — 恒生科技指數升幅收窄至0.02%，藥明生物升逾7%，新股晶科儲能科技首日掛牌急升逾50%。\n- 摩根恒生港股通50ETF技術分析 — 摩根恒生港股通50交易所買賣基金單位（上交所：520950）的技術分析報告。\n- 通脹數據成假期短周焦點 — 華爾街本周聚焦通脹數據，投資者期望假期縮短交易周出現聖誕升市。\n- 納指一周急升5.5% — 納斯達克指數一周內上升5.5%，華爾街股市展開歷史性反彈。\n- 美股三大指數全周高收 — 人工智能相關交易反彈帶動美股三大指數全周向上，市場關注ANT、BB、MSFT及NKE。"
 }
