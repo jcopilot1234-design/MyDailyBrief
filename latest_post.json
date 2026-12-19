@@ -1,7 +1,7 @@
 {
   "market": "WEEKLY",
   "generated_at_hkt": "2026-12-19 15:17:30 HKT",
-  "status": "pending_approval",
+  "status": "approved",
   "candidates": [
     {
       "index": 1,
@@ -104,5 +104,12 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd0hGQmM0OWtLelpFX0FUNEFRVml6alYzdzNEb3RFRXNCR2x0N1lheGpLTHFqbmt5X2ZybmtWTlhIbmpZZ1U0LXdoRVN5QWQ3WEJJdXRkX212YjBkanBNUUE0UTJGb1JITXQ1Q3hrNVRkbi04U1FTaHBQanhXMzB3bDh0eFEwdjRkVFJZUzNvN25tU241OE5fTnM5amZZeHpza2Q5a3g1WjBGeTh6SWxnX1VjS0loeVFWd010UzVEc2JNU2wwVWVOMW9SaVd5VjFrWWVZTXZyOTIzNHdkZll2aHl4OXpJWFRSUzRrSXh3?oc=5"
     }
   ],
-  "text": "【每週財經週報｜港股及美股一週焦點】\n\n- 恒指半日升0.83% 藥股造好 — 恒生科技指數升幅收窄至0.02%，藥明生物升逾7%，新股晶科儲能科技首日掛牌急升逾50%。\n- 摩根恒生港股通50ETF技術分析 — 摩根恒生港股通50交易所買賣基金單位（上交所：520950）的技術分析報告。\n- 通脹數據成假期短周焦點 — 華爾街本周聚焦通脹數據，投資者期望假期縮短交易周出現聖誕升市。\n- 納指一周急升5.5% — 納斯達克指數一周內上升5.5%，華爾街股市展開歷史性反彈。\n- 美股三大指數全周高收 — 人工智能相關交易反彈帶動美股三大指數全周向上，市場關注ANT、BB、MSFT及NKE。"
+  "text": "【每週財經週報｜港股及美股一週焦點】\n\n- 摩根恒生港股通50ETF技術分析 — 摩根恒生港股通50交易所買賣基金單位（上交所：520950）的技術分析報告。\n- 通脹數據成假期短周焦點 — 華爾街本周聚焦通脹數據，投資者期望假期縮短交易周出現聖誕升市。\n- 美股三大指數全周高收 — 人工智能相關交易反彈帶動美股三大指數全周向上，市場關注ANT、BB、MSFT及NKE。\n- 標指收市升破7300點 — 美股三大指數升逾1%，標普500指數收市報7,300點以上。\n- 聯儲局2026年第二次加息 — 聯儲局不理會總統特朗普，進行2026年第二次加息，歷史走勢顯示股市後續表現值得關注。",
+  "selected_indices": [
+    2,
+    3,
+    5,
+    7,
+    10
+  ]
 }
