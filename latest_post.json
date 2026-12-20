@@ -1,38 +1,7 @@
 {
-  "market": "US",
-  "generated_at_hkt": "2026-12-20 08:00:41 HKT",
+  "market": "HK",
+  "generated_at_hkt": "2026-12-20 17:00:41 HKT",
   "status": "pending_approval",
-  "candidates": [
-    {
-      "index": 1,
-      "region": "美股",
-      "point": "聯儲局12月跌市期間加息",
-      "detail": "聯儲局在12月美股拋售期間加息，The Motley Fool引述歷史數據，分析2027年美股可能出現的走勢。",
-      "summary": "聯儲局12月跌市期間加息 — 聯儲局在12月美股拋售期間加息，The Motley Fool引述歷史數據，分析2027年美股可能出現的走勢。",
-      "source": "The Motley Fool",
-      "published_hkt": "2026-12-20 01:46 HKT",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5"
-    },
-    {
-      "index": 2,
-      "region": "美股",
-      "point": "標指有望連續三年升逾20%",
-      "detail": "Rich Picks Daily指標普500指數有望連續第三年錄得20%升幅，為自1930年代末以來首次。",
-      "summary": "標指有望連續三年升逾20% — Rich Picks Daily指標普500指數有望連續第三年錄得20%升幅，為自1930年代末以來首次。",
-      "source": "Rich Picks Daily",
-      "published_hkt": "2026-12-20 01:00 HKT",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXN6c0cyODM4UzktWFN3TUJmckcxRnNXeTJ2T3F1QnAwYUlQY0otczFLTnBhTGdscllxc1N0Uk9FeWJDUUdXazFneVpWbl95VU9YQldUOXN6OE94WVlIbm9zUnpEcGxSWFg3eGtDVjdYNEtJaDVMTFU1UWo5LU1HTWJMVm9Ka2p2NFBDNlNadnI5RVl4dmdTMTJB?oc=5"
-    },
-    {
-      "index": 3,
-      "region": "美股",
-      "point": "華爾街最大泡沫正瀕臨爆破",
-      "detail": "The Motley Fool指華爾街最大泡沫（並非AI）正於投資者眼前瀕臨爆破，惟報道未點名具體資產或股份。",
-      "summary": "華爾街最大泡沫正瀕臨爆破 — The Motley Fool指華爾街最大泡沫（並非AI）正於投資者眼前瀕臨爆破，惟報道未點名具體資產或股份。",
-      "source": "The Motley Fool",
-      "published_hkt": "2026-12-19 22:06 HKT",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdTA2WnJSYTc2anBnT3FwSmhxc0w1d1RpNTJKNkRINk0tbHVLY0p3OS13R0REamNDeVB0QlBKMmgxb0ZjSDRYX1E3SGpucVdzbFhkSU80WU1FVkNxc040OE82aUhBNzFkNEYweWJrQzhfOC1UX3JINjBKMUh1QWlfWlRlUGh2OG9UaXE5eFR1aFJHcVc1S3p3eVdDODNmYTRPZ2NqVklxRXczQTdTdzMyYzVtQ0dCZ3dJY1I4Z0xTcFI1bTVIUFJodG8yb2lXLXM?oc=5"
-    }
-  ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- 聯儲局12月跌市期間加息 — 聯儲局在12月美股拋售期間加息，The Motley Fool引述歷史數據，分析2027年美股可能出現的走勢。\n- 標指有望連續三年升逾20% — Rich Picks Daily指標普500指數有望連續第三年錄得20%升幅，為自1930年代末以來首次。\n- 華爾街最大泡沫正瀕臨爆破 — The Motley Fool指華爾街最大泡沫（並非AI）正於投資者眼前瀕臨爆破，惟報道未點名具體資產或股份。"
+  "candidates": [],
+  "text": "【港股市場快訊｜過去12小時】"
 }
