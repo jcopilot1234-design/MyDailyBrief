@@ -1,122 +1,84 @@
-name: Instagram Publish (Story Mode)
+name: Instagram Publish (Manual Payload)
 
 on:
   workflow_dispatch:
     inputs:
-      market:
-        description: 'Which market to publish? (us, hk, or weekly)'
-        required: false
-        default: 'auto'
+      header_title:
+        description: '封面標題（例如：本週財經週報、今日AI財經快報 - 港股）'
+        required: true
+        default: '本週財經週報'
+      market_label:
+        description: '右上標籤（例如：WEEKLY BRIEF、HK MARKET、US MARKET）'
+        required: true
+        default: 'WEEKLY BRIEF'
+      items_json:
+        description: 'JSON 陣列（1–5 項）：[{"point":"...","detail":"..."}]'
+        required: true
+        default: '[{"point":"央行放鷹未截升市","detail":"美歐日息口預期分化，留意高估值股波動。"}]'
 
 jobs:
-  publish:
+  render:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Check approval status
-        id: check
+      - name: Validate payload (Fail-fast guardrail)
         run: |
-          US_APPROVED=$(jq -r '.us_approved' ig-status.json)
-          HK_APPROVED=$(jq -r '.hk_approved' ig-status.json)
-          WEEKLY_APPROVED=$(jq -r '.weekly_approved // false' ig-status.json)
-
-          INPUT_MARKET="${{ github.event.inputs.market }}"
-
-          if [ "$INPUT_MARKET" = "weekly" ] || [ "$WEEKLY_APPROVED" = "true" ]; then
-            echo "publish=true" >> "$GITHUB_OUTPUT"
-            echo "market=weekly" >> "$GITHUB_OUTPUT"
-          elif [ "$INPUT_MARKET" = "us" ] || [ "$US_APPROVED" = "true" ]; then
-            echo "publish=true" >> "$GITHUB_OUTPUT"
-            echo "market=us" >> "$GITHUB_OUTPUT"
-          elif [ "$INPUT_MARKET" = "hk" ] || [ "$HK_APPROVED" = "true" ]; then
-            echo "publish=true" >> "$GITHUB_OUTPUT"
-            echo "market=hk" >> "$GITHUB_OUTPUT"
-          else
-            echo "publish=false" >> "$GITHUB_OUTPUT"
-          fi
+          python3 - <<'PY'
+          import json, os, sys
+          raw = os.environ.get("ITEMS_JSON", "").strip()
+          try:
+              data = json.loads(raw)
+          except Exception as e:
+              print(f"INVALID JSON: {e}", file=sys.stderr)
+              sys.exit(1)
+          if not isinstance(data, list) or not (1 <= len(data) <= 5):
+              print("items_json must be a list of 1 to 5 items.", file=sys.stderr)
+              sys.exit(1)
+          forbidden = ("等待資料", "請提供更多內容", "暫無資料", "TODO")
+          clean = []
+          for row in data:
+              if not isinstance(row, dict):
+                  sys.exit(1)
+              pt = str(row.get("point", "")).strip()
+              dt = str(row.get("detail", "")).strip()
+              if not pt or any(f in pt or f in dt for f in forbidden):
+                  print(f"FORBIDDEN/EMPTY CONTENT: {row}", file=sys.stderr)
+                  sys.exit(1)
+              clean.append({"point": pt, "detail": dt})
+          with open("/tmp/approved_news.json", "w", encoding="utf-8") as f:
+              json.dump(clean, f, ensure_ascii=False)
+          print(f"Validated {len(clean)} items.")
+          PY
+        env:
+          ITEMS_JSON: ${{ inputs.items_json }}
 
       - name: Setup Node.js
-        if: steps.check.outputs.publish == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+          cache: 'npm'
 
-      - name: Install dependencies
-        if: steps.check.outputs.publish == 'true'
+      - name: Install dependencies (no repo mutation)
         run: |
-          npm install puppeteer opencc-js
-          sudo apt-get update
-          sudo apt-get install -y fonts-noto-cjk
-
-      - name: Load Approved Content (Direct from latest_post.json)
-        if: steps.check.outputs.publish == 'true'
-        id: gen_news
-        run: |
-          if [ -f "latest_post.json" ]; then
-            echo "📌 直接讀取 latest_post.json 的已選項目（point + detail）"
-            python3 -c 'import json; d=json.load(open("latest_post.json", encoding="utf-8")); cs={int(c["index"]):c for c in d.get("candidates",[]) if "index" in c}; sel=d.get("selected_indices") or list(cs.keys())[:5]; items=[{"point":cs[int(i)].get("point") or cs[int(i)].get("summary",""),"detail":cs[int(i)].get("detail","")} for i in sel if int(i) in cs]; items=items or [{"point":l.strip()[2:].strip(),"detail":""} for l in d.get("text","").splitlines() if l.strip().startswith("- ")]; json.dump(items[:5], open("/tmp/latest_news.json","w",encoding="utf-8"), ensure_ascii=False)'
-            LATEST_JSON=$(cat /tmp/latest_news.json | jq -c .)
-            echo "news_json=$LATEST_JSON" >> "$GITHUB_OUTPUT"
-          elif [ -f "custom_post.txt" ]; then
-            echo "📝 使用 custom_post.txt 審批／重寫內容"
-            node scripts/process-custom-text.js
-            CUSTOM_JSON=$(cat /tmp/custom_news.json | jq -c .)
-            echo "news_json=$CUSTOM_JSON" >> "$GITHUB_OUTPUT"
-          else
-            echo "[]" > /tmp/empty_news.json
-            echo "news_json=[]" >> "$GITHUB_OUTPUT"
-          fi
-
-          if [ -f "custom_post.txt" ]; then
-            rm -f custom_post.txt
-            git config user.name "github-actions"
-            git config user.email "actions@github.com"
-            git checkout -- package.json package-lock.json || true
-            git rm -f custom_post.txt || true
-            git commit -m "Remove custom text after use" || echo "No changes"
-            git pull --rebase origin main
-            git push origin main
-          fi
+          npm ci --no-audit --no-fund || npm install --no-save puppeteer opencc-js
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
 
       - name: Generate Story Image
-        if: steps.check.outputs.publish == 'true'
         env:
-          NEWS_DATA: ${{ steps.gen_news.outputs.news_json }}
-          HEADER_TITLE: ${{ steps.check.outputs.market == 'weekly' && '本週財經週報' || (steps.check.outputs.market == 'us' && '今日AI財經快報 - 美股' || '今日AI財經快報 - 港股') }}
-          MARKET_LABEL: ${{ steps.check.outputs.market == 'weekly' && 'WEEKLY BRIEF' || (steps.check.outputs.market == 'us' && 'US MARKET' || 'HK MARKET') }}
+          NEWS_DATA: ${{ inputs.items_json }}
+          HEADER_TITLE: ${{ inputs.header_title }}
+          MARKET_LABEL: ${{ inputs.market_label }}
         run: |
           node scripts/generate-ig-images.js
 
       - name: Send Story to Telegram
-        if: steps.check.outputs.publish == 'true'
         env:
-          NEWS_DATA: ${{ steps.gen_news.outputs.news_json }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          COUNT=$(printf '%s' "$NEWS_DATA" | jq 'length')
-          echo "📤 發送高清 Story 圖片（共 ${COUNT} 則新聞）到 Telegram..."
-          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendDocument" \
+          COUNT=$(jq 'length' /tmp/approved_news.json)
+          curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendDocument" \
             -F "chat_id=${TELEGRAM_CHAT_ID}" \
             -F "document=@ig-output/summary.png" \
-            -F "caption=📱 你的 ${COUNT} 則已審批新聞高清 Story 圖片已準備好（繁體中文）！"
-          echo "✅ 已發送！"
-
-      - name: Reset approval status
-        if: steps.check.outputs.publish == 'true'
-        run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git checkout -- package.json package-lock.json || true
-          git checkout main
-          git pull --rebase origin main
-          jq '.us_approved = false | .hk_approved = false | .weekly_approved = false' ig-status.json > /tmp/ig-status.json
-          mv /tmp/ig-status.json ig-status.json
-          git add ig-status.json
-          git commit -m "Reset approval status" || echo "No changes"
-          git push origin main
+            -F "caption=📱 @plaintalk.ai 已核准 ${COUNT} 項（${{ inputs.header_title }}）"
