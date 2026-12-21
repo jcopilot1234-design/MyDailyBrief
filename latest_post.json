@@ -1,108 +1,108 @@
 {
   "market": "US",
-  "generated_at_hkt": "2026-12-21 08:00:47 HKT",
+  "generated_at_hkt": "2026-12-21 10:26:20 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
       "region": "美股",
-      "point": "Eugene料韓股續復甦 下行風險緩和",
-      "detail": "Eugene Investment & Securities 預期韓國股市將持續復甦，指市場下行風險已見緩和，為韓股後市提供支撐。",
-      "summary": "Eugene料韓股續復甦 下行風險緩和 — Eugene Investment & Securities 預期韓國股市將持續復甦，指市場下行風險已見緩和，為韓股後市提供支撐。",
-      "source": "Chosunbiz",
-      "published_hkt": "2026-12-21 07:31 HKT",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUHQ2SkFhRWllY3NrUHVpSGphQUZhaXZKTEJqRkplc1puSWVKY2l4a2xCNkpDaWdCYkZsLVg4V24zUTJXaV9TLTJLSWxPM3EzZEJ0ZWR0YUVENVUtdzdvTEFjdVUzY1BQc3pIVmJqbnJqMkh6RjBKVzVOYjhSVjZUa9IBlAFBVV95cUxNYTRvNWdYUlN4U2RiWVh1MG5DTldHVm1hY0FvQVFTZmNiMXNCcUVoMHFnVmVsMDFDWnJ1NjRrQW8zUGhlU1dsWDA2Z1VZZmE2Wm11bzNPdmczLXh3SFZ5VEJtellSZ2p0Zlh1ZVRJUmFkb0tPcmRuWUg5S25YX09MdVJoQ0F4MnVIbzF6NDVONjhZb2FD?oc=5"
+      "point": "AI股買盤回歸 標指全周彈3.3%",
+      "detail": "美股AI股買盤重現，標普500指數全周累升3.3%，市場聚焦本周公布的PCE通脹數據，以判斷年底聖誕升市能否延續。",
+      "summary": "AI股買盤回歸 標指全周彈3.3% — 美股AI股買盤重現，標普500指數全周累升3.3%，市場聚焦本周公布的PCE通脹數據，以判斷年底聖誕升市能否延續。",
+      "source": "BigGo Finance",
+      "published_hkt": "2026-12-21 10:06 HKT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03b0dzWUhSSDFBX3FLM0NDN3BiWm9BMjFJNk9obGFpNGlmajR2c09YWTNSNTVzZkZQZkVwM0dnQXZFLXJfMzRndERRQjh0dXpGV2JLR1ppT0ppMEJqZU5YeExwODI0V0tsd3c2YWxQOVJoLWZyRUE?oc=5"
     },
     {
       "index": 2,
       "region": "美股",
-      "point": "美股期貨上升 華爾街周線報捷",
-      "detail": "美股期貨走高，此前華爾街主要指數錄得周線升幅，市場延續聖誕假期前的反彈勢頭。",
-      "summary": "美股期貨上升 華爾街周線報捷 — 美股期貨走高，此前華爾街主要指數錄得周線升幅，市場延續聖誕假期前的反彈勢頭。",
-      "source": "cwibc.co.id",
-      "published_hkt": "2026-12-21 07:29 HKT",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQeHJiaWd2dHIxcmFIdUZOSWlvaFl3RldVSFliWGdUdlY0NWJnOGViWGRhUkFuVFdDSjgwRXpwN1FDSGh4ZWlxS2NvbnFZUnNtdTlzeVpjU2g3Mk5yZ3NWMGFsMF9jbWowSG5pa3dn?oc=5"
+      "point": "美期貨造好 韓股高開升1%",
+      "detail": "美股期貨上揚，亞洲股市高開，韓國Kospi指數升1%，市場同時關注美國新一輪晶片出口限制的影響。",
+      "summary": "美期貨造好 韓股高開升1% — 美股期貨上揚，亞洲股市高開，韓國Kospi指數升1%，市場同時關注美國新一輪晶片出口限制的影響。",
+      "source": "The Financial Express",
+      "published_hkt": "2026-12-21 09:38 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWkFLcERzaWxZT2Z6YUt0b1F2YjRFSVI4YzNCdmtyS1RwNWsyS0VXNmY3V1BKYzU2OGl0M19Na0k0YUFqRkV4WUtNb0gybjlSZzVWU0sxdE5WbmdWUnM0VmhPRVJDdE9jWFVTZHh5Z2ZMbzBuYlJRZUN4UWttTkxNV0tHUTdzc0VEWTl5Z0EzaXI0eDZjNEM5Z0RYRi1OM3laU0g0ak9jVUNuMFJ2UVhVZGlPbm13TjhEWjNnMlZ0VjA2Z3AwYmRVX05oZWo5ZGtJcFNYRGxn0gHcAUFVX3lxTE01Z0tIZUJ5WlNFcXI3RFgtLWRJVkZJNTV3Uk10OXBYSDQ5RFNZRXFBamJNTmlJY09RcXZMcGR3YWxGczNCUk9GcTBkbmxxYVU0Njc2R0hqR0dNVTBXTkhLSG9oZVpEb0xPOUMtOU1qUGxJSl9VZjBOalk1NGt1NGhMaktMZjBIU05TZGx0ZjQyOGVIUkE2aWdEX0pEUmpXUEJCeXBtVTFhS0Z5Wk9qb0t0MS12NFAwVV8zMGI1UHVlbHk0VVdIRmhwMllIbFNGbXZvN3VGMVViYWZ6S2g?oc=5"
     },
     {
       "index": 3,
       "region": "美股",
-      "point": "美晶片出口限制 亞洲股市或走軟",
-      "detail": "彭博市場綜述指，美國收緊晶片出口管制，亞洲股市周一或受壓走軟，晶片相關板塊成焦點。",
-      "summary": "美晶片出口限制 亞洲股市或走軟 — 彭博市場綜述指，美國收緊晶片出口管制，亞洲股市周一或受壓走軟，晶片相關板塊成焦點。",
+      "point": "美晶片出口限制 亞股或受壓",
+      "detail": "彭博市場綜述指出，美國收緊晶片出口限制，亞洲股市周一或走軟，投資者正評估相關措施對區內科技股的衝擊。",
+      "summary": "美晶片出口限制 亞股或受壓 — 彭博市場綜述指出，美國收緊晶片出口限制，亞洲股市周一或走軟，投資者正評估相關措施對區內科技股的衝擊。",
       "source": "Bloomberg.com",
-      "published_hkt": "2026-12-21 07:21 HKT",
+      "published_hkt": "2026-12-21 09:07 HKT",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5"
     },
     {
       "index": 4,
       "region": "美股",
-      "point": "標指恐錄85年來首次年終四連跌",
-      "detail": "聖誕行情告急，標普500指數瀕臨錄得85年來首次年終連續四個月下跌，市場憂慮升溫。",
-      "summary": "標指恐錄85年來首次年終四連跌 — 聖誕行情告急，標普500指數瀕臨錄得85年來首次年終連續四個月下跌，市場憂慮升溫。",
-      "source": "BigGo Finance",
-      "published_hkt": "2026-12-21 06:55 HKT",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zOVJQRXhrb2NNOFBZdnlCZ3V0X29vMktlRWtKWU9zQVR4alQxMW5UcnRfUk9VbGowUFpnVEY5dGY4RE9zWUJhdm5kSGFON2hVeDFZS2dtT1I5RE12bzJwdURDMFVIdjNPTGQtd1RHZTZLeURzT2c?oc=5"
+      "point": "亞股跟隨華爾街升勢",
+      "detail": "亞洲股市跟隨華爾街升勢造好，市場正等待美國公布關鍵通脹報告，以尋找聯儲局利率路徑的線索。",
+      "summary": "亞股跟隨華爾街升勢 — 亞洲股市跟隨華爾街升勢造好，市場正等待美國公布關鍵通脹報告，以尋找聯儲局利率路徑的線索。",
+      "source": "BusinessToday Malaysia",
+      "published_hkt": "2026-12-21 08:59 HKT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXFhOFU3SlJzZEowZnZWQ0JndGZRTk1iY0QxbWt3cjNleFF0M0M2Y0ZuZTBaLWZITGZ2Z2F1SEhkb0luNXdCY1BCaHpiaGZXZUdiVEFDSjRtTVBnNUQtWF9UYVFnNXRWVlV4Q1lZVWNDYWV5R2d4NTlwUC1YZnBneVpUUXFrWTR4QmgyMzlKRC1STlR6Z0R2RXBGaDNLcEY4YmhpeVVhbENtaVFDa3VkTG5PTzE?oc=5"
     },
     {
       "index": 5,
       "region": "美股",
-      "point": "美經濟與退休基金押注AI 萬億賭局現裂痕",
-      "detail": "美國經濟及退休基金大舉押注人工智能，涉資達1萬億美元，惟該賭局已開始出現裂痕。",
-      "summary": "美經濟與退休基金押注AI 萬億賭局現裂痕 — 美國經濟及退休基金大舉押注人工智能，涉資達1萬億美元，惟該賭局已開始出現裂痕。",
-      "source": "조선일보",
-      "published_hkt": "2026-12-21 06:39 HKT",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNejFNUnlVYURqcVdGcTlvd1kwOTNLV3JRckg2S2hiMjVua2loYnJzaWZPbndadTJXSTUwMnNpNUQtZ3hFODFGQVdWc2dJd2hVOWdfSUpSSWltTHhxcWVjbTJfdVY5Vmd6OTY2NDhkYVBkd3A5TU9nMjNMNjNZRW9zQ3UtYnhyVDBqTWV4R01n?oc=5"
+      "point": "美大型股明年料升13%",
+      "detail": "有分析預期美國大型股明年可望錄得13%升幅，但強調升市過程不會平順，期間或出現波動。",
+      "summary": "美大型股明年料升13% — 有分析預期美國大型股明年可望錄得13%升幅，但強調升市過程不會平順，期間或出現波動。",
+      "source": "news.sbs.co.kr",
+      "published_hkt": "2026-12-21 08:49 HKT",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTk84d0xiWGZ3OU01dWdaaGI5XzVocENFdmE4bkxmcGpQQTlwdks2c0VMQWFlRDhlRFRqNFFkeDV4UTEybWJZTm05WE5RcmFwcWRLVXlJR2doQ2tjZjFpa3hRMC1EaTdzU0loVUhR?oc=5"
     },
     {
       "index": 6,
       "region": "美股",
-      "point": "2026標指預測落空 2027年展望出爐",
-      "detail": "回顧2026年標普500指數預測與實際表現落差，分析何處出錯，並提出2027年最新預測。",
-      "summary": "2026標指預測落空 2027年展望出爐 — 回顧2026年標普500指數預測與實際表現落差，分析何處出錯，並提出2027年最新預測。",
-      "source": "Coinpaper",
-      "published_hkt": "2026-12-21 00:30 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGFyeE4ycDJDYVAxdlJuakFIZ1ZWOENPSWxNcVJwM3h3cVpHY1RlQlJ6YXFZcEtiWjdaOEs3S2ZrN1U4YW1lZTRrdGIxbTd1eWUyeW5rcWlvczAxSlRneEk5Rk82aml0dHU4ZDl6NUIxbllKNlNZT2tMQmVTMmtObi1DYUg0UlpGdnB0YUwzeUg2YXZjWUh3TzJvN3VzRm9XOVBBRlpyZUo?oc=5"
+      "point": "比特幣跌近46000美元",
+      "detail": "比特幣跌近46,000美元水平，主要受美國利率憂慮及期權到期因素拖累，市場情緒轉趨審慎。",
+      "summary": "比特幣跌近46000美元 — 比特幣跌近46,000美元水平，主要受美國利率憂慮及期權到期因素拖累，市場情緒轉趨審慎。",
+      "source": "Chosunbiz",
+      "published_hkt": "2026-12-21 08:03 HKT",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcFVIbnlocWt5N0stcXktNnNKcTJZYXNIemwxaDFFTW5id3NoVzhoMUE5cDdQQjZ0U01BbWRpekRWQzAybWxtOXVZaWNTVEZ5bFhQQnpzcUEwelBKbFJyTEJnQnJkRkw1a0c4VnFvWE5iVzhBd2F1THA1VW5LeE85etIBlAFBVV95cUxONVd1VXpPRXVGNVJtczhINExnQnRJeEVqODRjRnBOTnY0X0ROS05yRjJKR1FId3lYUGVwa2tWX09MS1lVdFhXZF95X2VsT1FjMHdNS1FTN0JpajlzRFBEcXlIcklndFQ3VnlyTmxua19ZUlVUa3J4ZzQxNkFXdjhZY09qb2JveVkwUm0xdS1NbU8yWEZW?oc=5"
     },
     {
       "index": 7,
       "region": "美股",
-      "point": "道指納指聖誕前能否延續升勢",
-      "detail": "本周美股焦點落在道瓊斯指數與納斯達克指數，市場關注兩者能否在聖誕節前延續反彈升勢。",
-      "summary": "道指納指聖誕前能否延續升勢 — 本周美股焦點落在道瓊斯指數與納斯達克指數，市場關注兩者能否在聖誕節前延續反彈升勢。",
-      "source": "Stocks Down Under",
-      "published_hkt": "2026-12-21 00:19 HKT",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ya1lKQ0JIYmNsTXVBWFBweldiZEZhM281bXc2b1NWUnk0WGxFdlIzM3M1VXdrVTRCR0wzS0JUM3V2enEyVWYydFF1NG1oQlVsbmM1ek9vZ3E1TWRPME4ydVlUY1JUWC1ERmNIWXJkX2VZaWk5SHFOYjFQZHY?oc=5"
+      "point": "標指道指納指周一料向好",
+      "detail": "美股市場預測顯示，標普500指數、道瓊斯指數及納斯達克指數周一有望向好，華爾街延續近期升勢。",
+      "summary": "標指道指納指周一料向好 — 美股市場預測顯示，標普500指數、道瓊斯指數及納斯達克指數周一有望向好，華爾街延續近期升勢。",
+      "source": "The Economic Times",
+      "published_hkt": "2026-12-21 08:01 HKT",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNc0FpNEw0WWFEUTBnNnM4MW1ubjZwaHlTT011RHA2YW50T2VvLUQyWXhVc0hqeDd6ZHNCT1F2b1R3OGNBQm80N3hFdy15d19pNzF0bmlkU0VweFNJbnc5RnhkaHdlUW84UVp3T1BVcEQ5cWFLU1VCQ1ZjVk81WXZVc29iUFBDRzhFUnJ0dE9GcThsM2s3bVRtOVp6dHRfVE5ZMzJpc2VUY29yZGF3ZzY0eGtQYUF2NGdUMnBmbzlNTXFNVkxkN20wRlh2TGJReXhBTzhSdlI3RXNWbEZDRERFcE9UVk9zbXlONmM3em9zaG4tanlUcnBkamJ6dHBTT0w0bHVWUVBMN01BeWtZX0FxVHI0djZQc19KLW56NmFDX1ZrSGR2eFHSAasCQVVfeXFMTUE3YlFiXzU3cUxCVzdtQ3dlLWhjdnhpQ010WF9vRkpBWXk5UmRNUndSWG1yUEpwbWlxcjBHLVNiaEs3MnBnUm5DQU5pWDVpMm9fTDBRS1ZKNnVHQnQta1NaU3R4YlZKVF9TZGFkVjVXTHl3WlRsMnBhZjU4TWpFS2xYUGQ0YzRVOE5NZXlWNVd0aXhnOVB0ZmZ5Q19GV3JKYjdUM1BreHJkTWMtZmw0dFFNTXNrTDlyMTRscDNxMThkVDh5Rmh3TEJBTjZlYlRTTnFrelJDeHg4NHFsLVFNem9hdUVvRUZBOFdLOG1nWTQ0Z2F4YVNvcUMyTFk1MTBpeURnV1FnT2JZNV8xQUdoUGFUTEZnc0VIQVozbTlCQ3hEbTE2LVluN3Y4Y3M?oc=5"
     },
     {
       "index": 8,
       "region": "美股",
-      "point": "通脹報告嚴峻 特朗普經濟與AI股市受壓",
-      "detail": "最新通脹報告數據嚴峻，對特朗普政府經濟及華爾街由AI推動的股市構成重大打擊。",
-      "summary": "通脹報告嚴峻 特朗普經濟與AI股市受壓 — 最新通脹報告數據嚴峻，對特朗普政府經濟及華爾街由AI推動的股市構成重大打擊。",
-      "source": "The Motley Fool",
-      "published_hkt": "2026-12-21 00:01 HKT",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5"
+      "point": "美國萬億美元AI豪賭現裂痕",
+      "detail": "報道指美國規模達1萬億美元的AI投資豪賭開始出現裂痕，市場對相關資本開支的回報前景存疑。",
+      "summary": "美國萬億美元AI豪賭現裂痕 — 報道指美國規模達1萬億美元的AI投資豪賭開始出現裂痕，市場對相關資本開支的回報前景存疑。",
+      "source": "조선일보",
+      "published_hkt": "2026-12-21 07:52 HKT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNejFNUnlVYURqcVdGcTlvd1kwOTNLV3JRckg2S2hiMjVua2loYnJzaWZPbndadTJXSTUwMnNpNUQtZ3hFODFGQVdWc2dJd2hVOWdfSUpSSWltTHhxcWVjbTJfdVY5Vmd6OTY2NDhkYVBkd3A5TU9nMjNMNjNZRW9zQ3UtYnhyVDBqTWV4R01n?oc=5"
     },
     {
       "index": 9,
       "region": "美股",
-      "point": "家庭持股創新高 2027購買力成疑",
-      "detail": "Citadel Securities指美國家庭股票持倉比例創紀錄新高，引發市場對2027年買盤購買力的疑問。",
-      "summary": "家庭持股創新高 2027購買力成疑 — Citadel Securities指美國家庭股票持倉比例創紀錄新高，引發市場對2027年買盤購買力的疑問。",
-      "source": "Seeking Alpha",
-      "published_hkt": "2026-12-20 23:38 HKT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVl4LTFGbHlIV1FSRy1pVzM0b3YyaUJWejFZaE5IWWhLek5qcmJFZVVfQmk5eHRuUGN1VzBzckVBNXlUYmpudmRGT3JTWVBLaks3YVA4OVIzbzBmTElmb0FqZ0dfVElZejNiYVVsemo1aWhtc1loT3hiVmhVeGRmX1pzSjlyWjJiRTR5ZnV1V1dORmFfa3A1M25GSFpBQzhaSW9XTldKMTJjdWpuVlhjLXkzSUQxcm9mZ19vU3J3?oc=5"
+      "point": "Eugene料韓股持續復甦",
+      "detail": "Eugene預期，隨著下行風險減退，韓國股市將持續復甦，區內市場情緒有望逐步改善。",
+      "summary": "Eugene料韓股持續復甦 — Eugene預期，隨著下行風險減退，韓國股市將持續復甦，區內市場情緒有望逐步改善。",
+      "source": "Chosunbiz",
+      "published_hkt": "2026-12-21 07:31 HKT",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUHQ2SkFhRWllY3NrUHVpSGphQUZhaXZKTEJqRkplc1puSWVKY2l4a2xCNkpDaWdCYkZsLVg4V24zUTJXaV9TLTJLSWxPM3EzZEJ0ZWR0YUVENVUtdzdvTEFjdVUzY1BQc3pIVmJqbnJqMkh6RjBKVzVOYjhSVjZUa9IBlAFBVV95cUxNYTRvNWdYUlN4U2RiWVh1MG5DTldHVm1hY0FvQVFTZmNiMXNCcUVoMHFnVmVsMDFDWnJ1NjRrQW8zUGhlU1dsWDA2Z1VZZmE2Wm11bzNPdmczLXh3SFZ5VEJtellSZ2p0Zlh1ZVRJUmFkb0tPcmRuWUg5S25YX09MdVJoQ0F4MnVIbzF6NDVONjhZb2FD?oc=5"
     },
     {
       "index": 10,
       "region": "美股",
-      "point": "12月升市藏隱憂 半導體ETF成焦點",
-      "detail": "分析指今次12月反彈存在一大隱憂，焦點落在半導體ETF（NASDAQ:SOXX）的表現。",
-      "summary": "12月升市藏隱憂 半導體ETF成焦點 — 分析指今次12月反彈存在一大隱憂，焦點落在半導體ETF（NASDAQ:SOXX）的表現。",
-      "source": "Seeking Alpha",
-      "published_hkt": "2026-12-20 22:19 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFMRTB2bUxVNDRUUTdCZ0d6YTdTZjVuVDlubkVWTzd6R0VOWmU4eXppLUZFekhtX0ExUHRFTGdoekRDLUNFaU9WRndkYUZTWVZ1NTI4Y0E2MEdBOEQ0elJ4OFJKVkN2a19ReHpyUzd3SWFUa3gtV2FPR2ZUR19NWVdpOXJWWnFFcmc?oc=5"
+      "point": "華爾街周線報捷 期指上揚",
+      "detail": "華爾街股市錄得周線升幅後，美股期貨隨之上升，市場延續近期反彈勢頭。",
+      "summary": "華爾街周線報捷 期指上揚 — 華爾街股市錄得周線升幅後，美股期貨隨之上升，市場延續近期反彈勢頭。",
+      "source": "cwibc.co.id",
+      "published_hkt": "2026-12-21 07:29 HKT",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQeHJiaWd2dHIxcmFIdUZOSWlvaFl3RldVSFliWGdUdlY0NWJnOGViWGRhUkFuVFdDSjgwRXpwN1FDSGh4ZWlxS2NvbnFZUnNtdTlzeVpjU2g3Mk5yZ3NWMGFsMF9jbWowSG5pa3dn?oc=5"
     }
   ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- Eugene料韓股續復甦 下行風險緩和 — Eugene Investment & Securities 預期韓國股市將持續復甦，指市場下行風險已見緩和，為韓股後市提供支撐。\n- 美股期貨上升 華爾街周線報捷 — 美股期貨走高，此前華爾街主要指數錄得周線升幅，市場延續聖誕假期前的反彈勢頭。\n- 美晶片出口限制 亞洲股市或走軟 — 彭博市場綜述指，美國收緊晶片出口管制，亞洲股市周一或受壓走軟，晶片相關板塊成焦點。\n- 標指恐錄85年來首次年終四連跌 — 聖誕行情告急，標普500指數瀕臨錄得85年來首次年終連續四個月下跌，市場憂慮升溫。\n- 美經濟與退休基金押注AI 萬億賭局現裂痕 — 美國經濟及退休基金大舉押注人工智能，涉資達1萬億美元，惟該賭局已開始出現裂痕。"
+  "text": "【美股市場快訊｜過去12小時】\n\n- AI股買盤回歸 標指全周彈3.3% — 美股AI股買盤重現，標普500指數全周累升3.3%，市場聚焦本周公布的PCE通脹數據，以判斷年底聖誕升市能否延續。\n- 美期貨造好 韓股高開升1% — 美股期貨上揚，亞洲股市高開，韓國Kospi指數升1%，市場同時關注美國新一輪晶片出口限制的影響。\n- 美晶片出口限制 亞股或受壓 — 彭博市場綜述指出，美國收緊晶片出口限制，亞洲股市周一或走軟，投資者正評估相關措施對區內科技股的衝擊。\n- 亞股跟隨華爾街升勢 — 亞洲股市跟隨華爾街升勢造好，市場正等待美國公布關鍵通脹報告，以尋找聯儲局利率路徑的線索。\n- 美大型股明年料升13% — 有分析預期美國大型股明年可望錄得13%升幅，但強調升市過程不會平順，期間或出現波動。"
 }
