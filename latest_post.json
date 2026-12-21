@@ -1,7 +1,38 @@
 {
   "market": "HK",
-  "generated_at_hkt": "2026-12-21 17:00:41 HKT",
+  "generated_at_hkt": "2026-12-22 02:46:32 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【港股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "港股",
+      "point": "恒指收升208點 科技指數飆2.5%",
+      "detail": "恒生指數收市升208點，恒生科技指數升2.5%，科技股普遍造好，AI應用主題全面爆發，消費股表現仍然疲弱。",
+      "summary": "恒指收升208點 科技指數飆2.5% — 恒生指數收市升208點，恒生科技指數升2.5%，科技股普遍造好，AI應用主題全面爆發，消費股表現仍然疲弱。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-21 18:05 HKT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVU84Zzl5V1FvenlCSFY0ZDRRN1hZb1J3cW5SNUhzZlF1YUwtMGMyLUpTY3o0TEo5OFRkb1VsZG5Tcm9qbWp6ajlaNEQ1UXU0Sm9lc3ZicDhsdlNubkd1M2s3cDdUN0pYYnlpY01yV0ZWOG9Sa1RWMG1Zd0NjOWVydHg5QTJseVd5YjVaUUtFcDdpNTlwck1mVERqUkQ3aU0z?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "港股",
+      "point": "恒指升208點 科技指數漲2.53%",
+      "detail": "恒生指數收市升208點，科技指數升2.53%，AI大模型、汽車及生物製藥股表現突出。",
+      "summary": "恒指升208點 科技指數漲2.53% — 恒生指數收市升208點，科技指數升2.53%，AI大模型、汽車及生物製藥股表現突出。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-21 17:51 HKT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXNPWEI4NVVySDNzNXpoS2hoYUhJNF84SkJLQy12a1d2VGJTYXVTSWs1RjZUbzR0ZXJOR2F0b3Y5YWVsR3VqYmt3MF9fa1h0Ri1aUm5EcXdrRS02bFJuRWFYbktUT1lGY2NQalRtUFdHTHU5SzVZb0NDeGVSbklFbk5WV2JkWVA5TjdORWdJUzRWSThNbUN3aTZjQWU?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "港股",
+      "point": "三大指數漲跌不一 恒指升0.61%",
+      "detail": "恒生指數升0.61%，創業板指數微跌0.03%；生物科技及石油股多數上漲，康希諾生物升逾4%，中海油田服務亦造好。",
+      "summary": "三大指數漲跌不一 恒指升0.61% — 恒生指數升0.61%，創業板指數微跌0.03%；生物科技及石油股多數上漲，康希諾生物升逾4%，中海油田服務亦造好。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-21 16:57 HKT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0JZdm9ROTdQRnVReEV2RWxHMkd3NEZSR1EzN2ZlMkkxWmV3T0Y0TTQ3TWZieThocXRtNFBsZWU1Y1llcE00b1B0N05uNDZwdkNteFk3ck9vaGpqSEItRDU2SjNwUUZSU3hsbEtmWHRpRzdxVHlvb0w5VjhvTy1ydjM1MEQ1dVhic2g3MXdZemlJdDJWOVQ4YmNfSEl1UXVTeUJEeTB3?oc=5"
+    }
+  ],
+  "text": "【港股市場快訊｜過去12小時】\n\n- 恒指收升208點 科技指數飆2.5% — 恒生指數收市升208點，恒生科技指數升2.5%，科技股普遍造好，AI應用主題全面爆發，消費股表現仍然疲弱。\n- 恒指升208點 科技指數漲2.53% — 恒生指數收市升208點，科技指數升2.53%，AI大模型、汽車及生物製藥股表現突出。\n- 三大指數漲跌不一 恒指升0.61% — 恒生指數升0.61%，創業板指數微跌0.03%；生物科技及石油股多數上漲，康希諾生物升逾4%，中海油田服務亦造好。"
 }
