@@ -1,38 +1,108 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-22 02:46:32 HKT",
+  "market": "US",
+  "generated_at_hkt": "2026-12-22 08:00:49 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
-      "region": "港股",
-      "point": "恒指收升208點 科技指數飆2.5%",
-      "detail": "恒生指數收市升208點，恒生科技指數升2.5%，科技股普遍造好，AI應用主題全面爆發，消費股表現仍然疲弱。",
-      "summary": "恒指收升208點 科技指數飆2.5% — 恒生指數收市升208點，恒生科技指數升2.5%，科技股普遍造好，AI應用主題全面爆發，消費股表現仍然疲弱。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-21 18:05 HKT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVU84Zzl5V1FvenlCSFY0ZDRRN1hZb1J3cW5SNUhzZlF1YUwtMGMyLUpTY3o0TEo5OFRkb1VsZG5Tcm9qbWp6ajlaNEQ1UXU0Sm9lc3ZicDhsdlNubkd1M2s3cDdUN0pYYnlpY01yV0ZWOG9Sa1RWMG1Zd0NjOWVydHg5QTJseVd5YjVaUUtFcDdpNTlwck1mVERqUkQ3aU0z?oc=5"
+      "region": "美股",
+      "point": "美股連升四日 S&P 500累漲6.6%",
+      "detail": "美股連續第四個交易日上升，標普500指數累計升幅達6.6%，延續近期反彈勢頭。",
+      "summary": "美股連升四日 S&P 500累漲6.6% — 美股連續第四個交易日上升，標普500指數累計升幅達6.6%，延續近期反彈勢頭。",
+      "source": "조선일보",
+      "published_hkt": "2026-12-22 06:41 HKT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlBmSmRMVG1qdDlGOWYxTklxSDNPVDN3UXFjX1JXZVF5UUJSaGt1NzU4YkQyZlh0b1Nxb3plcjlnUXZVMU14dEZTY1JUZjlvVVNUUzM5TGxGQTFXV2Nrd19kYzBaeW11elpoRkxZSXNkNWw0alMyenRTNXY4VDRlUlVIRkJCbEtJNWllMnR3?oc=5"
     },
     {
       "index": 2,
-      "region": "港股",
-      "point": "恒指升208點 科技指數漲2.53%",
-      "detail": "恒生指數收市升208點，科技指數升2.53%，AI大模型、汽車及生物製藥股表現突出。",
-      "summary": "恒指升208點 科技指數漲2.53% — 恒生指數收市升208點，科技指數升2.53%，AI大模型、汽車及生物製藥股表現突出。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-21 17:51 HKT",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXNPWEI4NVVySDNzNXpoS2hoYUhJNF84SkJLQy12a1d2VGJTYXVTSWs1RjZUbzR0ZXJOR2F0b3Y5YWVsR3VqYmt3MF9fa1h0Ri1aUm5EcXdrRS02bFJuRWFYbktUT1lGY2NQalRtUFdHTHU5SzVZb0NDeGVSbklFbk5WV2JkWVA5TjdORWdJUzRWSThNbUN3aTZjQWU?oc=5"
+      "region": "美股",
+      "point": "華爾街錄十月以來最長連升",
+      "detail": "美股再度收高，華爾街錄得自十月以來最長連升紀錄，市場風險偏好持續改善。",
+      "summary": "華爾街錄十月以來最長連升 — 美股再度收高，華爾街錄得自十月以來最長連升紀錄，市場風險偏好持續改善。",
+      "source": "Boston Herald",
+      "published_hkt": "2026-12-22 06:39 HKT",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05TmNVRFg3MF9Fd0RwNUZXNVdBXzBMaFZWcXd0WnllZnloM3VLbm1EcEZHeEdhMU8xY1NkR3hxZTJMT1U2OXBSeEZ4b3Y5Mml0cmpEVEZsSkdXdG9ndmNuVXp4S2ZyX1hyVTFFU0l3?oc=5"
     },
     {
       "index": 3,
-      "region": "港股",
-      "point": "三大指數漲跌不一 恒指升0.61%",
-      "detail": "恒生指數升0.61%，創業板指數微跌0.03%；生物科技及石油股多數上漲，康希諾生物升逾4%，中海油田服務亦造好。",
-      "summary": "三大指數漲跌不一 恒指升0.61% — 恒生指數升0.61%，創業板指數微跌0.03%；生物科技及石油股多數上漲，康希諾生物升逾4%，中海油田服務亦造好。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-21 16:57 HKT",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0JZdm9ROTdQRnVReEV2RWxHMkd3NEZSR1EzN2ZlMkkxWmV3T0Y0TTQ3TWZieThocXRtNFBsZWU1Y1llcE00b1B0N05uNDZwdkNteFk3ck9vaGpqSEItRDU2SjNwUUZSU3hsbEtmWHRpRzdxVHlvb0w5VjhvTy1ydjM1MEQ1dVhic2g3MXdZemlJdDJWOVQ4YmNfSEl1UXVTeUJEeTB3?oc=5"
+      "region": "美股",
+      "point": "風險胃納回升 美元匯價走軟",
+      "detail": "風險胃納改善帶動股市上揚，美元匯價同步走軟，資金流向風險資產。",
+      "summary": "風險胃納回升 美元匯價走軟 — 風險胃納改善帶動股市上揚，美元匯價同步走軟，資金流向風險資產。",
+      "source": "Kitco",
+      "published_hkt": "2026-12-22 06:16 HKT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTnk1MThfZ3RITlROZk8tc243RDhFczBtMUFwa24yR3FOTHFoVHR0ZXBZUmpRWTEwSkVxaGNaYk9LeFRIN1hIYnRtdW9SWmVCQWpwanliM1ZHQTE0cXlvSHdBcGlMcTFzNmZRclZaMW9fQ0x0eGNYb043WUw3NkZlcXBoa3hHNTNmSGlKQVl6SjRSUC1zWDh2dVY3bFdKR0V5?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "大型科技股領漲 標指兩周高",
+      "detail": "大型科技股領漲，標普500指數升至兩周高位，即使債息升至5%水平仍無阻升勢。",
+      "summary": "大型科技股領漲 標指兩周高 — 大型科技股領漲，標普500指數升至兩周高位，即使債息升至5%水平仍無阻升勢。",
+      "source": "www.tmgm.com",
+      "published_hkt": "2026-12-22 05:51 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2p2NHAxTVlEeFNSMzdlTXk5OV9yRnQ4S0tfQXlmblFnVElsU0pmQzg2RUV5SjNLZXZxVzcxUWtXdG9TSDBGdm5Nd014YmhzeFZxVGRrUXJ5UlJmeWxJUTdqTmVXYnh4UWRvc1hKTnB2cW41TGdiejU3dmQ5OWh6emNJY2VrbXExeUV0SHJ1cllXNTBYaEZ4WnpBSkZ2UXRibU95M0NPaEtEQll2Z3pkdFhjcGF4ZHVRMUc0ZEIzMnI?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "華爾街與油價齊升 聚焦AI通脹",
+      "detail": "華爾街股市與油價同步上升，投資者正注視人工智能發展及通脹風險。",
+      "summary": "華爾街與油價齊升 聚焦AI通脹 — 華爾街股市與油價同步上升，投資者正注視人工智能發展及通脹風險。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-22 05:36 HKT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "標指曾自十月高位回落近12%",
+      "detail": "標普500指數曾自十月紀錄高位回落近12%，其後展開反彈。",
+      "summary": "標指曾自十月高位回落近12% — 標普500指數曾自十月紀錄高位回落近12%，其後展開反彈。",
+      "source": "qz.com",
+      "published_hkt": "2026-12-22 03:23 HKT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOExpOHVwNVROeVl4V3ViZ09uRE04UnhybWNsNUMwWkxUMThEMTdPVkFQSVBVV2ZmQktQLXNYalYwVmlMLTBJbWo0V3BVSnJfQUNMUG5haXBURHhQX1J4MzFMbUhURERpLW9UTTdkNm1Td0l0R2Exb3l0S20yTEhWbVJKdjU3UQ?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "摩根士丹利Wilson看好標指強勁反彈",
+      "detail": "摩根士丹利策略師Wilson表示，標普500指數強勁反彈的路徑已經清晰。",
+      "summary": "摩根士丹利Wilson看好標指強勁反彈 — 摩根士丹利策略師Wilson表示，標普500指數強勁反彈的路徑已經清晰。",
+      "source": "Bloomberg.com",
+      "published_hkt": "2026-12-22 03:22 HKT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXRXMU1vMFZCNDNFLUtURk03b2sxZmNNVjMyMnI5elYzVkphVXEydUdjRzEzZjRJbmpFbmtNZWs1OWhpcG1wZVIxalRtOFJmR1NSUGtMalFNbEFOZTIydm1FLS1QTHNoRDlveHZYN2xMaDZYemZtbF85cXhtdGlMeTdBcjNWdG1uaDF0UENNT1FvNU82YTRrYjR5VU9XWThRc2h4c2lVLTVFMzFwWnpnTmQ4Zy1sQQ?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "標指納指延續升勢 待通脹數據",
+      "detail": "標普500指數與納斯達克指數延續升勢，市場正等待通脹數據公布。",
+      "summary": "標指納指延續升勢 待通脹數據 — 標普500指數與納斯達克指數延續升勢，市場正等待通脹數據公布。",
+      "source": "Coinpaper",
+      "published_hkt": "2026-12-22 01:57 HKT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmdBbjlRZ1d5bzZ1bzhSRm5XeW1nNzM4OGZsemdTaVduU3d3YlBOdlFNcFV4ZEpqZDhzNlVOdnk1RGRILXBDQWI3dUpMX0cwbVB5dzJibUhqbEFuZmFsblFWa3dsZUY3Vy1rWkhUSjZpeUZZXzRhck0wTVRYc2lYbzNhdGZZVjBLYTBoTzhvaGpVM2tGNlZxRlpkUE5TSUFiLVBVZA?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "大型股升勢抵銷晶片股疲弱",
+      "detail": "美股上升，大型股升勢抵銷晶片股疲弱，標普500指數創多周高位。",
+      "summary": "大型股升勢抵銷晶片股疲弱 — 美股上升，大型股升勢抵銷晶片股疲弱，標普500指數創多周高位。",
+      "source": "The Economic Times",
+      "published_hkt": "2026-12-22 00:26 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOb1NuOVhaUzlJRFFaQk1yRzZYcnM2VDBpcDItUmllYTRjSnlrSU9haVc0aHVPY2t1SF81UDJRNUNEemdkTHRicUtLSFFudE9uWXQ3dHBNclB2NFNEaFNyY2VYY0lYb2hELVcxRkNaa0Q1YWRFTUZIbDRpYl9FbzJKQjdrSjBaUHNIbm9SVEFBaE81dGdXTlpWUElyT1pLdEpoRjEyU1ZLVjhRZ1FrdkZrUGFvMWdZWnhSUjdFUWRrdi1xM0RmZTA0OGxIWGtFSFhkdE1OTV9wdWVnOERhel9lbk1xeUhjVmlWVGlMMXFHQTc2alVGdi1hVGhsSHZ1b3M2SHfSAYcCQVVfeXFMT0k5bnpFTGhxWmozc0RncmhmYUhYTzRjUHJzR29CYk5lRWtjalZVTEQ0OEtZN0RvVHpJVmFURmVCX1hGTi1IS2VNVmw4c2VkVXhvMGZIRGdRSDlpbzQ2YXBBMnpNcTVWelBSWmxzNHNCdVlHVGVFQVBvRDNPWUdPWHR5VUlmVnp2TUZ2dE9Zc1JLTTRmM0NZYjVNYVNXYUlHM2tSQWpTbW1qM1FMaEJwUEVkTmpOVVFsMVJxQzB6d2lfRURxVWZDSEo0NHpLelRkSG4tSHZWX0NxSDBLT1E3NTlqRGVqWDBXVl9xZ3k2LTE5V0RYMERCZ2xzYlhlRGlpZ3Zydy1pUFk?oc=5"
+    },
+    {
+      "index": 10,
+      "region": "美股",
+      "point": "大型股延續升勢 抵銷晶片股弱勢",
+      "detail": "華爾街上升，大型股延續升勢，抵銷晶片股的疲弱表現。",
+      "summary": "大型股延續升勢 抵銷晶片股弱勢 — 華爾街上升，大型股延續升勢，抵銷晶片股的疲弱表現。",
+      "source": "The Detroit News",
+      "published_hkt": "2026-12-21 23:38 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUtHdEdDSWJGaGdmZ0xQSFhDTFU3UW84enpoWklRN1BTNDhEaUwtMlJLWVBJdTlySFVNLXdWR1FCdlhCbnNvQWtuZUlhUDlPNG9yaFVvOHdwU0pJLWpKbEVCZFM0V01hTGdpWW9xVTZ3d2E5WUFwRTBMbVdPOUtjY0RiVXZhX3ZONTFORWdLYl9fSzVxR2FGVTZWeTR0ME9VU3JUMnJKbDlsMDJJRnlQWWxPQ2RiOUdWQlRRaTQxZTdKNk5ucWZUTkhB?oc=5"
     }
   ],
-  "text": "【港股市場快訊｜過去12小時】\n\n- 恒指收升208點 科技指數飆2.5% — 恒生指數收市升208點，恒生科技指數升2.5%，科技股普遍造好，AI應用主題全面爆發，消費股表現仍然疲弱。\n- 恒指升208點 科技指數漲2.53% — 恒生指數收市升208點，科技指數升2.53%，AI大模型、汽車及生物製藥股表現突出。\n- 三大指數漲跌不一 恒指升0.61% — 恒生指數升0.61%，創業板指數微跌0.03%；生物科技及石油股多數上漲，康希諾生物升逾4%，中海油田服務亦造好。"
+  "text": "【美股市場快訊｜過去12小時】\n\n- 美股連升四日 S&P 500累漲6.6% — 美股連續第四個交易日上升，標普500指數累計升幅達6.6%，延續近期反彈勢頭。\n- 華爾街錄十月以來最長連升 — 美股再度收高，華爾街錄得自十月以來最長連升紀錄，市場風險偏好持續改善。\n- 風險胃納回升 美元匯價走軟 — 風險胃納改善帶動股市上揚，美元匯價同步走軟，資金流向風險資產。\n- 大型科技股領漲 標指兩周高 — 大型科技股領漲，標普500指數升至兩周高位，即使債息升至5%水平仍無阻升勢。\n- 華爾街與油價齊升 聚焦AI通脹 — 華爾街股市與油價同步上升，投資者正注視人工智能發展及通脹風險。"
 }
