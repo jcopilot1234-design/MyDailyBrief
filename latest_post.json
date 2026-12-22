@@ -1,7 +1,18 @@
 {
   "market": "HK",
-  "generated_at_hkt": "2026-12-22 17:00:43 HKT",
+  "generated_at_hkt": "2026-12-23 00:34:24 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【港股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "港股",
+      "point": "恒指升0.61% 創指微跌0.03%",
+      "detail": "港股三大指數個別發展，恒生指數升0.61%，創業板指微跌0.03%；生物科技及石油股普遍造好，康希諾生物升逾4%，中海油田服務亦見上揚。",
+      "summary": "恒指升0.61% 創指微跌0.03% — 港股三大指數個別發展，恒生指數升0.61%，創業板指微跌0.03%；生物科技及石油股普遍造好，康希諾生物升逾4%，中海油田服務亦見上揚。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-22 20:08 HKT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0JZdm9ROTdQRnVReEV2RWxHMkd3NEZSR1EzN2ZlMkkxWmV3T0Y0TTQ3TWZieThocXRtNFBsZWU1Y1llcE00b1B0N05uNDZwdkNteFk3ck9vaGpqSEItRDU2SjNwUUZSU3hsbEtmWHRpRzdxVHlvb0w5VjhvTy1ydjM1MEQ1dVhic2g3MXdZemlJdDJWOVQ4YmNfSEl1UXVTeUJEeTB3?oc=5"
+    }
+  ],
+  "text": "【港股市場快訊｜過去12小時】\n\n- 恒指升0.61% 創指微跌0.03% — 港股三大指數個別發展，恒生指數升0.61%，創業板指微跌0.03%；生物科技及石油股普遍造好，康希諾生物升逾4%，中海油田服務亦見上揚。"
 }
