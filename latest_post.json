@@ -1,44 +1,44 @@
 {
   "market": "US",
-  "generated_at_hkt": "2026-12-22 08:00:49 HKT",
+  "generated_at_hkt": "2026-12-22 12:02:19 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
       "region": "美股",
-      "point": "美股連升四日 S&P 500累漲6.6%",
-      "detail": "美股連續第四個交易日上升，標普500指數累計升幅達6.6%，延續近期反彈勢頭。",
-      "summary": "美股連升四日 S&P 500累漲6.6% — 美股連續第四個交易日上升，標普500指數累計升幅達6.6%，延續近期反彈勢頭。",
-      "source": "조선일보",
-      "published_hkt": "2026-12-22 06:41 HKT",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlBmSmRMVG1qdDlGOWYxTklxSDNPVDN3UXFjX1JXZVF5UUJSaGt1NzU4YkQyZlh0b1Nxb3plcjlnUXZVMU14dEZTY1JUZjlvVVNUUzM5TGxGQTFXV2Nrd19kYzBaeW11elpoRkxZSXNkNWw0alMyenRTNXY4VDRlUlVIRkJCbEtJNWllMnR3?oc=5"
+      "point": "巴菲特90/10組合 兩隻iShares ETF年費180美元",
+      "detail": "巴菲特90/10配置方案，以兩隻iShares ETF執行，50萬美元組合每年成本約180美元，即年費率約0.036%。",
+      "summary": "巴菲特90/10組合 兩隻iShares ETF年費180美元 — 巴菲特90/10配置方案，以兩隻iShares ETF執行，50萬美元組合每年成本約180美元，即年費率約0.036%。",
+      "source": "The Globe and Mail",
+      "published_hkt": "2026-12-22 10:27 HKT",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORXJBc2k5LUlwVDVuZ0piekQ5ZWZPSjJOMXBiZmxmYzdxRTZwS3FJdDdUUnZMQy1CMGhrU25tUzJKTVRXUG1rQ01XaTI1Z203akhCeTJqczRXbDQxQWdkY2J3UmpEdmJmLUM2RHBYZVZTQnlVWGt4QllNNGVlUzcyV1RJdVl6WVpKUkNLajZIYXB4bUtaRFlDaGoxMExlalUwbzlLcWRfRUZiZlQzdHhqQnFGVUNoZURLTzdMZVdDM3VJYVA3QnZMQzdDUHdBX0c5NnJHQzhtLWZabzNDTnVFQkpLaF9OV3lSMkhPN3VkR0hrNHVxelVtcUJTUlIzY3hV?oc=5"
     },
     {
       "index": 2,
       "region": "美股",
-      "point": "華爾街錄十月以來最長連升",
-      "detail": "美股再度收高，華爾街錄得自十月以來最長連升紀錄，市場風險偏好持續改善。",
-      "summary": "華爾街錄十月以來最長連升 — 美股再度收高，華爾街錄得自十月以來最長連升紀錄，市場風險偏好持續改善。",
-      "source": "Boston Herald",
-      "published_hkt": "2026-12-22 06:39 HKT",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05TmNVRFg3MF9Fd0RwNUZXNVdBXzBMaFZWcXd0WnllZnloM3VLbm1EcEZHeEdhMU8xY1NkR3hxZTJMT1U2OXBSeEZ4b3Y5Mml0cmpEVEZsSkdXdG9ndmNuVXp4S2ZyX1hyVTFFU0l3?oc=5"
+      "point": "高盛列四大技術支持 摩根士丹利籲加碼AI半導體",
+      "detail": "高盛指出年底反彈有四大技術支持位；摩根士丹利呼籲大幅加碼AI及半導體板塊，押注年底升浪延續。",
+      "summary": "高盛列四大技術支持 摩根士丹利籲加碼AI半導體 — 高盛指出年底反彈有四大技術支持位；摩根士丹利呼籲大幅加碼AI及半導體板塊，押注年底升浪延續。",
+      "source": "BigGo Finance",
+      "published_hkt": "2026-12-22 08:35 HKT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WaTdzck41QWZENlhpeVZsa2xSdTFNR0JDTV9TWEY1MERnREhLX0hfcW1QcDM1dHQ0UHdxV29qcjdycUFsbEhUWXpzTy1VSWxQYkJNeTNIdTRlYU1GZUhuamdmUmhlbFU0dF9OOWR2aW12c1YwaWc?oc=5"
     },
     {
       "index": 3,
       "region": "美股",
-      "point": "風險胃納回升 美元匯價走軟",
-      "detail": "風險胃納改善帶動股市上揚，美元匯價同步走軟，資金流向風險資產。",
-      "summary": "風險胃納回升 美元匯價走軟 — 風險胃納改善帶動股市上揚，美元匯價同步走軟，資金流向風險資產。",
-      "source": "Kitco",
-      "published_hkt": "2026-12-22 06:16 HKT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTnk1MThfZ3RITlROZk8tc243RDhFczBtMUFwa24yR3FOTHFoVHR0ZXBZUmpRWTEwSkVxaGNaYk9LeFRIN1hIYnRtdW9SWmVCQWpwanliM1ZHQTE0cXlvSHdBcGlMcTFzNmZRclZaMW9fQ0x0eGNYb043WUw3NkZlcXBoa3hHNTNmSGlKQVl6SjRSUC1zWDh2dVY3bFdKR0V5?oc=5"
+      "point": "華爾街與油價齊升 市場聚焦AI及通脹風險",
+      "detail": "美股與油價同步上揚，投資者關注AI熱潮與通脹風險，市場等待最新通脹數據出爐。",
+      "summary": "華爾街與油價齊升 市場聚焦AI及通脹風險 — 美股與油價同步上揚，投資者關注AI熱潮與通脹風險，市場等待最新通脹數據出爐。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-22 07:16 HKT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
     },
     {
       "index": 4,
       "region": "美股",
-      "point": "大型科技股領漲 標指兩周高",
-      "detail": "大型科技股領漲，標普500指數升至兩周高位，即使債息升至5%水平仍無阻升勢。",
-      "summary": "大型科技股領漲 標指兩周高 — 大型科技股領漲，標普500指數升至兩周高位，即使債息升至5%水平仍無阻升勢。",
+      "point": "大型科技股推標指兩周高 10年債息見5%",
+      "detail": "大型科技股領漲，標普500指數升至兩周高位，即使10年期美債孳息率升至5%水平仍無阻升勢。",
+      "summary": "大型科技股推標指兩周高 10年債息見5% — 大型科技股領漲，標普500指數升至兩周高位，即使10年期美債孳息率升至5%水平仍無阻升勢。",
       "source": "www.tmgm.com",
       "published_hkt": "2026-12-22 05:51 HKT",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2p2NHAxTVlEeFNSMzdlTXk5OV9yRnQ4S0tfQXlmblFnVElsU0pmQzg2RUV5SjNLZXZxVzcxUWtXdG9TSDBGdm5Nd014YmhzeFZxVGRrUXJ5UlJmeWxJUTdqTmVXYnh4UWRvc1hKTnB2cW41TGdiejU3dmQ5OWh6emNJY2VrbXExeUV0SHJ1cllXNTBYaEZ4WnpBSkZ2UXRibU95M0NPaEtEQll2Z3pkdFhjcGF4ZHVRMUc0ZEIzMnI?oc=5"
@@ -46,63 +46,63 @@
     {
       "index": 5,
       "region": "美股",
-      "point": "華爾街與油價齊升 聚焦AI通脹",
-      "detail": "華爾街股市與油價同步上升，投資者正注視人工智能發展及通脹風險。",
-      "summary": "華爾街與油價齊升 聚焦AI通脹 — 華爾街股市與油價同步上升，投資者正注視人工智能發展及通脹風險。",
-      "source": "Reuters",
-      "published_hkt": "2026-12-22 05:36 HKT",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
+      "point": "美股期貨上升 巨型科技股點燃年底升浪希望",
+      "detail": "美股期貨走高，巨型科技股表現強勢，市場憧憬年底反彈行情延續。",
+      "summary": "美股期貨上升 巨型科技股點燃年底升浪希望 — 美股期貨走高，巨型科技股表現強勢，市場憧憬年底反彈行情延續。",
+      "source": "Bloomberg.com",
+      "published_hkt": "2026-12-22 05:32 HKT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1g1SGxNcUlzOXZKNkNVVFkyMHJvVktWbjZubWZFUEowZ3VSZVZ5ZmhiYzUtdFR6VmxySk1sZFJkQy12aXFwbFNEeDRSeFFyNlRIUUQwcTluSVhFbFlwbUZ6S2kwdE5QamJDTjlJX2ZtNnQ2Q0UxMm1HT3IxUUpkOTNmNHFfaGFIQlhyanU0ZHZQVFNZV2ZBTmlSNjVvLWNZQ3VDVlE1NVNycGlIalE5SXdmcTVTUQ?oc=5"
     },
     {
       "index": 6,
       "region": "美股",
-      "point": "標指曾自十月高位回落近12%",
-      "detail": "標普500指數曾自十月紀錄高位回落近12%，其後展開反彈。",
-      "summary": "標指曾自十月高位回落近12% — 標普500指數曾自十月紀錄高位回落近12%，其後展開反彈。",
-      "source": "qz.com",
-      "published_hkt": "2026-12-22 03:23 HKT",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOExpOHVwNVROeVl4V3ViZ09uRE04UnhybWNsNUMwWkxUMThEMTdPVkFQSVBVV2ZmQktQLXNYalYwVmlMLTBJbWo0V3BVSnJfQUNMUG5haXBURHhQX1J4MzFMbUhURERpLW9UTTdkNm1Td0l0R2Exb3l0S20yTEhWbVJKdjU3UQ?oc=5"
+      "point": "美股再升 創10月以來最長連升紀錄",
+      "detail": "美股延續升勢，錄得自10月以來最長連續上漲紀錄，華爾街氣氛轉趨樂觀。",
+      "summary": "美股再升 創10月以來最長連升紀錄 — 美股延續升勢，錄得自10月以來最長連續上漲紀錄，華爾街氣氛轉趨樂觀。",
+      "source": "BNN Bloomberg",
+      "published_hkt": "2026-12-22 05:24 HKT",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmlUTmI2V1l4QVRtOEpJUk56SXo2Zll0bFZ2VUVxaWRTN2xEeS1zZG1nOXNuRHVRcDdyNXp6VHpwaVVlNzlTelFvRGoxajhLRjFiM1VKSU00TVRDTndwV2JGUmNZamRCMi1YczdrOGF5N29CVkZlZjNkQ1d4YWVoLTFQVjYyNGwyT3hIMHdGTDlQTWhJN21aUldQcnFQWmNLb3BJeGVUM3NNTWszVnJVWDFydTF3d1lkYnJnb1c3ZnZjdTBoMTN0Y2JxS04?oc=5"
     },
     {
       "index": 7,
       "region": "美股",
-      "point": "摩根士丹利Wilson看好標指強勁反彈",
-      "detail": "摩根士丹利策略師Wilson表示，標普500指數強勁反彈的路徑已經清晰。",
-      "summary": "摩根士丹利Wilson看好標指強勁反彈 — 摩根士丹利策略師Wilson表示，標普500指數強勁反彈的路徑已經清晰。",
+      "point": "標普500勢創10月以來最長連升",
+      "detail": "標普500指數有望錄得自10月以來最長連續上升走勢，市場總結顯示年底行情持續。",
+      "summary": "標普500勢創10月以來最長連升 — 標普500指數有望錄得自10月以來最長連續上升走勢，市場總結顯示年底行情持續。",
+      "source": "Bloomberg.com",
+      "published_hkt": "2026-12-22 05:14 HKT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "摩根士丹利威爾遜：標指強勁升浪路徑清晰",
+      "detail": "摩根士丹利策略師威爾遜表示，標普500指數強勁反彈的路徑已經清晰，看好後市表現。",
+      "summary": "摩根士丹利威爾遜：標指強勁升浪路徑清晰 — 摩根士丹利策略師威爾遜表示，標普500指數強勁反彈的路徑已經清晰，看好後市表現。",
       "source": "Bloomberg.com",
       "published_hkt": "2026-12-22 03:22 HKT",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXRXMU1vMFZCNDNFLUtURk03b2sxZmNNVjMyMnI5elYzVkphVXEydUdjRzEzZjRJbmpFbmtNZWs1OWhpcG1wZVIxalRtOFJmR1NSUGtMalFNbEFOZTIydm1FLS1QTHNoRDlveHZYN2xMaDZYemZtbF85cXhtdGlMeTdBcjNWdG1uaDF0UENNT1FvNU82YTRrYjR5VU9XWThRc2h4c2lVLTVFMzFwWnpnTmQ4Zy1sQQ?oc=5"
     },
     {
-      "index": 8,
-      "region": "美股",
-      "point": "標指納指延續升勢 待通脹數據",
-      "detail": "標普500指數與納斯達克指數延續升勢，市場正等待通脹數據公布。",
-      "summary": "標指納指延續升勢 待通脹數據 — 標普500指數與納斯達克指數延續升勢，市場正等待通脹數據公布。",
-      "source": "Coinpaper",
-      "published_hkt": "2026-12-22 01:57 HKT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmdBbjlRZ1d5bzZ1bzhSRm5XeW1nNzM4OGZsemdTaVduU3d3YlBOdlFNcFV4ZEpqZDhzNlVOdnk1RGRILXBDQWI3dUpMX0cwbVB5dzJibUhqbEFuZmFsblFWa3dsZUY3Vy1rWkhUSjZpeUZZXzRhck0wTVRYc2lYbzNhdGZZVjBLYTBoTzhvaGpVM2tGNlZxRlpkUE5TSUFiLVBVZA?oc=5"
-    },
-    {
       "index": 9,
       "region": "美股",
-      "point": "大型股升勢抵銷晶片股疲弱",
-      "detail": "美股上升，大型股升勢抵銷晶片股疲弱，標普500指數創多周高位。",
-      "summary": "大型股升勢抵銷晶片股疲弱 — 美股上升，大型股升勢抵銷晶片股疲弱，標普500指數創多周高位。",
-      "source": "The Economic Times",
-      "published_hkt": "2026-12-22 00:26 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOb1NuOVhaUzlJRFFaQk1yRzZYcnM2VDBpcDItUmllYTRjSnlrSU9haVc0aHVPY2t1SF81UDJRNUNEemdkTHRicUtLSFFudE9uWXQ3dHBNclB2NFNEaFNyY2VYY0lYb2hELVcxRkNaa0Q1YWRFTUZIbDRpYl9FbzJKQjdrSjBaUHNIbm9SVEFBaE81dGdXTlpWUElyT1pLdEpoRjEyU1ZLVjhRZ1FrdkZrUGFvMWdZWnhSUjdFUWRrdi1xM0RmZTA0OGxIWGtFSFhkdE1OTV9wdWVnOERhel9lbk1xeUhjVmlWVGlMMXFHQTc2alVGdi1hVGhsSHZ1b3M2SHfSAYcCQVVfeXFMT0k5bnpFTGhxWmozc0RncmhmYUhYTzRjUHJzR29CYk5lRWtjalZVTEQ0OEtZN0RvVHpJVmFURmVCX1hGTi1IS2VNVmw4c2VkVXhvMGZIRGdRSDlpbzQ2YXBBMnpNcTVWelBSWmxzNHNCdVlHVGVFQVBvRDNPWUdPWHR5VUlmVnp2TUZ2dE9Zc1JLTTRmM0NZYjVNYVNXYUlHM2tSQWpTbW1qM1FMaEJwUEVkTmpOVVFsMVJxQzB6d2lfRURxVWZDSEo0NHpLelRkSG4tSHZWX0NxSDBLT1E3NTlqRGVqWDBXVl9xZ3k2LTE5V0RYMERCZ2xzYlhlRGlpZ3Zydy1pUFk?oc=5"
+      "point": "美股走勢分化 投資者等待通脹數據",
+      "detail": "美股表現參差，市場觀望即將公布的通脹數據，以評估利率走向及後市方向。",
+      "summary": "美股走勢分化 投資者等待通脹數據 — 美股表現參差，市場觀望即將公布的通脹數據，以評估利率走向及後市方向。",
+      "source": "TipRanks",
+      "published_hkt": "2026-12-22 01:31 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaVpscV9RUUNEbHY2R3RZZ1NzWFhteGNYUDl0dTFXc3RoVFZnRkQ3R3hHN0p3R243cU1sbmpieVh5Mm45SGlVenFoZ2liRHZfMmFBcmpmRkFQLTdRRUNCVnhZQXFSTTBRR3lsenUzWTZaY2t0VGFENS03cVkyZGNZMnFqTkdyV0FW?oc=5"
     },
     {
       "index": 10,
       "region": "美股",
-      "point": "大型股延續升勢 抵銷晶片股弱勢",
-      "detail": "華爾街上升，大型股延續升勢，抵銷晶片股的疲弱表現。",
-      "summary": "大型股延續升勢 抵銷晶片股弱勢 — 華爾街上升，大型股延續升勢，抵銷晶片股的疲弱表現。",
-      "source": "The Detroit News",
-      "published_hkt": "2026-12-21 23:38 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUtHdEdDSWJGaGdmZ0xQSFhDTFU3UW84enpoWklRN1BTNDhEaUwtMlJLWVBJdTlySFVNLXdWR1FCdlhCbnNvQWtuZUlhUDlPNG9yaFVvOHdwU0pJLWpKbEVCZFM0V01hTGdpWW9xVTZ3d2E5WUFwRTBMbVdPOUtjY0RiVXZhX3ZONTFORWdLYl9fSzVxR2FGVTZWeTR0ME9VU3JUMnJKbDlsMDJJRnlQWWxPQ2RiOUdWQlRRaTQxZTdKNk5ucWZUTkhB?oc=5"
+      "point": "巨型科技股抵銷晶片弱勢 標指創多周高",
+      "detail": "巨型科技股升勢抵銷晶片股疲弱，標普500指數升至多周高位，美股整體向上。",
+      "summary": "巨型科技股抵銷晶片弱勢 標指創多周高 — 巨型科技股升勢抵銷晶片股疲弱，標普500指數升至多周高位，美股整體向上。",
+      "source": "The Economic Times",
+      "published_hkt": "2026-12-22 00:26 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOb1NuOVhaUzlJRFFaQk1yRzZYcnM2VDBpcDItUmllYTRjSnlrSU9haVc0aHVPY2t1SF81UDJRNUNEemdkTHRicUtLSFFudE9uWXQ3dHBNclB2NFNEaFNyY2VYY0lYb2hELVcxRkNaa0Q1YWRFTUZIbDRpYl9FbzJKQjdrSjBaUHNIbm9SVEFBaE81dGdXTlpWUElyT1pLdEpoRjEyU1ZLVjhRZ1FrdkZrUGFvMWdZWnhSUjdFUWRrdi1xM0RmZTA0OGxIWGtFSFhkdE1OTV9wdWVnOERhel9lbk1xeUhjVmlWVGlMMXFHQTc2alVGdi1hVGhsSHZ1b3M2SHfSAYcCQVVfeXFMT0k5bnpFTGhxWmozc0RncmhmYUhYTzRjUHJzR29CYk5lRWtjalZVTEQ0OEtZN0RvVHpJVmFURmVCX1hGTi1IS2VNVmw4c2VkVXhvMGZIRGdRSDlpbzQ2YXBBMnpNcTVWelBSWmxzNHNCdVlHVGVFQVBvRDNPWUdPWHR5VUlmVnp2TUZ2dE9Zc1JLTTRmM0NZYjVNYVNXYUlHM2tSQWpTbW1qM1FMaEJwUEVkTmpOVVFsMVJxQzB6d2lfRURxVWZDSEo0NHpLelRkSG4tSHZWX0NxSDBLT1E3NTlqRGVqWDBXVl9xZ3k2LTE5V0RYMERCZ2xzYlhlRGlpZ3Zydy1pUFk?oc=5"
     }
   ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- 美股連升四日 S&P 500累漲6.6% — 美股連續第四個交易日上升，標普500指數累計升幅達6.6%，延續近期反彈勢頭。\n- 華爾街錄十月以來最長連升 — 美股再度收高，華爾街錄得自十月以來最長連升紀錄，市場風險偏好持續改善。\n- 風險胃納回升 美元匯價走軟 — 風險胃納改善帶動股市上揚，美元匯價同步走軟，資金流向風險資產。\n- 大型科技股領漲 標指兩周高 — 大型科技股領漲，標普500指數升至兩周高位，即使債息升至5%水平仍無阻升勢。\n- 華爾街與油價齊升 聚焦AI通脹 — 華爾街股市與油價同步上升，投資者正注視人工智能發展及通脹風險。"
+  "text": "【美股市場快訊｜過去12小時】\n\n- 巴菲特90/10組合 兩隻iShares ETF年費180美元 — 巴菲特90/10配置方案，以兩隻iShares ETF執行，50萬美元組合每年成本約180美元，即年費率約0.036%。\n- 高盛列四大技術支持 摩根士丹利籲加碼AI半導體 — 高盛指出年底反彈有四大技術支持位；摩根士丹利呼籲大幅加碼AI及半導體板塊，押注年底升浪延續。\n- 華爾街與油價齊升 市場聚焦AI及通脹風險 — 美股與油價同步上揚，投資者關注AI熱潮與通脹風險，市場等待最新通脹數據出爐。\n- 大型科技股推標指兩周高 10年債息見5% — 大型科技股領漲，標普500指數升至兩周高位，即使10年期美債孳息率升至5%水平仍無阻升勢。\n- 美股期貨上升 巨型科技股點燃年底升浪希望 — 美股期貨走高，巨型科技股表現強勢，市場憧憬年底反彈行情延續。"
 }
