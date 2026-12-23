@@ -1,18 +1,108 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-23 00:34:24 HKT",
+  "market": "US",
+  "generated_at_hkt": "2026-12-23 08:00:46 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
-      "region": "港股",
-      "point": "恒指升0.61% 創指微跌0.03%",
-      "detail": "港股三大指數個別發展，恒生指數升0.61%，創業板指微跌0.03%；生物科技及石油股普遍造好，康希諾生物升逾4%，中海油田服務亦見上揚。",
-      "summary": "恒指升0.61% 創指微跌0.03% — 港股三大指數個別發展，恒生指數升0.61%，創業板指微跌0.03%；生物科技及石油股普遍造好，康希諾生物升逾4%，中海油田服務亦見上揚。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-22 20:08 HKT",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0JZdm9ROTdQRnVReEV2RWxHMkd3NEZSR1EzN2ZlMkkxWmV3T0Y0TTQ3TWZieThocXRtNFBsZWU1Y1llcE00b1B0N05uNDZwdkNteFk3ck9vaGpqSEItRDU2SjNwUUZSU3hsbEtmWHRpRzdxVHlvb0w5VjhvTy1ydjM1MEQ1dVhic2g3MXdZemlJdDJWOVQ4YmNfSEl1UXVTeUJEeTB3?oc=5"
+      "region": "美股",
+      "point": "道指期貨自關鍵位回落 英偉達AI股齊挫",
+      "detail": "道指期貨自關鍵水平回落，英偉達、Anthropic及AI概念股同步下挫，市場等待聯儲局通脹數據公布。",
+      "summary": "道指期貨自關鍵位回落 英偉達AI股齊挫 — 道指期貨自關鍵水平回落，英偉達、Anthropic及AI概念股同步下挫，市場等待聯儲局通脹數據公布。",
+      "source": "Investor's Business Daily",
+      "published_hkt": "2026-12-23 07:01 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "美股",
+      "point": "納指100晶片股拋售 四日升勢受考驗",
+      "detail": "納指100受晶片股拋售拖累，四日連升走勢面臨考驗，市場焦點集中於半導體板塊表現。",
+      "summary": "納指100晶片股拋售 四日升勢受考驗 — 納指100受晶片股拋售拖累，四日連升走勢面臨考驗，市場焦點集中於半導體板塊表現。",
+      "source": "FXEmpire",
+      "published_hkt": "2026-12-23 06:18 HKT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS0FFYWxEQzVtTDZ2UC1JYXlZNTB1MHdyVlpHUmxtbDdzaWNrSW5lbGJqYnpEdUdWM3QtVUxsSkZwWHFkcGFqTC1JeldLeUxoVGNaYXFZeVQ0ajJPSmZ1Z3pSaUcyYXA4MWNSNHJPS2hicXBrN0drbEZqMFF4cUFGRXZ5Uy1PS1VqUVB5ZkN3ZGphMUxGVWRNOGd0M1ZFVnNVN0pYd3pvYU9ZZDFtektJMnpFeHc2QQ?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "分析師稱不憂2027年出現熊市",
+      "detail": "The Motley Fool撰文指，對2027年出現熊市並不擔心，認為市場長線基本面仍具支撐。",
+      "summary": "分析師稱不憂2027年出現熊市 — The Motley Fool撰文指，對2027年出現熊市並不擔心，認為市場長線基本面仍具支撐。",
+      "source": "The Motley Fool",
+      "published_hkt": "2026-12-23 06:00 HKT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnRVOV9BYkx4SUFSbnFuOWU1OVB4Vmt3RzlwUlpWRTNHYUg3TWFmdGp0aklTZER2QVllRVhTbU9qUXc3bExFZDRtNUt2VUhrUWpENmFuTmRkM054RFlJSnlVakhxRWhXdXpHQmpvWWNzV3NNcER1MTZGMVAzdVJQUnNUdkZCSEh0QXdQOXNaTWFGY2pydldBSnRXcjQ4Zw?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "標指納指收低 晶片出口限制英偉達降評",
+      "detail": "標普500及納指收市下跌，受晶片出口限制及英偉達遭下調評級拖累，市場情緒轉弱。",
+      "summary": "標指納指收低 晶片出口限制英偉達降評 — 標普500及納指收市下跌，受晶片出口限制及英偉達遭下調評級拖累，市場情緒轉弱。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-23 05:27 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "納指跌逾1% 晶片出口限制英偉達降評",
+      "detail": "納指跌逾1%，主要受晶片出口限制及英偉達遭下調評級影響，科技股承壓。",
+      "summary": "納指跌逾1% 晶片出口限制英偉達降評 — 納指跌逾1%，主要受晶片出口限制及英偉達遭下調評級影響，科技股承壓。",
+      "source": "The Economic Times",
+      "published_hkt": "2026-12-23 05:15 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMkNMbXZzaGttbG9fR0FVek51bTljRnhkZFFPZzBUNFdnVXZmMFNhdDRDNk9JOWRLMDZiLUhhWHRpTlNpdjJSWFZzT1FDYno2YjdydmZodXlYVVF0eElOVWtWSU1hZnBJTHFPd0Vsd3pnNnlFRVZQLTBBQnRUOUV1OWpVX0g1R3NXUjFIS1E4R19OXzlOQnhzZi1kOWQ4N3htOWdycE1Gbjgya0c1NTBicXRPX0FZZXRHMzQxb3czbHpsTGhOTU1DeDJlMXRiMmtEU0xqQ21uY3RGT0FmNUg0adIB5gFBVV95cUxQT0FPTWZlT28xRE1odUh3emJKWmtVTUMzNzFfZWFBN3ZhaU93VDdEa0YteUpibXcyOV9PNHZ2c2FCQlhNVFUtM2FtdnA1UFNFbm1DY1o5bDVmQ25tQl9WeFI5SXhxUzVzMXBfYU5aaWJROXdHeFU0N0ZEZFRoMG9WT3pPQkNCd09PUVRuUWh6bTRIMDNVSm0tOG9TZzZlLVJMa2s0TXRCN2pxeGNEX3Zwd25IaDBWSjdCZ3JvcjJsdzh1ZzhCVHF2cXp4OWtPNnVzUDJvZklGbWJ0TGNkeERZTk4tam5VZw?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "AI或永久改變標普500估值方式",
+      "detail": "Seeking Alpha分析指，人工智能可能永久改變標普500指數的估值方式，影響SPY等ETF定價邏輯。",
+      "summary": "AI或永久改變標普500估值方式 — Seeking Alpha分析指，人工智能可能永久改變標普500指數的估值方式，影響SPY等ETF定價邏輯。",
+      "source": "Seeking Alpha",
+      "published_hkt": "2026-12-23 04:49 HKT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZVJmVms2RXJCeXlfWWg3UkctSXQyVlZKRDhXSjBEbHhHOWM1eGx3dzNvTS02ZjM1aWV2LWFHeE5wNFlxcGJhSWgyRUd0Z1hZcFNOMnlJNng2OG9sRUpyU0ROcU02NWxqeXJRMDhYeXJLeHZwVVY4ZnllalpuNmZIWkNsQzZJeEoxdU5CRHlRbmM5OHVVWVE?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "納指下滑 英偉達AMD領跌AI晶片股",
+      "detail": "美股下跌，納指下滑，英偉達及AMD領跌AI晶片股，市場出現AI晶片板塊拋售。",
+      "summary": "納指下滑 英偉達AMD領跌AI晶片股 — 美股下跌，納指下滑，英偉達及AMD領跌AI晶片股，市場出現AI晶片板塊拋售。",
+      "source": "Stocks Down Under",
+      "published_hkt": "2026-12-23 03:29 HKT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZT1JBZnBtRy1IZG9Dcmx2MzZLRlFxZHVqZEtZcTRhcXhZSFVERFVqSGJaOVhWOVN1b1E2R1FvNkVleUMxd2NYaXV0M3pvQUFueG1IVWsxWlo1T1RHMVl0VU9DUWFCaXY2YmlXRzZ6WjlsUGp2cGZ3LXNyZDM?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "美國12月消費者信心下跌 受股市拋售拖累",
+      "detail": "美國12月消費者信心下跌，受股市拋售影響，市場情緒轉趨謹慎。",
+      "summary": "美國12月消費者信心下跌 受股市拋售拖累 — 美國12月消費者信心下跌，受股市拋售影響，市場情緒轉趨謹慎。",
+      "source": "The Mighty 790 KFGO",
+      "published_hkt": "2026-12-23 01:55 HKT",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFBOSWhkNzRVUTZjdjVtX1VEeUVQb3lPUF91TGk4V1NTZnlndWRjOWlxR1JzSXJheXMzMEF1cEU0clVkcjRoYXJ1dGVyTm1DQXo4YXBCX2J1NUxQUlN2OFRJU1QxMXhRdG1OWW50Q19TbnlkVEdLaWhQTFB3ZEF3WDdnR2d5SzRlUDFrVFQ1ZVpSUU11cVNQQVZQVQ?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "美股蒸發5000億美元 中國晶片出口限制",
+      "detail": "美股單日蒸發5000億美元市值，納指、道指及標普500齊跌，英偉達、AMD、Sandisk及Intel股價下挫，聖誕行情面臨風險。",
+      "summary": "美股蒸發5000億美元 中國晶片出口限制 — 美股單日蒸發5000億美元市值，納指、道指及標普500齊跌，英偉達、AMD、Sandisk及Intel股價下挫，聖誕行情面臨風險。",
+      "source": "The Economic Times",
+      "published_hkt": "2026-12-23 01:22 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNZm13MklfRlczeHJELUdzVkRMb0pVQzhTcnlNS29ZR1pySDhiUmNtd2Q0c1dFdElmSVMzYm1OMnUzdkdNUFFuQXZNMXFGQnFjS2xMMUVYeXJJamY3Rm5jdno0NUQyMmlLRGRmenp0UE1ZMlVYU0l0YzJrOUVkZzA3NndBODdHeXZtX0VwSmxZNXF3NTV1SHRQYzg1SURoaUlpdG9xaXJNalpmdjBuMjFFZ2ZLcHNGVVVFaVpZbklPSEtVX2hBa3ZEbGg4TTF6M0pYcGNaTjJ1dVl2QTB2bnkwdWo0alFubGUzTVZ4UVVtaS1YNGllVEV6S1NfME5oWFQ0bVhSUEJXT0NmU1FyZnpIQ0hvQmhYYVpvUDN4S0tCTDF0TGFUa21IZmRFckV1V2IwSFFrM1dPcXczZEhYLVVTalI0cEhGTUZrdFN3Y1VTeUhhR3paakpmemdPZXFKZGRNMUloY2tUMXVwUjFoVUJ2MDVaRE1GQWw2ejMwRWZnRnQ0VHFoTmRmR1gxN0RSaURDMWNhUnB4bExEY0x4VFVEekVPU1RYcllZR2Fic1diclVKSkJVTFRDcWN1NENxVTZSV3U3TlUzNHF5LTFrbmtVQ0o2VUFxdE9UbnkzdlRib29sdEhnWGNlaGx0UjBGOTA?oc=5"
+    },
+    {
+      "index": 10,
+      "region": "美股",
+      "point": "美國12月消費者信心急挫10.2點",
+      "detail": "美國12月消費者信心急挫10.2點，低於最悲觀預測，美股拋售及加息陰霾拖累市場情緒。",
+      "summary": "美國12月消費者信心急挫10.2點 — 美國12月消費者信心急挫10.2點，低於最悲觀預測，美股拋售及加息陰霾拖累市場情緒。",
+      "source": "BigGo Finance",
+      "published_hkt": "2026-12-23 00:55 HKT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VVEtmVzJIQ0ptZTFUcmktOTF3WkdHSERWUWtEYWVrMktGMlk2eFhnRFREbExscmJWM2xxUkotVHE1dTdKVl9EQ3ppTS0zQ1RkQ19WaXVkVnhjU3czcWxrMTFUcjdPa29ibFhoNTRZTzBvMTdJYXc?oc=5"
     }
   ],
-  "text": "【港股市場快訊｜過去12小時】\n\n- 恒指升0.61% 創指微跌0.03% — 港股三大指數個別發展，恒生指數升0.61%，創業板指微跌0.03%；生物科技及石油股普遍造好，康希諾生物升逾4%，中海油田服務亦見上揚。"
+  "text": "【美股市場快訊｜過去12小時】\n\n- 道指期貨自關鍵位回落 英偉達AI股齊挫 — 道指期貨自關鍵水平回落，英偉達、Anthropic及AI概念股同步下挫，市場等待聯儲局通脹數據公布。\n- 納指100晶片股拋售 四日升勢受考驗 — 納指100受晶片股拋售拖累，四日連升走勢面臨考驗，市場焦點集中於半導體板塊表現。\n- 分析師稱不憂2027年出現熊市 — The Motley Fool撰文指，對2027年出現熊市並不擔心，認為市場長線基本面仍具支撐。\n- 標指納指收低 晶片出口限制英偉達降評 — 標普500及納指收市下跌，受晶片出口限制及英偉達遭下調評級拖累，市場情緒轉弱。\n- 納指跌逾1% 晶片出口限制英偉達降評 — 納指跌逾1%，主要受晶片出口限制及英偉達遭下調評級影響，科技股承壓。"
 }
