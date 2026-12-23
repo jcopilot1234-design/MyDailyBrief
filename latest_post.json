@@ -1,98 +1,28 @@
 {
-  "market": "US",
-  "generated_at_hkt": "2026-12-23 11:28:35 HKT",
+  "market": "HK",
+  "generated_at_hkt": "2026-12-24 00:25:57 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
-      "region": "美股",
-      "point": "晶片股領跌後 科技期指回升",
-      "detail": "美股期指在晶片股拖累大市下滑後回升，市場正等待通脹數據公布，以評估聯儲局後續利率路徑。",
-      "summary": "晶片股領跌後 科技期指回升 — 美股期指在晶片股拖累大市下滑後回升，市場正等待通脹數據公布，以評估聯儲局後續利率路徑。",
-      "source": "Investor's Business Daily",
-      "published_hkt": "2026-12-23 09:01 HKT",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5"
+      "region": "港股",
+      "point": "恒指升0.61% 生科油股領漲",
+      "detail": "三大指數個別發展，恒指升0.61%，創業板指微跌0.03%；生物科技及石油股多數上揚，康希諾生物升逾4%，中海油田服務亦造好。",
+      "summary": "恒指升0.61% 生科油股領漲 — 三大指數個別發展，恒指升0.61%，創業板指微跌0.03%；生物科技及石油股多數上揚，康希諾生物升逾4%，中海油田服務亦造好。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-23 18:32 HKT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0JZdm9ROTdQRnVReEV2RWxHMkd3NEZSR1EzN2ZlMkkxWmV3T0Y0TTQ3TWZieThocXRtNFBsZWU1Y1llcE00b1B0N05uNDZwdkNteFk3ck9vaGpqSEItRDU2SjNwUUZSU3hsbEtmWHRpRzdxVHlvb0w5VjhvTy1ydjM1MEQ1dVhic2g3MXdZemlJdDJWOVQ4YmNfSEl1UXVTeUJEeTB3?oc=5"
     },
     {
       "index": 2,
-      "region": "美股",
-      "point": "三大指數聖誕前恐現大幅回落",
-      "detail": "市場預測標普500、納指及道指在聖誕節前或面臨大幅下跌，華爾街情緒轉趨審慎。",
-      "summary": "三大指數聖誕前恐現大幅回落 — 市場預測標普500、納指及道指在聖誕節前或面臨大幅下跌，華爾街情緒轉趨審慎。",
-      "source": "The Economic Times",
-      "published_hkt": "2026-12-23 08:30 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeUxUeDladG94YjlKUDFfeFA3bmN4dkx0U290WXlkNkNjT2tLTl9UNzJSaTNJZEtHRXFVX201VlF5eVVMVm9PWGMyVkVMT0hRQWZ0VFlDUS14c253TGlpcjRLUkY3eEJvUmh4RXJsZk1zTXhUZHJWeENzeFEta1otME5sZEJpd2hhcDJCZ19WLTN3YXBUQ3NiLVlZczd5aHU5QVMtWGZRZ29wQ1kyd1lhaVM4czI3RE1mTlNBYUNiRG5qQVZ2clJ5QTR6TWZSWGhJcFBjN1l1TWVEd3N6UnF1dWRweXVsRVQyaEhsaUo4bUJQRVVQYkhWbU92XzN3djJYRGppcWNoVEdYNGVEa0RSVU0xcnpBczBPc3c0bllGNm9fYndTTXhpMXRn0gGvAkFVX3lxTE5MYTEzcXhBYWdpc1FMMElBYWdSbzUxOURqbGpOakpJWm12eUJLazBmTTJrUHVfaWFFaWF0SUtLWk9PRE9ocVZNNDNHNzI3Nko4dTRmN0tHWXBxOXFqcjBOa2NJSUU2N2FOOFBaeUY2RDJvYTVUQXhwWGQ2YTFnTlM1OS03SnFXanpZQXA0OGV0NjRCTWFkREp3NkVUZEJrWlkyMl9IdjRSLXF5MHpYSFhud3hsb1NVcDhkbzBsN2VhY3pZdkZZcFlaeC04R2dWaWhBazZ4U0pYT3ltZnJ5eDBXcWw5OGZZNmFFRjl1VTdRNUhPZXRDV0l2YXVMRERKV0RKa2NlWENHYkY4alFSckFXbU8zeFBSSVpBaTh4WVgzRklpd0tHcmd3YXAtQkVPdw?oc=5"
-    },
-    {
-      "index": 3,
-      "region": "美股",
-      "point": "晶片出口限制及英偉達降評拖累收市",
-      "detail": "標普500及納指收市下跌，主因晶片出口限制措施及英偉達遭下調評級，晶片股受壓。",
-      "summary": "晶片出口限制及英偉達降評拖累收市 — 標普500及納指收市下跌，主因晶片出口限制措施及英偉達遭下調評級，晶片股受壓。",
-      "source": "Reuters",
-      "published_hkt": "2026-12-23 08:22 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
-    },
-    {
-      "index": 4,
-      "region": "美股",
-      "point": "晶片拋售考驗納指四連升",
-      "detail": "納指100面對晶片股拋售壓力，四日連升走勢受考驗，市場關注科技股能否守穩。",
-      "summary": "晶片拋售考驗納指四連升 — 納指100面對晶片股拋售壓力，四日連升走勢受考驗，市場關注科技股能否守穩。",
-      "source": "FXEmpire",
-      "published_hkt": "2026-12-23 08:13 HKT",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS0FFYWxEQzVtTDZ2UC1JYXlZNTB1MHdyVlpHUmxtbDdzaWNrSW5lbGJqYnpEdUdWM3QtVUxsSkZwWHFkcGFqTC1JeldLeUxoVGNaYXFZeVQ0ajJPSmZ1Z3pSaUcyYXA4MWNSNHJPS2hicXBrN0drbEZqMFF4cUFGRXZ5Uy1PS1VqUVB5ZkN3ZGphMUxGVWRNOGd0M1ZFVnNVN0pYd3pvYU9ZZDFtektJMnpFeHc2QQ?oc=5"
-    },
-    {
-      "index": 5,
-      "region": "美股",
-      "point": "交易員及大行預測聯儲局利率走向",
-      "detail": "交易員、全球券商及聯儲局專家就美國利率前景發表預測，市場關注後續減息或加息路徑。",
-      "summary": "交易員及大行預測聯儲局利率走向 — 交易員、全球券商及聯儲局專家就美國利率前景發表預測，市場關注後續減息或加息路徑。",
-      "source": "The Economic Times",
-      "published_hkt": "2026-12-23 06:11 HKT",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQVlFSTE93QVowLUw0dllSYkEtclpjQlRrekFDU0lIWVdtOS1zRDVDUVJuYWR0Y0xZNkdqWU90cWo0emd0MFZuTHgxcVBJWk42WXlzTXk1QjRuR09jSDFPQ1hRQV9majFGX001YWo0NjJzc3ZDTjljaFkyMEctbFdCUUZ5TmVrY0FLT0IydXctem5pUVNBcmlZd1lsM2YtRVdfMzNGaV84T3dPaHFYa3JSVDhDMjRlUmxxcExhNmE5Z1N1ZEVLaVU3QzJKVGdnbTJPZjRCY1M1SFZWczZfQVQwU0RCQWFrd1FldlNoOUJjb29RcG00YXBNS0Jmd1BHNHY4LV9NWWZ1Q1RSaUxLQndmajdIZmlBWGNBNG1NSGNWYWxwV21JUDRQRG5hS0RRaWfSAbQCQVVfeXFMT0k1ekJ6UjQwSnhBcUlhYWcwVWEzOTVGRE5yTE1YSEI0S09aNmQyUXJOamRCOGw0VFpWWnlKSFdrMHhwbUxUNXExR1llQkRVclJfdDROR1dydXZYcVBzQ1FFNXBxYmt4QWI5TjFTdW12eXIybjBUOFFMeENwSGtLaWxCNDZzaHN3SkdYeUw4bGhLcFpQWV9JbHgtVFY4Y1RsMjBKbXVTNkRrT25LUVZPTTk2Zk4ydk5WRTJBRUZGcENpd05zU2libWMzaUZHMzU3ZjBFQUY3ME0yUDVvblRSVHV0QkRhNHBIclQ5MXFqb29tZ0ppZnJDeExZcnNRVnRuSzR0OEY4M3ZqY1RtMExVM1N0N01XVDBQdkpqZmJPMHFGZ294UllWYWFqS2hSdmdXYzJRRk8?oc=5"
-    },
-    {
-      "index": 6,
-      "region": "美股",
-      "point": "標普500跌0.44% 失守32.64點",
-      "detail": "標普500指數下跌0.44%，跌32.64點，收報7,316.52點，反映美股當日整體走弱。",
-      "summary": "標普500跌0.44% 失守32.64點 — 標普500指數下跌0.44%，跌32.64點，收報7,316.52點，反映美股當日整體走弱。",
-      "source": "scanx.trade",
-      "published_hkt": "2026-12-23 05:13 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmpjZy1VWXZEay1Lb1JEdVZGVkhfUkpma2lSZ19GTGU3OXZTVzl2OGtJNnVrRXk3aXpmNm02ZTFpRzFnZlJLektrSWxLWkhvMDA3ZnY2d2xSc2MtTGNTdVktWWU0RlpMX0h5Q3FEdVA2WFh5c05wOHNFdUlrMmxoQ2JFY3ZWaThGX0p4aHRuWjR4OWJnc2tVazh3YzhWeWNPQ00yeGdtRGg5Zw?oc=5"
-    },
-    {
-      "index": 7,
-      "region": "美股",
-      "point": "英偉達AMD領跌 AI晶片股遭拋售",
-      "detail": "美股下跌，納指下滑，英偉達及AMD領跌AI晶片股，成為當日拋售焦點。",
-      "summary": "英偉達AMD領跌 AI晶片股遭拋售 — 美股下跌，納指下滑，英偉達及AMD領跌AI晶片股，成為當日拋售焦點。",
-      "source": "Stocks Down Under",
-      "published_hkt": "2026-12-23 03:29 HKT",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZT1JBZnBtRy1IZG9Dcmx2MzZLRlFxZHVqZEtZcTRhcXhZSFVERFVqSGJaOVhWOVN1b1E2R1FvNkVleUMxd2NYaXV0M3pvQUFueG1IVWsxWlo1T1RHMVl0VU9DUWFCaXY2YmlXRzZ6WjlsUGp2cGZ3LXNyZDM?oc=5"
-    },
-    {
-      "index": 8,
-      "region": "美股",
-      "point": "美國12月消費者信心急挫10.2點",
-      "detail": "美國12月消費者信心大跌10.2點，低於最悲觀預測，加上加息陰霾，拖累市場情緒。",
-      "summary": "美國12月消費者信心急挫10.2點 — 美國12月消費者信心大跌10.2點，低於最悲觀預測，加上加息陰霾，拖累市場情緒。",
-      "source": "BigGo Finance",
-      "published_hkt": "2026-12-23 00:55 HKT",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VVEtmVzJIQ0ptZTFUcmktOTF3WkdHSERWUWtEYWVrMktGMlk2eFhnRFREbExscmJWM2xxUkotVHE1dTdKVl9EQ3ppTS0zQ1RkQ19WaXVkVnhjU3czcWxrMTFUcjdPa29ibFhoNTRZTzBvMTdJYXc?oc=5"
-    },
-    {
-      "index": 9,
-      "region": "美股",
-      "point": "標普納指下跌 半小時蒸發5000億美元",
-      "detail": "標普500及納指下跌，市場在半小時內蒸發5,000億美元市值，拋售規模顯著。",
-      "summary": "標普納指下跌 半小時蒸發5000億美元 — 標普500及納指下跌，市場在半小時內蒸發5,000億美元市值，拋售規模顯著。",
-      "source": "Coinpaper",
-      "published_hkt": "2026-12-22 23:30 HKT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTU0aUdwYklGck1mOWZfV1pTZGZ1dEtlZ0owTWg1SDZMNzIyR2RHalM1Y2E4TzhyWG9CcllFMDMyMUVqRm9DWjI2TnRhN21IdUFwN2pnUXF0UGRKai0wc1FJNXJrd3cyZ0lGWGhYOE5BNGJjVWdON1UtMEJqb3hEN3hnMXdra3QwNmJNczMwT0tiajEzZ2l5VjUyWmdvd042TFhXQTFlQl84WVBvWnZV?oc=5"
+      "region": "港股",
+      "point": "三大指數齊升逾1% 恒指漲1.63%",
+      "detail": "港股三大指數全線向上，升幅均超過1%，其中恒生指數升1.63%，市場氣氛明顯轉強。",
+      "summary": "三大指數齊升逾1% 恒指漲1.63% — 港股三大指數全線向上，升幅均超過1%，其中恒生指數升1.63%，市場氣氛明顯轉強。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-23 16:19 HKT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZC1Eb0o4VFFrMHhhcTEwcFI0U2l0eElob3NTLTdTNmltMHo5RTV0VlZrNW1FZ3ltTmNqZWszMG9INXhSWkR5QlBOcTdxZkVocFBqMFZNMDJYTG1ZdVZMa3J5WlpTNzEwREhzUWFCR0Z4dS1wYWtQN1RxVXNKWFFzd3RnVkFJRXNVZW44Vjc4TUR3Q3pGUDA4alQxRUowdy1T?oc=5"
     }
   ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- 晶片股領跌後 科技期指回升 — 美股期指在晶片股拖累大市下滑後回升，市場正等待通脹數據公布，以評估聯儲局後續利率路徑。\n- 三大指數聖誕前恐現大幅回落 — 市場預測標普500、納指及道指在聖誕節前或面臨大幅下跌，華爾街情緒轉趨審慎。\n- 晶片出口限制及英偉達降評拖累收市 — 標普500及納指收市下跌，主因晶片出口限制措施及英偉達遭下調評級，晶片股受壓。\n- 晶片拋售考驗納指四連升 — 納指100面對晶片股拋售壓力，四日連升走勢受考驗，市場關注科技股能否守穩。\n- 交易員及大行預測聯儲局利率走向 — 交易員、全球券商及聯儲局專家就美國利率前景發表預測，市場關注後續減息或加息路徑。"
+  "text": "【港股市場快訊｜過去12小時】\n\n- 恒指升0.61% 生科油股領漲 — 三大指數個別發展，恒指升0.61%，創業板指微跌0.03%；生物科技及石油股多數上揚，康希諾生物升逾4%，中海油田服務亦造好。\n- 三大指數齊升逾1% 恒指漲1.63% — 港股三大指數全線向上，升幅均超過1%，其中恒生指數升1.63%，市場氣氛明顯轉強。"
 }
