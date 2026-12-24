@@ -1,28 +1,108 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-24 00:25:57 HKT",
+  "market": "US",
+  "generated_at_hkt": "2026-12-24 08:00:46 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
-      "region": "港股",
-      "point": "恒指升0.61% 生科油股領漲",
-      "detail": "三大指數個別發展，恒指升0.61%，創業板指微跌0.03%；生物科技及石油股多數上揚，康希諾生物升逾4%，中海油田服務亦造好。",
-      "summary": "恒指升0.61% 生科油股領漲 — 三大指數個別發展，恒指升0.61%，創業板指微跌0.03%；生物科技及石油股多數上揚，康希諾生物升逾4%，中海油田服務亦造好。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-23 18:32 HKT",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0JZdm9ROTdQRnVReEV2RWxHMkd3NEZSR1EzN2ZlMkkxWmV3T0Y0TTQ3TWZieThocXRtNFBsZWU1Y1llcE00b1B0N05uNDZwdkNteFk3ck9vaGpqSEItRDU2SjNwUUZSU3hsbEtmWHRpRzdxVHlvb0w5VjhvTy1ydjM1MEQ1dVhic2g3MXdZemlJdDJWOVQ4YmNfSEl1UXVTeUJEeTB3?oc=5"
+      "region": "美股",
+      "point": "美股收高 聖誕行情預期升溫",
+      "detail": "美股三大指數收市上升，市場憧憬聖誕老人行情，惟通脹數據仍高企，投資者態度審慎。",
+      "summary": "美股收高 聖誕行情預期升溫 — 美股三大指數收市上升，市場憧憬聖誕老人行情，惟通脹數據仍高企，投資者態度審慎。",
+      "source": "香港電台新聞網",
+      "published_hkt": "2026-12-24 06:48 HKT",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3lwT0U2U3VRVllLSzY5T2hnMER2enlmbkRDcUZKcVA3dlE0N2xMZWdGczY3VURjZFE3TWNwUnhpTjEyUGtNc1N1LTRoakJzN3ZuYUwzaHZ0S25EbExCREt5TDFqUzE2ZmtvMG1yRDNTejZNaV9yekFqM0JVRHlWbXRHZzRlT2M?oc=5"
     },
     {
       "index": 2,
-      "region": "港股",
-      "point": "三大指數齊升逾1% 恒指漲1.63%",
-      "detail": "港股三大指數全線向上，升幅均超過1%，其中恒生指數升1.63%，市場氣氛明顯轉強。",
-      "summary": "三大指數齊升逾1% 恒指漲1.63% — 港股三大指數全線向上，升幅均超過1%，其中恒生指數升1.63%，市場氣氛明顯轉強。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-23 16:19 HKT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZC1Eb0o4VFFrMHhhcTEwcFI0U2l0eElob3NTLTdTNmltMHo5RTV0VlZrNW1FZ3ltTmNqZWszMG9INXhSWkR5QlBOcTdxZkVocFBqMFZNMDJYTG1ZdVZMa3J5WlpTNzEwREhzUWFCR0Z4dS1wYWtQN1RxVXNKWFFzd3RnVkFJRXNVZW44Vjc4TUR3Q3pGUDA4alQxRUowdy1T?oc=5"
+      "region": "美股",
+      "point": "輝達領漲 通脹數據令市況反覆",
+      "detail": "華爾街收市靠輝達帶動走高，但通脹數據引發觀望情緒，全日交易走勢反覆波動。",
+      "summary": "輝達領漲 通脹數據令市況反覆 — 華爾街收市靠輝達帶動走高，但通脹數據引發觀望情緒，全日交易走勢反覆波動。",
+      "source": "The Business Times",
+      "published_hkt": "2026-12-24 05:59 HKT",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPblowaTl6a2txN2FjX1YzTlgyNGUtQmRtX2R3VEJDZTI2cVZ2dVNqaXBvdnRHajZ6SnZ5MF9OcEtxV0lZY0ctODNKRnBOMEd0Y25XcmZvYUdNSGFrOTEzaWRWMkJMOWZ0d3g3YWVmeERPczcyZVRJSmtEMVZkZzNGRkVmaWxiLWZvc2h3LXBENE0wZVA5QkRuVllBTzdsWnhpMUtSQlNNY0VuU0R3eDhzVEdfUUprTlhSUEFhX1NYNWhMZjlL?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "AI樂觀情緒回歸 美股向上",
+      "detail": "人工智能樂觀情緒重臨，帶動美股收市上升，市場氣氛較前一交易日改善。",
+      "summary": "AI樂觀情緒回歸 美股向上 — 人工智能樂觀情緒重臨，帶動美股收市上升，市場氣氛較前一交易日改善。",
+      "source": "WSJ",
+      "published_hkt": "2026-12-24 05:56 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9EQWdFZzRRV0lpd01qdEFPY0RTZDYxQ3pYSTJRRXVhak9Qbl94Mzh2OEw1a0oxbUV2QW43Wkszc1ZlcWtwcG9YWDRiZ0hEcDVJV2tMMFhxaEhQdzlXVXlrSGk2Z19fem1mLS1rZi1ZVGZiUWdmQW5MZUVOZlVyMVRiVUxIZ2luQlE?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "道指升325點 輝達回購提振大市",
+      "detail": "美股反彈，道指上升325點，輝達回購計劃提振市場，惟通脹憂慮令交易持續波動。",
+      "summary": "道指升325點 輝達回購提振大市 — 美股反彈，道指上升325點，輝達回購計劃提振市場，惟通脹憂慮令交易持續波動。",
+      "source": "BigGo Finance",
+      "published_hkt": "2026-12-24 05:55 HKT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yXzBqZUI0RktmbUVCS0tKUnJqVVhVZHhvRUdUekhXOWM5VGUtaVRTWHo4dG1KaDBLM2tHdE44NVlRcEZ0b0Q2SE1XQXgyYjZDSGFpOHpXdGMzOUozNHgwMlI1dGtBSGVFcE1kNTJwdUlEczNOb1E?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "通脹報告出爐前 美股期貨靠穩",
+      "detail": "美國通脹數據公布前，美股期貨走勢平穩，市場等待數據指引後市方向。",
+      "summary": "通脹報告出爐前 美股期貨靠穩 — 美國通脹數據公布前，美股期貨走勢平穩，市場等待數據指引後市方向。",
+      "source": "Bloomberg.com",
+      "published_hkt": "2026-12-24 05:40 HKT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "輝達撐市 通脹數據令交易波動",
+      "detail": "華爾街收市上升，輝達為主要動力，但通脹數據令投資者轉趨審慎，市況反覆。",
+      "summary": "輝達撐市 通脹數據令交易波動 — 華爾街收市上升，輝達為主要動力，但通脹數據令投資者轉趨審慎，市況反覆。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-24 05:31 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "標指納指聖誕前反彈 市況如彈珠機",
+      "detail": "標普500指數及納指在聖誕節前反彈，市場形容股市走勢如彈珠機般反覆不定。",
+      "summary": "標指納指聖誕前反彈 市況如彈珠機 — 標普500指數及納指在聖誕節前反彈，市場形容股市走勢如彈珠機般反覆不定。",
+      "source": "Oninvest",
+      "published_hkt": "2026-12-24 05:26 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcTFZTTZBenVaUGZhUkRBN2I2cV9BVTBTNWR6WmpiYnV5Umc4YV9IYVlUbERCYlF1a2pjLUgwdnQtcGpuSXl2WGU4dVNhLVd2eGNRVmpMYXNNUXpaaXItaHFJdzhhblIxdmdWRWNWRUQta0FpRE1qUFhQenIzSlI1VzZCcG5kbzk1TzNWRjdUSkxFSGpBVkE1Szl5QWNEYVlBbWcwUFQtNnN6LXFkTHp5LURpMmlJbWdmZXJMamxxWWhtYkE2bVh4bHBlR3RPY3I3VE9RZmdKcUwzdw?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "通脹高企無阻美股升 聖誕行情可期",
+      "detail": "儘管通脹數據高企，美股仍然上升，市場對聖誕老人行情抱有期望。",
+      "summary": "通脹高企無阻美股升 聖誕行情可期 — 儘管通脹數據高企，美股仍然上升，市場對聖誕老人行情抱有期望。",
+      "source": "Yahoo Finance Singapore",
+      "published_hkt": "2026-12-24 05:21 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRDE3NkFQVFpabG1KY0l0SFg1SHFvNFdqaHhBRjd0UEpxOTVSTGJMWWRiSk9FYVd1SGlmbkJpdzZ6OXdhTjFTNHlZVEZUVExkeWdmQ21UMzhUekx1X3VsM25aLTNEaWpxeFFWVVJjUDVFTFFUV251N3haZ0U3SkxjY1ZudVl3M3Q0?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "標指收升58.02點 報7376.09",
+      "detail": "標普500指數非正式收市上升58.02點，升幅0.79%，報7376.09點。",
+      "summary": "標指收升58.02點 報7376.09 — 標普500指數非正式收市上升58.02點，升幅0.79%，報7376.09點。",
+      "source": "scanx.trade",
+      "published_hkt": "2026-12-24 05:17 HKT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHQ3dkU4ZGFWd3I2RGk5ZDBJTVBHOXN1Q3lFNE9GOXdKUnAzbHJOckF2eHZkZmZHdkpFM3lQeUhiSHVpck9yYTNyU3p2MzVvdkZ4TkRBbEpCTTVFN0x1aUFtSGVHc1EwODI2VUlGMVpoOExSeXk2eGtrRVlLdE13MWN1TmRCdW0xanBhMzJfTVJ6bmVydm1DaTF0d29xbjNrelUtRVcybkg1Z3J0SE1hRQ?oc=5"
+    },
+    {
+      "index": 10,
+      "region": "美股",
+      "point": "輝達帶動華爾街收高 通脹憂慮未消",
+      "detail": "華爾街收市上升，輝達領漲，但通脹數據令市場保持審慎，交易走勢反覆。",
+      "summary": "輝達帶動華爾街收高 通脹憂慮未消 — 華爾街收市上升，輝達領漲，但通脹數據令市場保持審慎，交易走勢反覆。",
+      "source": "The Detroit News",
+      "published_hkt": "2026-12-24 05:04 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY1lwLW1ibGEyN2FSYUFsMGxCWlNlVXM5NnZVWjBSTHd1cGRlX1VOS3U4d1hVU0FTT0pPVVZhdUFLZTNGZ3ZMS3Z6UktfdlRLYmlPQTZWdF84R3dFY1N4aHBuQXBmbVF3ZGpOVnBPQTVUNWZsdkJ3UUdmZ1lCZFhvVk1SN3ZXQ2xmY0N5Zy1MZjlUTk9YdFRnZS14OUwtWUJxSEpWU3o5OTNwM1BtT3JDSjczakppT2tPLWRoOGR0d2U2VDZwRklhLU1B?oc=5"
     }
   ],
-  "text": "【港股市場快訊｜過去12小時】\n\n- 恒指升0.61% 生科油股領漲 — 三大指數個別發展，恒指升0.61%，創業板指微跌0.03%；生物科技及石油股多數上揚，康希諾生物升逾4%，中海油田服務亦造好。\n- 三大指數齊升逾1% 恒指漲1.63% — 港股三大指數全線向上，升幅均超過1%，其中恒生指數升1.63%，市場氣氛明顯轉強。"
+  "text": "【美股市場快訊｜過去12小時】\n\n- 美股收高 聖誕行情預期升溫 — 美股三大指數收市上升，市場憧憬聖誕老人行情，惟通脹數據仍高企，投資者態度審慎。\n- 輝達領漲 通脹數據令市況反覆 — 華爾街收市靠輝達帶動走高，但通脹數據引發觀望情緒，全日交易走勢反覆波動。\n- AI樂觀情緒回歸 美股向上 — 人工智能樂觀情緒重臨，帶動美股收市上升，市場氣氛較前一交易日改善。\n- 道指升325點 輝達回購提振大市 — 美股反彈，道指上升325點，輝達回購計劃提振市場，惟通脹憂慮令交易持續波動。\n- 通脹報告出爐前 美股期貨靠穩 — 美國通脹數據公布前，美股期貨走勢平穩，市場等待數據指引後市方向。"
 }
