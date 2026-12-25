@@ -1,7 +1,88 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-25 00:15:28 HKT",
+  "market": "US",
+  "generated_at_hkt": "2026-12-25 08:00:45 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【港股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "美股",
+      "point": "華爾街對2027美股分歧達2000點",
+      "detail": "標普500目標價差距達2000點，AI被視為最大變數，華爾街對2027年美股前景嚴重分歧。",
+      "summary": "華爾街對2027美股分歧達2000點 — 標普500目標價差距達2000點，AI被視為最大變數，華爾街對2027年美股前景嚴重分歧。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-25 07:43 HKT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaFhZdWZRd3pEX1JnQmtjWm1kYnhZU1BLSEU0TWFNRnBzdnVhMUNYTHFiMzJCUGVZUTF0VmRBWUg1Zk5pZnFqYml0LXZrcmZCQUFZZ3h5R2JOUC1RNFE3RDhmOGRlS1BxMVhuNzQ0MVpIQ3YyR2JPQ2pJOWM4anctU1R2NVVJa2EzY0ZUT2RSNy1lSkJEenpMVGxlQlVKQQ?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "美股",
+      "point": "平安夜美股收高 貿易樂觀帶動",
+      "detail": "平安夜美股收高，受貿易樂觀情緒及大型科技股上升帶動，市場氣氛向好。",
+      "summary": "平安夜美股收高 貿易樂觀帶動 — 平安夜美股收高，受貿易樂觀情緒及大型科技股上升帶動，市場氣氛向好。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-25 05:39 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "平安夜美股收高 大型科技股領漲",
+      "detail": "平安夜美股收高，貿易樂觀情緒及大型科技股上升帶動大市，市場氣氛向好。",
+      "summary": "平安夜美股收高 大型科技股領漲 — 平安夜美股收高，貿易樂觀情緒及大型科技股上升帶動大市，市場氣氛向好。",
+      "source": "The Detroit News",
+      "published_hkt": "2026-12-25 05:01 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkxJWEZ2Z2ZjVHdRM1pGMU5VbVhad0x2Z3BqQy1sQi1Od0ZhX0xmbGRHVnlKS19fVm5HWmV6Z3VFbVFDYUg4eTF1U0dxLW8yN0RySllUNm9iX1pkeUNUWlp0MkRfMkRkdWtnOHFMVTIwUnVxNFRzb2ZQYXJpQ2t5czRWRk5QcmhxVUlDOHhnRGxwS2VTOEJRR2xJVXdra3VlUEdRVFZpczNtRGJ4NHBWa2pCSG1QX3I2N0lmRDZrd3F6eEdHUURfdEY5OWRPMWVJ?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "道指飆400點 聖誕行情在望",
+      "detail": "道指急升400點，投資者押注聖誕行情，華爾街有望錄得本周升市。",
+      "summary": "道指飆400點 聖誕行情在望 — 道指急升400點，投資者押注聖誕行情，華爾街有望錄得本周升市。",
+      "source": "New York Post",
+      "published_hkt": "2026-12-25 02:49 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWm1LaEwyYVhZQnZzVll4QVdNcHRPR1J6NVUzdTduam5yOC05eWdXOTJrTTcyT1BPN3JjLVRqZ1hNMm5PVWlRX2FQNlFQRUE3TDdLcHFadG5uUHN2SmtyUzlfSnkzTjdVWE1KZWNiVXdCZjJFT2F2X1oyYmFYU1lOX3d2aFYwM3JieXBrNzVJVFlpSXZ1SnkyOWMtTktHOUFUVTlSVmdJM1RGb2RXU3JBbmJ0aURRLTBWWnRoVzBINExsdnBTdTlXTHFB?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "節日氣氛推升美股 升勢能持續多久",
+      "detail": "投資者節日情緒高漲推升美股，但市場關注這輪升勢能維持多久。",
+      "summary": "節日氣氛推升美股 升勢能持續多久 — 投資者節日情緒高漲推升美股，但市場關注這輪升勢能維持多久。",
+      "source": "CBS News",
+      "published_hkt": "2026-12-25 00:44 HKT",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWFRxY3BRTVlGMDFSR3pGVWNENjlCbzRKUlVOdFF3RnNnLTJsV1JSR2JENWRNSW5GY0hEQjRQc1U3SWp4WGE1YVZta0wwdjd1MTN0Z1pKelRieUlnVk9FVkFKblZzOXhTX3o4MXZfZUthVzA?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "中美貿易休戰延長 道指期貨上升",
+      "detail": "中美貿易休戰延長，道指、標普500及納指期貨上升，焦點股包括BLIN、SPCX、C。",
+      "summary": "中美貿易休戰延長 道指期貨上升 — 中美貿易休戰延長，道指、標普500及納指期貨上升，焦點股包括BLIN、SPCX、C。",
+      "source": "Benzinga",
+      "published_hkt": "2026-12-24 21:35 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "利率維持較高較久 標普期貨微升",
+      "detail": "市場預期利率維持較高較久，標普500期貨微升。",
+      "summary": "利率維持較高較久 標普期貨微升 — 市場預期利率維持較高較久，標普500期貨微升。",
+      "source": "Simply Wall St",
+      "published_hkt": "2026-12-24 21:12 HKT",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVFFMlJwZHhCV3hNbEpwclB2MTk3OE44WTRjS0J3OVpLMjlrdldKWVJ6YmpqOGlrX0JGdWg1YzRxOVFmejJzRmNZclFHd2I3OGdyRHo0a1FtZGxMYVoxa2ZtaVVQSzZ6MU96RUY0NVFJZGFtTUsycXNkbFJnZjV6WnVHTDVmS2k0b0dMTnROTEJQLVZoY0RwVllGZjAtSGFJa0ZleU96Q1d5aXdYR3RUR3pmY1hVQ2FxM3Nyd0xrVHQyV3NERk1V0gHMAUFVX3lxTFB3NXFwbm1wemNmcFlYd2NSQmlNTkF2dUtBUmtYSG53b3dxbWQ1bFcybGNfMHRJczV4ZDdFVWkzanJkXzcwYWVfQUlhVXZrMEpNRVRlQWVkZXc3ZDZNcVhiakdyVjNaU01FVTBxX1djVS0zeEZtMzdtYWd4Q3g5N20ycXdJLUpxOG52WjJEWE9VWXlzUF90VFB6cm9yWUNKOFlvY2dhUDV4QlhzQmg0UUtidzNMSHlINUUyUkM2Y3FFLVhDYksxYUNQejZfTQ?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "核心PCE穩定 標普期貨微升",
+      "detail": "核心PCE數據穩定，市場關注聯儲局利率路徑，標普500期貨微升。",
+      "summary": "核心PCE穩定 標普期貨微升 — 核心PCE數據穩定，市場關注聯儲局利率路徑，標普500期貨微升。",
+      "source": "Yahoo! Finance Canada",
+      "published_hkt": "2026-12-24 21:08 HKT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51cWRaVmRBX0FPc3BlblNXTzN3eWo3TFFCaVFlYm1NNXJuRXcxaHZnYnV0WEZleVdGd2kyQkRKOWFrZmhVNDNRM0hBeWZieWwtbWo0Um5VY29tRk9FUER1Xzl0eVQ2ZUtXZnlPZnNOVkRWbkhjeFBDUzROX1I?oc=5"
+    }
+  ],
+  "text": "【美股市場快訊｜過去12小時】\n\n- 華爾街對2027美股分歧達2000點 — 標普500目標價差距達2000點，AI被視為最大變數，華爾街對2027年美股前景嚴重分歧。\n- 平安夜美股收高 貿易樂觀帶動 — 平安夜美股收高，受貿易樂觀情緒及大型科技股上升帶動，市場氣氛向好。\n- 平安夜美股收高 大型科技股領漲 — 平安夜美股收高，貿易樂觀情緒及大型科技股上升帶動大市，市場氣氛向好。\n- 道指飆400點 聖誕行情在望 — 道指急升400點，投資者押注聖誕行情，華爾街有望錄得本周升市。\n- 節日氣氛推升美股 升勢能持續多久 — 投資者節日情緒高漲推升美股，但市場關注這輪升勢能維持多久。"
 }
