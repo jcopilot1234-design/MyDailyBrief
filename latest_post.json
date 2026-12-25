@@ -1,7 +1,118 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-26 00:23:22 HKT",
+  "market": "WEEKLY",
+  "generated_at_hkt": "2026-12-26 00:58:53 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【港股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "港股",
+      "point": "恒指半日升0.46% 科技指數漲0.81%",
+      "detail": "港股平安夜半日市三大指數齊升，恒指升0.46%，科指升0.81%；科技、銀行及實體AI股造好，小米及農業相關股領漲，午後休市。",
+      "summary": "恒指半日升0.46% 科技指數漲0.81% — 港股平安夜半日市三大指數齊升，恒指升0.46%，科指升0.81%；科技、銀行及實體AI股造好，小米及農業相關股領漲，午後休市。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-24 12:20 HKT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdnZhVmY2UW9KNGtxRmdqdExFdnlfMjQzUFYyYWNUTkgxQzMtbmRqakdXT1JXSk5CMFdPVkgzUWEtYlA0TWNodEFYeDB2dEhqaDROSUV0TWJfMFhSU3ZEUVE2OWZBSnYzNkNiVy1iUTc1UFg2ZE0yUk5pMlJfQWtfMHB2M2NNX25GUk1fVG5tcU5pRUk1VWJjWEhQWlFhb0tV?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "美股",
+      "point": "高息環境無阻AI熱潮 數據中心供不應求",
+      "detail": "AI熱潮在高利率環境下持續，數據中心需求超越供應，成為支撐美股AI板塊的核心動力。",
+      "summary": "高息環境無阻AI熱潮 數據中心供不應求 — AI熱潮在高利率環境下持續，數據中心需求超越供應，成為支撐美股AI板塊的核心動力。",
+      "source": "매일경제",
+      "published_hkt": "2026-12-25 16:31 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSZHVxX2tNenNqQ1Q0THg0R3I3aWFyOGotZ1B3YlNYckxNZWZrMEJmSm9CXzNueU1tWDNYZGVYYnRHTzlqN1Y3d19mVzhDR00?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "聯儲局三年來首加息 納指仍創新高",
+      "detail": "2026年9月聯儲局三年來首次加息，納斯達克指數同期仍創歷史新高，反映AI行情主導市場。",
+      "summary": "聯儲局三年來首加息 納指仍創新高 — 2026年9月聯儲局三年來首次加息，納斯達克指數同期仍創歷史新高，反映AI行情主導市場。",
+      "source": "www.theconnectmoney.com",
+      "published_hkt": "2026-12-25 13:16 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ONzk3WEU3eFVWakdudnNGZERWdEhlMUQ2MVZnX0pSX2dtYjExWWw2aHV5a2J5dU5Pc2lkYUpjWF9qLV80UWptU2xyOWM3NTg5SUhfNnFuTXNsMmNjNU9EQw?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "沃什掌聯儲局 2027年政策路徑成焦點",
+      "detail": "市場關注沃什（Kevin Warsh）領導下的聯儲局2027年利率政策走向，成為美股後市關鍵變數。",
+      "summary": "沃什掌聯儲局 2027年政策路徑成焦點 — 市場關注沃什（Kevin Warsh）領導下的聯儲局2027年利率政策走向，成為美股後市關鍵變數。",
+      "source": "Invezz",
+      "published_hkt": "2026-12-25 13:05 HKT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQME9vdXJVanJCbGo2cTA2OV83OENjUS1VMXVFenUwaktGNTdZdUlYWF9pUW5zdmYzRFR4aG9Ia3pHN3VHN2t3ZUdCMm94QldIU09zVDY1MjZRQ01sRC1IYk5SeVJjSDNZdmFZM2FQZDhwT3p5elRjazRuWll0MGhmS2NpSkJmZHN3NTJVTWt3?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "美股波動收官 投資者緊盯聯儲局會議紀要",
+      "detail": "美股今年走勢波動，投資者聚焦即將公布的聯儲局會議紀要，以判斷明年利率路徑。",
+      "summary": "美股波動收官 投資者緊盯聯儲局會議紀要 — 美股今年走勢波動，投資者聚焦即將公布的聯儲局會議紀要，以判斷明年利率路徑。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-25 13:04 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "華爾街2027年展望分歧 標指目標差2000點",
+      "detail": "華爾街對2027年美股展望為金融危機以來第二分歧，標普500目標價相差達2000點，利率路徑預測亦現分歧。",
+      "summary": "華爾街2027年展望分歧 標指目標差2000點 — 華爾街對2027年美股展望為金融危機以來第二分歧，標普500目標價相差達2000點，利率路徑預測亦現分歧。",
+      "source": "BigGo Finance",
+      "published_hkt": "2026-12-25 12:25 HKT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ELXo5SlBKZnJybVV0cmR5Vk5JRXN1N2xKYUhvRFZvUmp0dFdWalBaN282QmpsQkxvREJINXl3TnMtVG94TTNDRFdJR0haeVNPYUxTQmVfQWhsQWIzbTBUWEtlNi01WDBJUHNLdTFrcHV5WUFoemc?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "2027年全球金融市場 華爾街預測出爐",
+      "detail": "華爾街最新預測顯示，2027年全球金融市場走勢將受利率路徑及AI行情主導，分歧明顯。",
+      "summary": "2027年全球金融市場 華爾街預測出爐 — 華爾街最新預測顯示，2027年全球金融市場走勢將受利率路徑及AI行情主導，分歧明顯。",
+      "source": "Українські Національні Новини (УНН)",
+      "published_hkt": "2026-12-25 08:16 HKT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaW9GQlJIYmVJaHJFWVI2V01Lc3NIT2VzMVl3NnUxTHZJeC1vaHkxZ2JMZjdKZVFXUmMxeU95amRudVNQOTNKUmVFYk8yMm55ckJqSjNzSDRhcmhlUzJSdjhoR1Q5WE00bFZyZTR5eWZlTGl0NG5mM0NQUkVQV0hmRVJPYVRjMm4xTTBYYlljaXgyamtNdUpjM0cyVjRXQdIBnAFBVV95cUxNQTFRa1BsdEFKUVJPWExkc0FsSlB0YXNhaWNvSU8tSmVzSWdpdGVKdkZwTDlvWW1SWHpMa0czOURBZ293bVYzSjBZRjkxN2dGam5xLUd2QnVGcWhYSlJGcGpLc0hmWDY4OUNuSTc3OXk0U2Y3R0NIeExBZ1h4THVMd19GMV9EVDZMY2hsN09adll2VUpHR2F5T2hhMjY?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "美股2027年前景分歧 AI成最大變數",
+      "detail": "華爾街對2027年美股前景嚴重分歧，標普500目標價相差2000點，AI被視為最大變數。",
+      "summary": "美股2027年前景分歧 AI成最大變數 — 華爾街對2027年美股前景嚴重分歧，標普500目標價相差2000點，AI被視為最大變數。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-25 07:43 HKT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaFhZdWZRd3pEX1JnQmtjWm1kYnhZU1BLSEU0TWFNRnBzdnVhMUNYTHFiMzJCUGVZUTF0VmRBWUg1Zk5pZnFqYml0LXZrcmZCQUFZZ3h5R2JOUC1RNFE3RDhmOGRlS1BxMVhuNzQ0MVpIQ3YyR2JPQ2pJOWM4anctU1R2NVVJa2EzY0ZUT2RSNy1lSkJEenpMVGxlQlVKQQ?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "聖誕前夕美股收高 貿易樂觀情緒帶動",
+      "detail": "美股平安夜收市上升，受貿易樂觀情緒及大型科技股漲勢帶動，市場氣氛向好。",
+      "summary": "聖誕前夕美股收高 貿易樂觀情緒帶動 — 美股平安夜收市上升，受貿易樂觀情緒及大型科技股漲勢帶動，市場氣氛向好。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-25 05:39 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5"
+    },
+    {
+      "index": 10,
+      "region": "美股",
+      "point": "道指飆430點 聖誕老人行情啟動",
+      "detail": "美股聖誕老人行情啟動，道瓊斯指數大漲430點，帶動大市向上。",
+      "summary": "道指飆430點 聖誕老人行情啟動 — 美股聖誕老人行情啟動，道瓊斯指數大漲430點，帶動大市向上。",
+      "source": "Stocks Down Under",
+      "published_hkt": "2026-12-25 03:20 HKT",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU19xaDk5THlTVkI2WThuSFpaakJtYmUwVUpoQkNXQ0xKRFZWaGU1M2pJN055bVNhdzJ3Rk5kM0o1OWE3a3lUWk5TcEYxQVFaZXIwUHZERWVPWmZUZ0xSTXpXREk4UTl5cWtScG9NeXVnX1lFQjRBZXlWVVVHWEI3cg?oc=5"
+    },
+    {
+      "index": 11,
+      "region": "本週總結",
+      "point": "本週核心",
+      "detail": "AI數據中心需求撐起美股創新高，但聯儲局三年來首度加息、2027年利率路徑與標指目標分歧達2000點，成為港美股後市最大矛盾。",
+      "summary": "本週核心 — AI數據中心需求撐起美股創新高，但聯儲局三年來首度加息、2027年利率路徑與標指目標分歧達2000點，成為港美股後市最大矛盾。",
+      "source": "週報摘要",
+      "published_hkt": "2026-12-26 00:58 HKT",
+      "url": ""
+    }
+  ],
+  "text": "【本週財經週報｜港股及美股焦點】\n\n- 恒指半日升0.46% 科技指數漲0.81% — 港股平安夜半日市三大指數齊升，恒指升0.46%，科指升0.81%；科技、銀行及實體AI股造好，小米及農業相關股領漲，午後休市。\n- 高息環境無阻AI熱潮 數據中心供不應求 — AI熱潮在高利率環境下持續，數據中心需求超越供應，成為支撐美股AI板塊的核心動力。\n- 聯儲局三年來首加息 納指仍創新高 — 2026年9月聯儲局三年來首次加息，納斯達克指數同期仍創歷史新高，反映AI行情主導市場。\n- 沃什掌聯儲局 2027年政策路徑成焦點 — 市場關注沃什（Kevin Warsh）領導下的聯儲局2027年利率政策走向，成為美股後市關鍵變數。\n- 美股波動收官 投資者緊盯聯儲局會議紀要 — 美股今年走勢波動，投資者聚焦即將公布的聯儲局會議紀要，以判斷明年利率路徑。"
 }
