@@ -1,68 +1,7 @@
 {
-  "market": "US",
-  "generated_at_hkt": "2026-12-25 11:16:55 HKT",
+  "market": "HK",
+  "generated_at_hkt": "2026-12-25 17:00:46 HKT",
   "status": "pending_approval",
-  "candidates": [
-    {
-      "index": 1,
-      "region": "美股",
-      "point": "華爾街預測2027年全球金融市場走向",
-      "detail": "烏克蘭國家通訊社引述華爾街預測，展望2027年全球金融市場表現，涵蓋美股及主要資產類別前景。",
-      "summary": "華爾街預測2027年全球金融市場走向 — 烏克蘭國家通訊社引述華爾街預測，展望2027年全球金融市場表現，涵蓋美股及主要資產類別前景。",
-      "source": "Українські Національні Новини (УНН)",
-      "published_hkt": "2026-12-25 08:16 HKT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaW9GQlJIYmVJaHJFWVI2V01Lc3NIT2VzMVl3NnUxTHZJeC1vaHkxZ2JMZjdKZVFXUmMxeU95amRudVNQOTNKUmVFYk8yMm55ckJqSjNzSDRhcmhlUzJSdjhoR1Q5WE00bFZyZTR5eWZlTGl0NG5mM0NQUkVQV0hmRVJPYVRjMm4xTTBYYlljaXgyamtNdUpjM0cyVjRXQdIBnAFBVV95cUxNQTFRa1BsdEFKUVJPWExkc0FsSlB0YXNhaWNvSU8tSmVzSWdpdGVKdkZwTDlvWW1SWHpMa0czOURBZ293bVYzSjBZRjkxN2dGam5xLUd2QnVGcWhYSlJGcGpLc0hmWDY4OUNuSTc3OXk0U2Y3R0NIeExBZ1h4THVMd19GMV9EVDZMY2hsN09adll2VUpHR2F5T2hhMjY?oc=5"
-    },
-    {
-      "index": 2,
-      "region": "美股",
-      "point": "華爾街對2027年美股分歧達2000點",
-      "detail": "富途牛牛報道，華爾街對2027年美股展望嚴重分歧，標普500目標價相差達2000點，人工智能成最大變數。",
-      "summary": "華爾街對2027年美股分歧達2000點 — 富途牛牛報道，華爾街對2027年美股展望嚴重分歧，標普500目標價相差達2000點，人工智能成最大變數。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-25 07:43 HKT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaFhZdWZRd3pEX1JnQmtjWm1kYnhZU1BLSEU0TWFNRnBzdnVhMUNYTHFiMzJCUGVZUTF0VmRBWUg1Zk5pZnFqYml0LXZrcmZCQUFZZ3h5R2JOUC1RNFE3RDhmOGRlS1BxMVhuNzQ0MVpIQ3YyR2JPQ2pJOWM4anctU1R2NVVJa2EzY0ZUT2RSNy1lSkJEenpMVGxlQlVKQQ?oc=5"
-    },
-    {
-      "index": 3,
-      "region": "美股",
-      "point": "聖誕前夕美股收高 貿易樂觀情緒帶動",
-      "detail": "路透社報道，聖誕前夕美股收市上升，受貿易樂觀情緒及大型科技股漲勢帶動。",
-      "summary": "聖誕前夕美股收高 貿易樂觀情緒帶動 — 路透社報道，聖誕前夕美股收市上升，受貿易樂觀情緒及大型科技股漲勢帶動。",
-      "source": "Reuters",
-      "published_hkt": "2026-12-25 05:39 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5"
-    },
-    {
-      "index": 4,
-      "region": "美股",
-      "point": "道指飆升430點 聖誕老人行情啟動",
-      "detail": "Stocks Down Under報道，道瓊斯指數急升430點，聖誕老人行情正式展開，帶動美股當日上揚。",
-      "summary": "道指飆升430點 聖誕老人行情啟動 — Stocks Down Under報道，道瓊斯指數急升430點，聖誕老人行情正式展開，帶動美股當日上揚。",
-      "source": "Stocks Down Under",
-      "published_hkt": "2026-12-25 03:20 HKT",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU19xaDk5THlTVkI2WThuSFpaakJtYmUwVUpoQkNXQ0xKRFZWaGU1M2pJN055bVNhdzJ3Rk5kM0o1OWE3a3lUWk5TcEYxQVFaZXIwUHZERWVPWmZUZ0xSTXpXREk4UTl5cWtScG9NeXVnX1lFQjRBZXlWVVVHWEI3cg?oc=5"
-    },
-    {
-      "index": 5,
-      "region": "美股",
-      "point": "道指升400點 華爾街有望錄得勝周",
-      "detail": "紐約郵報報道，道指上升400點，投資者押注聖誕老人行情，華爾街本周有望錄得勝周。",
-      "summary": "道指升400點 華爾街有望錄得勝周 — 紐約郵報報道，道指上升400點，投資者押注聖誕老人行情，華爾街本周有望錄得勝周。",
-      "source": "New York Post",
-      "published_hkt": "2026-12-25 02:49 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWm1LaEwyYVhZQnZzVll4QVdNcHRPR1J6NVUzdTduam5yOC05eWdXOTJrTTcyT1BPN3JjLVRqZ1hNMm5PVWlRX2FQNlFQRUE3TDdLcHFadG5uUHN2SmtyUzlfSnkzTjdVWE1KZWNiVXdCZjJFT2F2X1oyYmFYU1lOX3d2aFYwM3JieXBrNzVJVFlpSXZ1SnkyOWMtTktHOUFUVTlSVmdJM1RGb2RXU3JBbmJ0aURRLTBWWnRoVzBINExsdnBTdTlXTHFB?oc=5"
-    },
-    {
-      "index": 6,
-      "region": "美股",
-      "point": "節日氣氛推升美股 升勢能否持續成疑",
-      "detail": "CBS新聞報道，投資者節日情緒高漲帶動美股上升，但市場質疑這輪升勢能維持多久。",
-      "summary": "節日氣氛推升美股 升勢能否持續成疑 — CBS新聞報道，投資者節日情緒高漲帶動美股上升，但市場質疑這輪升勢能維持多久。",
-      "source": "CBS News",
-      "published_hkt": "2026-12-25 00:44 HKT",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWFRxY3BRTVlGMDFSR3pGVWNENjlCbzRKUlVOdFF3RnNnLTJsV1JSR2JENWRNSW5GY0hEQjRQc1U3SWp4WGE1YVZta0wwdjd1MTN0Z1pKelRieUlnVk9FVkFKblZzOXhTX3o4MXZfZUthVzA?oc=5"
-    }
-  ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- 華爾街預測2027年全球金融市場走向 — 烏克蘭國家通訊社引述華爾街預測，展望2027年全球金融市場表現，涵蓋美股及主要資產類別前景。\n- 華爾街對2027年美股分歧達2000點 — 富途牛牛報道，華爾街對2027年美股展望嚴重分歧，標普500目標價相差達2000點，人工智能成最大變數。\n- 聖誕前夕美股收高 貿易樂觀情緒帶動 — 路透社報道，聖誕前夕美股收市上升，受貿易樂觀情緒及大型科技股漲勢帶動。\n- 道指飆升430點 聖誕老人行情啟動 — Stocks Down Under報道，道瓊斯指數急升430點，聖誕老人行情正式展開，帶動美股當日上揚。\n- 道指升400點 華爾街有望錄得勝周 — 紐約郵報報道，道指上升400點，投資者押注聖誕老人行情，華爾街本周有望錄得勝周。"
+  "candidates": [],
+  "text": "【港股市場快訊｜過去12小時】"
 }
