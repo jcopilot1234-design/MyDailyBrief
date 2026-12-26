@@ -1,18 +1,7 @@
 {
-  "market": "US",
-  "generated_at_hkt": "2026-12-26 08:00:43 HKT",
+  "market": "HK",
+  "generated_at_hkt": "2026-12-26 17:00:44 HKT",
   "status": "pending_approval",
-  "candidates": [
-    {
-      "index": 1,
-      "region": "美股",
-      "point": "華爾街憂2027年聯儲或加息兩次",
-      "detail": "美股面臨新風險，市場正為2027年聯儲局可能加息兩次作準備，利率預期升溫成為華爾街主要不明朗因素。",
-      "summary": "華爾街憂2027年聯儲或加息兩次 — 美股面臨新風險，市場正為2027年聯儲局可能加息兩次作準備，利率預期升溫成為華爾街主要不明朗因素。",
-      "source": "Stocks Down Under",
-      "published_hkt": "2026-12-26 06:44 HKT",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5"
-    }
-  ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- 華爾街憂2027年聯儲或加息兩次 — 美股面臨新風險，市場正為2027年聯儲局可能加息兩次作準備，利率預期升溫成為華爾街主要不明朗因素。"
+  "candidates": [],
+  "text": "【港股市場快訊｜過去12小時】"
 }
