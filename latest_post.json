@@ -1,38 +1,7 @@
 {
-  "market": "US",
-  "generated_at_hkt": "2026-12-27 08:00:47 HKT",
+  "market": "HK",
+  "generated_at_hkt": "2026-12-27 17:00:44 HKT",
   "status": "pending_approval",
-  "candidates": [
-    {
-      "index": 1,
-      "region": "美股",
-      "point": "標普500收報7431點 2027年預測7700至9000",
-      "detail": "標普500指數收報7,431點，市場對2027年目標預測介乎7,700至9,000點，即較現水平潛在升幅約3.6%至21.1%。",
-      "summary": "標普500收報7431點 2027年預測7700至9000 — 標普500指數收報7,431點，市場對2027年目標預測介乎7,700至9,000點，即較現水平潛在升幅約3.6%至21.1%。",
-      "source": "FinanceFeeds",
-      "published_hkt": "2026-12-27 02:14 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHB2VDBSaWNkdFpQMFU4cjZFelNtV0dfZmhva201eEdEQ05KQnJnV2hoRW90OWdHYnREWEF5aUd0WG9yRjZyZXBWOGZDaVRJUDVtZ1c3MFg5elhzXzlRVVhTMXRfLVJtdTJfazJ2Z0lFUm53M2pyV01qSFZIdzJKSm9ZQUMxVzNDSEl0OC1EcHFpcFFTc0hiY1FYOWl6dUNzMlpycGw3ZXRQd0xRVTNUZGxoYw?oc=5"
-    },
-    {
-      "index": 2,
-      "region": "美股",
-      "point": "聯儲局會議紀要成假期縮短周焦點",
-      "detail": "美國聯儲局會議紀要於假期縮短交易周公布，市場藉此解讀當局對通脹走勢及利率路徑的最新評估。",
-      "summary": "聯儲局會議紀要成假期縮短周焦點 — 美國聯儲局會議紀要於假期縮短交易周公布，市場藉此解讀當局對通脹走勢及利率路徑的最新評估。",
-      "source": "yoursun.com",
-      "published_hkt": "2026-12-27 00:00 HKT",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQelhMRms4Z0VmZDczbFRpbXgtZzQ0NzlaTFgySXFDQ1RBOF9BSVZrRlFPVTNwNW5feXk1a3VGT3hsX3YtN0lvNVd2Q09hejZLTEVla2xsMTZDQ1F6V015UW9faDBIdmlCbzR1b2QzS1lFTnU1dVlUbFFiU3k2bjUwbWptakdTZTRyclM5aWcxR0JVb3lLbFdHeDItWFBOU1lPZ29BN1JBbEE1d25MczFXcXpoWng3SGVERGFMT3BkTkNZMk8xcWg4bTdvYm95WXdlazJhVEdxdkZGUS10bUJZRkdxTTRhVVJIcW5qV1lsaTRIa2x1Tnk3N2hCYjFIOWVMMDA3RDdtMVdPUjNnOVRZ?oc=5"
-    },
-    {
-      "index": 3,
-      "region": "美股",
-      "point": "標普500四成一股未能跑贏國庫券",
-      "detail": "標普500指數中41%成分股今年回報未能跑贏美國國庫券，反映指數升勢集中於少數大型權重股。",
-      "summary": "標普500四成一股未能跑贏國庫券 — 標普500指數中41%成分股今年回報未能跑贏美國國庫券，反映指數升勢集中於少數大型權重股。",
-      "source": "24/7 Wall St.",
-      "published_hkt": "2026-12-26 23:08 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUJ6UnRaVjNzbkp2NGRHa1liUUhPV0ZNWlF6NFZNRWktNC02Q1RyYTFzRzhjWDNUclZGTENBekVXTkFkZGFVN3J1U3Z4ckQwbXlaa0lKWHlPTjVuRmZ0eWxjeHRhbmlYWEVmbk1YRlJrQW1SR1R6Q0ptSTVQRmdZQ1RIVGVBYUxkR0JBMFlFTzZ3SUk4TEQ0SFg5YUtOamRpcGNr?oc=5"
-    }
-  ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- 標普500收報7431點 2027年預測7700至9000 — 標普500指數收報7,431點，市場對2027年目標預測介乎7,700至9,000點，即較現水平潛在升幅約3.6%至21.1%。\n- 聯儲局會議紀要成假期縮短周焦點 — 美國聯儲局會議紀要於假期縮短交易周公布，市場藉此解讀當局對通脹走勢及利率路徑的最新評估。\n- 標普500四成一股未能跑贏國庫券 — 標普500指數中41%成分股今年回報未能跑贏美國國庫券，反映指數升勢集中於少數大型權重股。"
+  "candidates": [],
+  "text": "【港股市場快訊｜過去12小時】"
 }
