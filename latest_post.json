@@ -1,7 +1,108 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-27 17:00:44 HKT",
+  "market": "US",
+  "generated_at_hkt": "2026-12-28 08:00:45 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【港股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "美股",
+      "point": "美股期貨持平 市場靜待聯儲局會議紀要",
+      "detail": "美股期貨走勢平穩，投資者等待聯儲局公布會議紀要，以尋找利率政策線索。",
+      "summary": "美股期貨持平 市場靜待聯儲局會議紀要 — 美股期貨走勢平穩，投資者等待聯儲局公布會議紀要，以尋找利率政策線索。",
+      "source": "cwibc.co.id",
+      "published_hkt": "2026-12-28 07:44 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByT2NrUjRYWmF1QjdoeExPdmo4ZEg2bi10R0YyZVNfYUFxckZHanpHV21MMzdZcEUwWXlMcmlQZXRmTUhDTEs4ODlkdE1UM2UyOE5Rd1ZWUFVNcG9RcVVDdg?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "美股",
+      "point": "亞洲股市審慎開局 比特幣上漲",
+      "detail": "亞洲股市預計審慎開局，比特幣錄得升幅，市場關注聯儲局會議紀要及年底交易動向。",
+      "summary": "亞洲股市審慎開局 比特幣上漲 — 亞洲股市預計審慎開局，比特幣錄得升幅，市場關注聯儲局會議紀要及年底交易動向。",
+      "source": "Bloomberg.com",
+      "published_hkt": "2026-12-28 07:28 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "美股期貨變動不大 迎2026年最後交易周",
+      "detail": "美股期貨在2026年最後一個交易周前變動不大，市場觀望聯儲局會議紀要。",
+      "summary": "美股期貨變動不大 迎2026年最後交易周 — 美股期貨在2026年最後一個交易周前變動不大，市場觀望聯儲局會議紀要。",
+      "source": "CNBC",
+      "published_hkt": "2026-12-28 07:06 HKT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "嘉信理財警告2027年美股回報將減少",
+      "detail": "嘉信理財（Charles Schwab）警告美股投資者，預期2027年市場回報將較以往減少。",
+      "summary": "嘉信理財警告2027年美股回報將減少 — 嘉信理財（Charles Schwab）警告美股投資者，預期2027年市場回報將較以往減少。",
+      "source": "BeInCrypto",
+      "published_hkt": "2026-12-28 06:00 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scV91MUF4XzFLZ0NMVFVmdGZJQzNjWVRQNHQ4cVhKQkhFbmo3eEh4Yko5bHgycUJoRWZlQUxCNkc5RVlXUGJQMWUybUh0bEJiaHRqVHB1V1dZeFRQa2dnbGhmVFVjMXg0?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "2027年美股三大風險：AI泡沫、債券義勇軍、網絡安全",
+      "detail": "Benzinga列出2027年美股主要風險，包括AI泡沫、債券義勇軍及網絡安全問題。",
+      "summary": "2027年美股三大風險：AI泡沫、債券義勇軍、網絡安全 — Benzinga列出2027年美股主要風險，包括AI泡沫、債券義勇軍及網絡安全問題。",
+      "source": "Benzinga",
+      "published_hkt": "2026-12-28 03:20 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekYyYi10M3B4TmRtd2paTnVkWFlJYkVuNUFDMlNLWVdyc2lUVFZQaHo0SUNUVHJrYzBJYTJJRDVONDBseE03clRBOTN1VjVNeFN5VlBsWGoyMmhEZ1ZERHhvOWluMllWUVpqaDBONUhDMk5WVm1MSjZYak9wVVhlb25CWDR0U3dUWHBVaHAzeEpINThUWXZIRTdXeWRTWUpUeTVhaWt2VnZYVVg4dkdoS0RLYnMteGhCYWZXanhqNzk1M1NleFNxUjV3?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "2027年美股：盈利增長能否支撐升勢",
+      "detail": "Business Standard探討2027年美股前景，聚焦企業盈利增長能否持續支撐市場升勢。",
+      "summary": "2027年美股：盈利增長能否支撐升勢 — Business Standard探討2027年美股前景，聚焦企業盈利增長能否持續支撐市場升勢。",
+      "source": "Business Standard",
+      "published_hkt": "2026-12-28 00:54 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUkdkLWdfMEdOd1kzZzAyamNydWM5SldaRXlSVnI5TGFBRmRROVM1QzdXbkotT2RXN2FBM0J2OE8yVmxqMEowTUlhY29lZFZDTU5TTUh5aEJ6Wmx5SlBMRVNqSy1LeDRJcnE1UWd1YVVZYW1PTVlhNWt2d1B3UktZN2YxMzJSZ3BZMGdfek1FR2NBQXlMQWZzSEwyaEJBR1hoLTV0WUhESDlnZ1g5WGxoUWlmRmFVRmhXSDQzTkxpR0FOSXhhRWJNcGpFUkFmNGlsWG0zMUhadGNkcFnSAeABQVVfeXFMTXpnQmpsSXhOR2ZVQW81eTZMT3JJN0FTNkRkYnRKV0xpckFGZ0pxOVo3ckcyQTg5anRuazQtMEIzUWtaMElmQXpSS2g4NDFVSnhyX3RBWUtGYWJlM1MwZWJIaE9Pd294QzQ5elNyUXZ3RXg2aERQRVBLdkNNX2w4eFNTX1ROLTJSbXVlSUNvUlpST3dLUUg3TTFyS0tTUF9sLU5lSG1pYzBHa1I5ckdKMXBTdVM2cjlYcEdxYU1uc1FKS1hJTmstOXVfZGRraXN0S0RoRnNvNl9mZTJqY0EtWWc?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "聯儲局紀要成焦點 華爾街押注1月再加息",
+      "detail": "聯儲局會議紀要成為焦點，華爾街押注1月再加息，市場關注投資者應如何預期。",
+      "summary": "聯儲局紀要成焦點 華爾街押注1月再加息 — 聯儲局會議紀要成為焦點，華爾街押注1月再加息，市場關注投資者應如何預期。",
+      "source": "Livemint",
+      "published_hkt": "2026-12-27 23:26 HKT",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "華爾街本周焦點：聯儲局紀要為波動一年收尾",
+      "detail": "華爾街本周關注聯儲局會議紀要，為美股波動的一年作結。",
+      "summary": "華爾街本周焦點：聯儲局紀要為波動一年收尾 — 華爾街本周關注聯儲局會議紀要，為美股波動的一年作結。",
+      "source": "Business Day",
+      "published_hkt": "2026-12-27 22:57 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMGRFbnhqSVdud0pGREZlUG04RldVbzk0RDJFUzUwUUZuU01qUENkZGJTUXhGdkt4ZzZiVnRwUXdBVGgzd2VYNXhhdGNsTkltYkpRcDl6azJtNUFQOHRfTk9YUFBxS180blFfTG1fQ1VycGJlNS1SNWJGc05YSTRIaWtlZ0V5cjZ2OG82WWx2UVdrUzNfeDZyb3AwM3I4enN0c1I5eFg4cUhXYUVyRFJwRmx3NE9jeTZQbEdhTjhSa2Z4MDQ?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "巴菲特與五名對沖基金經理對賭 擊敗標普500",
+      "detail": "巴菲特與五名對沖基金經理對賭，賭他們無法擊敗標普500指數，最終巴菲特勝出。",
+      "summary": "巴菲特與五名對沖基金經理對賭 擊敗標普500 — 巴菲特與五名對沖基金經理對賭，賭他們無法擊敗標普500指數，最終巴菲特勝出。",
+      "source": "Daily Investor",
+      "published_hkt": "2026-12-27 22:00 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb2w0SUVtVWdVZGJpRG9XdUZyV1JJc3ROcHFIQ3g4YWdyZVRJOXhNdHFyM3NCSlNES3FOcFFqSDY1eHpIMkhjZ1R4MG1JSHhWdkVYQ3U4RFBGXzlIVmFMckhaMWhreDR6dXd5cVZiZW52SjN3WUJDSUFQRGJHem5RbDZPMUpqT3BCcmhBWk92dDdsbklDcXktVmdONFhrRVBwRlpGRW1Sak9ZRkFqYWdjYy1VbEg2djlveHJxLXMtbERKeUU?oc=5"
+    },
+    {
+      "index": 10,
+      "region": "美股",
+      "point": "華爾街連續兩周收升 聖誕升市能否延續",
+      "detail": "華爾街連續第二周收升，市場關注聖誕升市（Santa rally）能否再延續一周。",
+      "summary": "華爾街連續兩周收升 聖誕升市能否延續 — 華爾街連續第二周收升，市場關注聖誕升市（Santa rally）能否再延續一周。",
+      "source": "Livemint",
+      "published_hkt": "2026-12-27 21:40 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5"
+    }
+  ],
+  "text": "【美股市場快訊｜過去12小時】\n\n- 美股期貨持平 市場靜待聯儲局會議紀要 — 美股期貨走勢平穩，投資者等待聯儲局公布會議紀要，以尋找利率政策線索。\n- 亞洲股市審慎開局 比特幣上漲 — 亞洲股市預計審慎開局，比特幣錄得升幅，市場關注聯儲局會議紀要及年底交易動向。\n- 美股期貨變動不大 迎2026年最後交易周 — 美股期貨在2026年最後一個交易周前變動不大，市場觀望聯儲局會議紀要。\n- 嘉信理財警告2027年美股回報將減少 — 嘉信理財（Charles Schwab）警告美股投資者，預期2027年市場回報將較以往減少。\n- 2027年美股三大風險：AI泡沫、債券義勇軍、網絡安全 — Benzinga列出2027年美股主要風險，包括AI泡沫、債券義勇軍及網絡安全問題。"
 }
