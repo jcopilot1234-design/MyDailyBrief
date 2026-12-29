@@ -1,7 +1,108 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-29 03:54:47 HKT",
+  "market": "US",
+  "generated_at_hkt": "2026-12-29 08:01:06 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【港股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "美股",
+      "point": "卡薩布蘭卡股市蒸發2025年三分二升幅",
+      "detail": "摩洛哥卡薩布蘭卡證券交易所回吐2025年全年升幅的三分之二，反映當地股市年內漲勢大幅收窄。",
+      "summary": "卡薩布蘭卡股市蒸發2025年三分二升幅 — 摩洛哥卡薩布蘭卡證券交易所回吐2025年全年升幅的三分之二，反映當地股市年內漲勢大幅收窄。",
+      "source": "HESPRESS English - Morocco News",
+      "published_hkt": "2026-12-29 06:26 HKT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVFBNSmFnbVk2T0lqRy1laWwwNkJXOEI3TDNZUllFLWlTRG9fRzRXanlxOEtJODlzZjVscUw3aVpzdERfdExFdmFjdmFYZmRNeHRlT0VlYXhVTFJYVTdQczBLVDBoVzlnck1XblpHQ053d0RLYk1odmV0Zktuai1DbFVtOWU0bVJkalY0ZHZNVzdMa1JZdTNUZmJhUy0?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "美股",
+      "point": "美國空襲古巴 全球股市受壓美元走強",
+      "detail": "美國對古巴發動空襲後，全球股市承壓，美元匯價走強，市場避險情緒升溫。",
+      "summary": "美國空襲古巴 全球股市受壓美元走強 — 美國對古巴發動空襲後，全球股市承壓，美元匯價走強，市場避險情緒升溫。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-29 05:58 HKT",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "古巴遇襲打擊風險胃納 華爾街收市下跌",
+      "detail": "美國空襲古巴令市場風險胃納受挫，華爾街三大指數收市報跌，投資氣氛轉趨審慎。",
+      "summary": "古巴遇襲打擊風險胃納 華爾街收市下跌 — 美國空襲古巴令市場風險胃納受挫，華爾街三大指數收市報跌，投資氣氛轉趨審慎。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-29 05:26 HKT",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "華爾街料2027年美股續升 惟警告AI及利率風險",
+      "detail": "華爾街預期2027年美股仍有升幅，同時警告人工智能及利率走勢構成主要風險。",
+      "summary": "華爾街料2027年美股續升 惟警告AI及利率風險 — 華爾街預期2027年美股仍有升幅，同時警告人工智能及利率走勢構成主要風險。",
+      "source": "The Journal Record",
+      "published_hkt": "2026-12-29 02:29 HKT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjdpak5oNEgtVml3N25CRmljMEY0VjRMcGJOYXBzei0zYWdweV9JclIzSmlscU55Q2xiZXdtQS0ySWJDX3R6ZFd0VWZpUl95YWcybjRTWlVLd1VZa2NUUU8tb0E5VmJpcm1DOG4tS3Zick5BLTZ0b0FVM1VRZk5QODJLWVZJdE1MZHRUZWxUc19wTTNJ?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "美股基金單周吸資344.5億美元",
+      "detail": "美股基金單周錄得344.5億美元淨流入，主要由大型股基金吸納，科技股基金則見資金流出。",
+      "summary": "美股基金單周吸資344.5億美元 — 美股基金單周錄得344.5億美元淨流入，主要由大型股基金吸納，科技股基金則見資金流出。",
+      "source": "BigGo Finance",
+      "published_hkt": "2026-12-29 02:16 HKT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96X3c0ajFCcGJZVDFWcU1IZHFfYXN6NkFiQzRRdVZLMjdCdmFWdGgyVFk0SWc4OE10VGNMaUNvNmFweVRIMWZrUkx2SGt0cFcwSDlaNUl1ZkhLYmFvM3pzUW4yWkNwNlBtTi1Na1V1aGFTaWRnQVE?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "特朗普稱聯儲局為國家最危險敵人",
+      "detail": "特朗普將聯儲局標籤為美國「最危險的敵人」，聯儲局主席Kevin Warsh面對更大難題。",
+      "summary": "特朗普稱聯儲局為國家最危險敵人 — 特朗普將聯儲局標籤為美國「最危險的敵人」，聯儲局主席Kevin Warsh面對更大難題。",
+      "source": "The Motley Fool",
+      "published_hkt": "2026-12-29 02:11 HKT",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNRFpVSnB4bUFZaHlMNktVbFhWaHR6S3dCZHNuU0hiZ2s1QlpnZ05oYTFrRnlOOGpPVFFDMEs5RDF4RUFON3l4VlBleW5lTmJ1NHV6N0xyTW9HSldTbk5QX0RqTEwwMHJOaWRTQVNFX0VJTGUxUjBFTkVSbG5QRWlYajl0RzVNdUE3N0xtcE4tZVhhTVE0dlQ5SV9heXE1Mno0UnlHTEd2Ujc4aWR5Z3h6NW5SY1I1ME1WMlA5dENvM0pXcE1NcWFlVzQ5dEw2M29nRlVvcWZTZk5oN0Jabm1xZDkxQ1FrTWpLWjBoVG5vbG1yQXJvQ2h0S3VnOVZET1ZleEM2ZTVaTy1LVjNuWFRYWEJSR05RT3ZuYlpScWsxTE4?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "高盛不憂2027年股市最大障礙",
+      "detail": "高盛表示，對2027年股市其中一項最大障礙並不感到憂慮，維持其市場看法。",
+      "summary": "高盛不憂2027年股市最大障礙 — 高盛表示，對2027年股市其中一項最大障礙並不感到憂慮，維持其市場看法。",
+      "source": "Business Insider",
+      "published_hkt": "2026-12-29 01:53 HKT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU1aSG5PbzNmc1RvcEV6UGxwcmN0MnBCeGkxYk50Rzk0ejRBNFJaRUwyUzM5elNpQU10SF84c3Z4YmxfY2tWdTRfaVQ4endqOG1ScE01TVhoZVFuZm5KMUxZMlRRTUhqYkxqbTRvdjhKeGJCRVFkeEhfeFItdVd5Y1RiQ29aQXY3YXpNLWlLU3hWcm03V1UxYnZOZ3NGUWJfRHFKb1lQMA?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "特朗普斥聯儲局為美國最大最危險敵人",
+      "detail": "特朗普公開稱聯儲局是美國「最大、最危險的敵人」，言論針對聯儲局政策立場。",
+      "summary": "特朗普斥聯儲局為美國最大最危險敵人 — 特朗普公開稱聯儲局是美國「最大、最危險的敵人」，言論針對聯儲局政策立場。",
+      "source": "Yahoo Finance",
+      "published_hkt": "2026-12-29 00:26 HKT",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "標普500分析：市場審慎情緒是否回歸",
+      "detail": "Forex.com就標普500指數走勢發表分析，探討市場審慎情緒是否重新回歸。",
+      "summary": "標普500分析：市場審慎情緒是否回歸 — Forex.com就標普500指數走勢發表分析，探討市場審慎情緒是否重新回歸。",
+      "source": "Forex.com",
+      "published_hkt": "2026-12-28 23:40 HKT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQenRhd25zRXhrSGxtUnRZS3phcG4xWFFnRGNPM2FWQld6UFZrMUtSbWFjdHRSUTdvUElTNHFYaThUZjl6WndYTl9abm5rUF9rTW1NTXI2ZWM2a2p1NnkzNlExUEM2YVNlVkFGWWk3YmpJMEZsUzVDS1pyUVZjM0M2aFUtT1hWSG1kR1cwSWdKQ1VQTVltUTV1UVhGc0owdw?oc=5"
+    },
+    {
+      "index": 10,
+      "region": "美股",
+      "point": "美股牛市四年後三大挑戰 華爾街料2027年升14%",
+      "detail": "美股牛市歷時四年後浮現三大挑戰，華爾街仍預期2027年有14%上升空間。",
+      "summary": "美股牛市四年後三大挑戰 華爾街料2027年升14% — 美股牛市歷時四年後浮現三大挑戰，華爾街仍預期2027年有14%上升空間。",
+      "source": "BigGo Finance",
+      "published_hkt": "2026-12-28 22:55 HKT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kQmNNTFhCTDZLd0d3eWNSeUNfWmNRNUdaMS1rOWxTRE9DYWdlZjRRdDMzNHI5Unk1T3FKQXVlLTVZZW5ORnlzSnU3VmxXY1VJb1lkVHBFT3cxcnRBVFBMb1Z4RXVjQlF1Wnh6MzRFaVlQaDg5Vmc?oc=5"
+    }
+  ],
+  "text": "【美股市場快訊｜過去12小時】\n\n- 卡薩布蘭卡股市蒸發2025年三分二升幅 — 摩洛哥卡薩布蘭卡證券交易所回吐2025年全年升幅的三分之二，反映當地股市年內漲勢大幅收窄。\n- 美國空襲古巴 全球股市受壓美元走強 — 美國對古巴發動空襲後，全球股市承壓，美元匯價走強，市場避險情緒升溫。\n- 古巴遇襲打擊風險胃納 華爾街收市下跌 — 美國空襲古巴令市場風險胃納受挫，華爾街三大指數收市報跌，投資氣氛轉趨審慎。\n- 華爾街料2027年美股續升 惟警告AI及利率風險 — 華爾街預期2027年美股仍有升幅，同時警告人工智能及利率走勢構成主要風險。\n- 美股基金單周吸資344.5億美元 — 美股基金單周錄得344.5億美元淨流入，主要由大型股基金吸納，科技股基金則見資金流出。"
 }
