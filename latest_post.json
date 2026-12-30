@@ -1,28 +1,7 @@
 {
   "market": "HK",
-  "generated_at_hkt": "2026-12-30 17:00:48 HKT",
+  "generated_at_hkt": "2026-12-31 00:53:58 HKT",
   "status": "pending_approval",
-  "candidates": [
-    {
-      "index": 1,
-      "region": "港股",
-      "point": "科技股與新能源車股齊升 騰訊漲近2%",
-      "detail": "港股科技股及部分新能源車股造好，騰訊（00700）升近2%，比亞迪（01211）升逾4%，帶動相關板塊表現。",
-      "summary": "科技股與新能源車股齊升 騰訊漲近2% — 港股科技股及部分新能源車股造好，騰訊（00700）升近2%，比亞迪（01211）升逾4%，帶動相關板塊表現。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-30 12:10 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1kxQ0hkQ2Q0RS1GMW05ZFAteHdBZnFOTzdNeHVtNGtZdUpoenYyMy1SQ0xKelh6cEU1VE80LTRJV0g4eW9uek1zV1VWSmZDeTctU3FWV2szMC1VN0Z5Z0paTUl6SnhxT09ndjNjaWI0Z0JZeXlUSEM1RUttdUswZkFZS0JESGxfREZ2UmpXM3M0cV9MQ1J3UVJON2IwQVJXeDVJ?oc=5"
-    },
-    {
-      "index": 2,
-      "region": "港股",
-      "point": "恒指低開0.31% 公用指數領漲",
-      "detail": "港股開市恒生指數低開0.31%，公用事業指數領漲，比亞迪股份（01211）升2.15%。",
-      "summary": "恒指低開0.31% 公用指數領漲 — 港股開市恒生指數低開0.31%，公用事業指數領漲，比亞迪股份（01211）升2.15%。",
-      "source": "富途牛牛",
-      "published_hkt": "2026-12-30 09:47 HKT",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGRuUHViSGFmVGtpZndqX3QzVDVqMWRxRVcxMlhfZC1ZaUlYS2huRktWaENtTFlHWm16OHlCOHFySXNBSkJMVTFpM0hMMEwzUk1qRHh1OHJ2TGwzMjAwV2JyMWFONUE1VVI4WGdFR2VQMXdEeUVRWDBqV1JWZm5BX2VpblZJTmlTdGNNQ1FGUDhaa0RoX3c?oc=5"
-    }
-  ],
-  "text": "【港股市場快訊｜過去12小時】\n\n- 科技股與新能源車股齊升 騰訊漲近2% — 港股科技股及部分新能源車股造好，騰訊（00700）升近2%，比亞迪（01211）升逾4%，帶動相關板塊表現。\n- 恒指低開0.31% 公用指數領漲 — 港股開市恒生指數低開0.31%，公用事業指數領漲，比亞迪股份（01211）升2.15%。"
+  "candidates": [],
+  "text": "【港股市場快訊｜過去12小時】"
 }
