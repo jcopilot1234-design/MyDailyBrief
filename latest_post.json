@@ -1,108 +1,108 @@
 {
   "market": "US",
-  "generated_at_hkt": "2026-12-30 08:01:03 HKT",
+  "generated_at_hkt": "2026-12-30 11:36:37 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
       "region": "美股",
-      "point": "Alphabet、Nvidia、Micron 領跌 美股連跌兩日",
-      "detail": "美股連續第二個交易日收低，Alphabet、Nvidia 及 Micron 同步下跌，成為拖累大市的主要科技股。",
-      "summary": "Alphabet、Nvidia、Micron 領跌 美股連跌兩日 — 美股連續第二個交易日收低，Alphabet、Nvidia 及 Micron 同步下跌，成為拖累大市的主要科技股。",
+      "point": "科技股疲弱兼債息升 標指納指齊跌",
+      "detail": "美股受科技股疲弱及債息上升拖累，標普500指數與納斯達克指數雙雙下跌；韓國KOSPI指數同日急挫1.5%。",
+      "summary": "科技股疲弱兼債息升 標指納指齊跌 — 美股受科技股疲弱及債息上升拖累，標普500指數與納斯達克指數雙雙下跌；韓國KOSPI指數同日急挫1.5%。",
+      "source": "The Financial Express",
+      "published_hkt": "2026-12-30 09:31 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3YyWFFHWkk2d3VCeE1lN0VpS2JXdDgxUEhTTVRFRmt1MERRV1k0UUNJVGc0WkgzM3Y4Z1lNdjZHb2xYZFFkRW80NmFHWFdYZF91aDRfR1BUWU1uUGFwc3NNZWNDbENod3lDTl80MmNiRkhnZkstdVNMd3lIeFA1UFhuSkNjenhqak9DLWJJdTJfOHRWUVlfTzlOeDl0RTdsdFJUNU5yY1ZVd2t3c1Z1dVF4Wl9wQmRPNGhXNzJxSUpOSTE3Z3V6RzdWQ3lFOGFEcmFqMVNlZl9MejNWMEHSAeQBQVVfeXFMTmFwTDVKdzVZTV82Tlpwd0RRejUyajJpVUlFeVJYOHdHSFBrRno4czNMMW5mLXBaQjlTVkhzYjlZa3g1RXZ4N3VyMGctZ0l3YzNQaUdaemg0TGVRdHJZYVIzeldBVFFKcTY4eTh2WlE3ZGNBOEc2cHZETHVfXzRxQ0txak9oczJ3ZUstZXJ2ZHJFeVZmS2FpTEVQay11b0FOUFlKSW5iWGtqSUxKMk55VzhhWFZJSXFOOERqUXlOR0pFLU9ZWWhSSlFLN1p6OWRnWDV2cnp6OUlGbmN6V2ZwdF9WYjcz?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "美股",
+      "point": "聯儲局會議紀要周三公布 定調2027年股市",
+      "detail": "聯儲局將於周三公布會議紀要，市場視之為2027年股市走向的關鍵風向標，投資者正等待政策訊號。",
+      "summary": "聯儲局會議紀要周三公布 定調2027年股市 — 聯儲局將於周三公布會議紀要，市場視之為2027年股市走向的關鍵風向標，投資者正等待政策訊號。",
+      "source": "The Motley Fool",
+      "published_hkt": "2026-12-30 09:00 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWVGT1ZDNUxyQ0trOXVtbVJ3N2dReEYtSXJBcTRoeEp3c0liVHRGbGhNbDlPbnVFTnlvckdtcktjcDNpcjlfaDV0dHdYU3VIMXg2Z2x2WUlTSG5PaU5ZdmFnVjJ3SGlwOVM1VnN5UUdBRHluWnlLMTJvSGdZdW9BYlUycnJmYTh6cmN5SnJ2VHZ0NFlWdmdGb0RiOW43dlJiM2lFckdYU0xwc0o5TTFSMG9WdFhGbzJndExpWkFyMjk?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "美股期貨走勢平淡 市場靜待聯儲局紀要",
+      "detail": "華爾街收市下跌後，美股期貨走勢平淡，市場正等待聯儲局會議紀要公布，以尋找利率政策線索。",
+      "summary": "美股期貨走勢平淡 市場靜待聯儲局紀要 — 華爾街收市下跌後，美股期貨走勢平淡，市場正等待聯儲局會議紀要公布，以尋找利率政策線索。",
+      "source": "Yahoo Finance",
+      "published_hkt": "2026-12-30 08:45 HKT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "AI憂慮升溫兼債息上揚 美股全線收低",
+      "detail": "人工智能憂慮升溫，加上債息上升令市場轉趨審慎，美股全線收低，投資者對科技股估值保持警惕。",
+      "summary": "AI憂慮升溫兼債息上揚 美股全線收低 — 人工智能憂慮升溫，加上債息上升令市場轉趨審慎，美股全線收低，投資者對科技股估值保持警惕。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-30 08:36 HKT",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "華爾街收低後 美股期貨走勢平淡",
+      "detail": "美股期貨在華爾街收市下跌後走勢平淡，市場焦點轉向聯儲局會議紀要，等待利率政策方向。",
+      "summary": "華爾街收低後 美股期貨走勢平淡 — 美股期貨在華爾街收市下跌後走勢平淡，市場焦點轉向聯儲局會議紀要，等待利率政策方向。",
+      "source": "Investing.com",
+      "published_hkt": "2026-12-30 08:07 HKT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "Alphabet、英偉達、美光齊跌 美股連跌兩日",
+      "detail": "Alphabet、英偉達及美光科技股價下跌，拖累美股連續第二個交易日收低，大型科技股普遍受壓。",
+      "summary": "Alphabet、英偉達、美光齊跌 美股連跌兩日 — Alphabet、英偉達及美光科技股價下跌，拖累美股連續第二個交易日收低，大型科技股普遍受壓。",
       "source": "StockTitan",
       "published_hkt": "2026-12-30 07:24 HKT",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGpzWE1MUlNaZjRMeDFJY1pmSDU2TkJaVXpXdnJZQWdQd055SmNRREhuTVkzX2pIbnNRWFlRa0hVSUVQdFRCOHM4RWtnM0o4NTl2QmJ0QmNiOUJvM21RN1lmaGZKVkdxMTlzemx0Y2o5a1JjZk05YlZzSzFTOUVCRjBn?oc=5"
     },
     {
-      "index": 2,
+      "index": 7,
       "region": "美股",
-      "point": "標普500 2027年展望 牛市未言終結",
-      "detail": "Seeking Alpha 分析指標普500指數2027年前景仍偏樂觀，認為牛市尚未結束，呼籲勿過早看淡。",
-      "summary": "標普500 2027年展望 牛市未言終結 — Seeking Alpha 分析指標普500指數2027年前景仍偏樂觀，認為牛市尚未結束，呼籲勿過早看淡。",
+      "point": "Google Gemini遭網攻 標指納指一周最大跌幅",
+      "detail": "Google旗下Gemini遭網絡攻擊，標普500指數與納斯達克指數錄得一周最大跌幅；焦點股包括NVDA、GOOG、SBUX、SPCX及COIN。",
+      "summary": "Google Gemini遭網攻 標指納指一周最大跌幅 — Google旗下Gemini遭網絡攻擊，標普500指數與納斯達克指數錄得一周最大跌幅；焦點股包括NVDA、GOOG、SBUX、SPCX及COIN。",
+      "source": "Yahoo Finance",
+      "published_hkt": "2026-12-30 06:53 HKT",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdndMSkNSVmN2WWNUYWY0MFIxNFhrbmQwTktrWFBISm1YLWdDNVN5ZndkUFdENFk1RzFDdnV3d3pmeFp2SmhnVE8wNjJEN3hSMTM0VDIxeE51dko3M1ZjaHdnb0Nra3pFOFdNRFJ3d2JhR3lUcVdCYmdaaEJIRm5RMVhZcXNJcU52Y1dadTVPeXU?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "AI憂慮與債息上升 美股收市全線下跌",
+      "detail": "人工智能憂慮及債息上升令市場氣氛轉趨審慎，美股收市全線下跌，科技股表現疲弱。",
+      "summary": "AI憂慮與債息上升 美股收市全線下跌 — 人工智能憂慮及債息上升令市場氣氛轉趨審慎，美股收市全線下跌，科技股表現疲弱。",
+      "source": "Kitco",
+      "published_hkt": "2026-12-30 06:48 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVNsNTNDWExLb2pKU3JvS0lBcVNjNEhHSTNuVVIxQ1c1VmkxNWxjSncyVXg4R1J5WDh6d2tMaGhHMWJDcnZWM3RXczRfR0pzY0dHdmtrTldha2lHT1NWbWlGZVNFVWhmcXZhVDVTYVRTZV8walVjNDF5VUZUcmdkSTF3OW0wNWVKX3RtbXo1dm1FWDg2RERsOFI3N0VpcVN5V1Rfdk1hYVZZc0U?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "標指2027年展望 牛市尚未結束",
+      "detail": "有分析指出標普500指數2027年展望仍偏正面，認為牛市尚未結束，市場毋須過早看淡。",
+      "summary": "標指2027年展望 牛市尚未結束 — 有分析指出標普500指數2027年展望仍偏正面，認為牛市尚未結束，市場毋須過早看淡。",
       "source": "Seeking Alpha",
       "published_hkt": "2026-12-30 06:28 HKT",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaWpZWktVVUFuSm9UMnpvUE1ycDM5QzlWY0p0UElFMGkzN00yT0xKZmpEZXN4UjFhM2Z3VVZLNF9mbWZzNUtVa3ZmTk5zQUNIb3ZWUnNSbVg5OEJETFpiZ1JvejlUcjFSVUhia1BVdl92dzZtZ2JCNXpEUm02U3hNQkhuaC1qMjRPX2lCVWpkb1JOSkdrUTlwTXN4bXNGMUlzWDQzU0VpWQ?oc=5"
     },
     {
-      "index": 3,
-      "region": "美股",
-      "point": "AI安全憂慮疊加債息上升 美股再跌",
-      "detail": "AI安全憂慮升溫，加上美國國債孳息率上升，市場轉趨審慎，美股連續第二日下跌。",
-      "summary": "AI安全憂慮疊加債息上升 美股再跌 — AI安全憂慮升溫，加上美國國債孳息率上升，市場轉趨審慎，美股連續第二日下跌。",
-      "source": "Chosunbiz",
-      "published_hkt": "2026-12-30 06:15 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVVNeXo3S0t4MkN6NDVYNGl1c1VjemJaaEx3TEhUU3FWbTdWc3F2M1JWMVo3Ymx6bnRDZXQtWGpBX0ZyQ2djSFdoQzRyOVNyeF9rOHBUX1lwZmVyZXQxUHEwWDJ0ZzN2cG1zUl9RSGRSUS1ycWlDMXBOSGdFa0dUUVk3c2JQeE0z0gGcAUFVX3lxTE1JdHJWVjRGYVNxX0N0RjV3N2NtZFdreUw0dVctQmpJYnFtY1k2ZzU3aFVCdFlLWjh6THJwWmFVQWQ0eTdLSV9LamVsenN5ZlpwWTZVWl8xYWstd0V0VjduNXAwYWVGbjFUaTJNcnhydjVfNFZfQlFoNVZuaU1VUndZdE1SOUhqQUxXcFp1UWY3aHFqWTlHOUg4RUR0Yg?oc=5"
-    },
-    {
-      "index": 4,
+      "index": 10,
       "region": "美股",
       "point": "大型科技股再回調 華爾街收市下跌",
-      "detail": "大型科技股再度回調，拖累華爾街三大指數收市下跌，科技板塊成為大市主要壓力來源。",
-      "summary": "大型科技股再回調 華爾街收市下跌 — 大型科技股再度回調，拖累華爾街三大指數收市下跌，科技板塊成為大市主要壓力來源。",
+      "detail": "大型科技股再度回調，拖累華爾街收市下跌，科技板塊表現疲弱成為大市主要壓力來源。",
+      "summary": "大型科技股再回調 華爾街收市下跌 — 大型科技股再度回調，拖累華爾街收市下跌，科技板塊表現疲弱成為大市主要壓力來源。",
       "source": "BNN Bloomberg",
       "published_hkt": "2026-12-30 05:33 HKT",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYU9uNWlBYUJELXFUWHpwc3I0Um1vem00Q1Q3em1BQWI3OXNJU25tV185T3lHTkpWeF90NHFlQmw3VGNjUTBOcDRuMzdiaTZCVEFXeTNMamtTekpaeXpHSDZveWN4bkM0cWZmNFh1cWpiNDVwZnZ6VzcxWml6c0M3S1lFXzJLMW9sbVJTWnF5WmU1WDBfeWVHWkl1YWlwVldGaDgwQnJscXFkOHBWUjNveER3d2wzdkQySG1MTTV0UV9RbUFQR2pCRjdoMXhINnEzdEVlWUdR?oc=5"
-    },
-    {
-      "index": 5,
-      "region": "美股",
-      "point": "AI憂慮與債息走高 美股全線收低",
-      "detail": "AI相關憂慮及債息上升令市場氣氛轉趨審慎，美股三大指數全線收低。",
-      "summary": "AI憂慮與債息走高 美股全線收低 — AI相關憂慮及債息上升令市場氣氛轉趨審慎，美股三大指數全線收低。",
-      "source": "The Detroit News",
-      "published_hkt": "2026-12-30 05:29 HKT",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0xqUWR2am1XR0prN0NpX1BNRHE3dUg1WnZ1a2xTZFBYYnBFSWpDY0dxS2w0TTBPZEVYS1RJY2R6N3Q0bVgza1dueWU4bkc2b1Vlczh5LWszdlFYdE9FaGRqNWdtbmI4bXV0YnRDZV9kRmxRR0ZFZjJEMTNXc0lGQkFDeGJDUXFMbkFUdU1GUHo5M2g0REMyTElZc0ItbkdKQWM1MXhFQW1qc3c2MjZCb3ZSUVQtcDNsX1FHdGZRM0lIcU9lN1ladlVSemViQ1lOOXc?oc=5"
-    },
-    {
-      "index": 6,
-      "region": "美股",
-      "point": "440億美元國債拍賣疲弱 道指標指納指齊跌",
-      "detail": "美國440億美元國債拍賣反應疲弱，引發利率憂慮，道指、標普500及納指同步下跌。",
-      "summary": "440億美元國債拍賣疲弱 道指標指納指齊跌 — 美國440億美元國債拍賣反應疲弱，引發利率憂慮，道指、標普500及納指同步下跌。",
-      "source": "Stocks Down Under",
-      "published_hkt": "2026-12-30 05:24 HKT",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WdFpiQ2FpU3hUcElyZXVYU3JTR3JOWjEwUVhsY0lXbGRmUE9lVnNFRXVpLWZ4UjR3TzJILXZzZUNfVnJyV2FpcHBQd1VhRWVTd3NqVzFyaXpjRy1Jd1Z4VDltNXhUWW5fNndJYWlkczh3bl80aVR0NDhyTjdFZw?oc=5"
-    },
-    {
-      "index": 7,
-      "region": "美股",
-      "point": "周三美股三大焦點事件前瞻",
-      "detail": "Seeking Alpha 列出周三標普500相關三大焦點事件，供投資者開市前留意。",
-      "summary": "周三美股三大焦點事件前瞻 — Seeking Alpha 列出周三標普500相關三大焦點事件，供投資者開市前留意。",
-      "source": "Seeking Alpha",
-      "published_hkt": "2026-12-30 05:14 HKT",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTAzMVFOZ0kybkNNcW95a0MzSmUwY280M0dyY3FRV3BNT21WM2J0Uk40YW5ISUQ0Z0tvd3ZSeVpKV2cyZWlhVXBzYnA2U2d3WmVGOVczUXFzRWNlZ25JVEp2MURnSzN3WGhhQ2w3ODlTU3JSMllNSzdiWkdSVzlKSw?oc=5"
-    },
-    {
-      "index": 8,
-      "region": "美股",
-      "point": "AI晶片緊張升溫 美股期貨下挫",
-      "detail": "AI晶片相關緊張局勢升溫，加上美國對古巴採取軍事行動，美股期貨走低。",
-      "summary": "AI晶片緊張升溫 美股期貨下挫 — AI晶片相關緊張局勢升溫，加上美國對古巴採取軍事行動，美股期貨走低。",
-      "source": "Bloomberg",
-      "published_hkt": "2026-12-30 05:02 HKT",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5"
-    },
-    {
-      "index": 9,
-      "region": "美股",
-      "point": "大型科技股與旅遊股拖累 華爾街失守",
-      "detail": "大型科技股及旅遊股下跌，拖累華爾街股市走低，市場氣氛受壓。",
-      "summary": "大型科技股與旅遊股拖累 華爾街失守 — 大型科技股及旅遊股下跌，拖累華爾街股市走低，市場氣氛受壓。",
-      "source": "BNN Bloomberg",
-      "published_hkt": "2026-12-30 03:28 HKT",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakFvTGVwcE50eUl0Nm9XSFNVQmdPNU10Z3NqdGxyc1M2Q09ERGpMaFdmQlZROFZVcDR4TEpjZWRJc0lfOVBqUC0xci1FY1JCZ01EYnhBSlVFWGFCRS04WHNpMTJMMHJZSWdvY3lOQ25EaHpwX1hMdmtaZDBSMEFpS3UzUk5iZDFrZUxpdHJjVmVKdUlhYzFGbTVya2dCWU1HRUcxSldJOG1zYmY4NHY3WkJlY1NlcHV3NDBxVV9fV3dVaktkblFibl9SOTZTZw?oc=5"
-    },
-    {
-      "index": 10,
-      "region": "美股",
-      "point": "標普500開市前 投資者必讀重點",
-      "detail": "24/7 Wall St. 整理標普500開市前投資者需要掌握的重點資訊。",
-      "summary": "標普500開市前 投資者必讀重點 — 24/7 Wall St. 整理標普500開市前投資者需要掌握的重點資訊。",
-      "source": "24/7 Wall St.",
-      "published_hkt": "2026-12-29 22:28 HKT",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnNoY3lMeHdEdE5jRm8wMDhkUDRRM2pxU2YzanRUT2xRbHVtY1hjY3I4T3JVWTZRakxiQVhlQl9ZaVdLWFg5ajg5OU1QbXFVY2JKSnFaRlVpTjMwejR3SGl3TkpaSk13UmdCZ3U1QlQ2UkxBNzlKQ3Q5R3NKQkNXMWp0WVJmUlZOTzk5QzNLZ2dYelc3NXVzZVZBbkg1TWQwWmMycXhEYlVjbVdlSFUyektLZUxJSHM?oc=5"
     }
   ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- Alphabet、Nvidia、Micron 領跌 美股連跌兩日 — 美股連續第二個交易日收低，Alphabet、Nvidia 及 Micron 同步下跌，成為拖累大市的主要科技股。\n- 標普500 2027年展望 牛市未言終結 — Seeking Alpha 分析指標普500指數2027年前景仍偏樂觀，認為牛市尚未結束，呼籲勿過早看淡。\n- AI安全憂慮疊加債息上升 美股再跌 — AI安全憂慮升溫，加上美國國債孳息率上升，市場轉趨審慎，美股連續第二日下跌。\n- 大型科技股再回調 華爾街收市下跌 — 大型科技股再度回調，拖累華爾街三大指數收市下跌，科技板塊成為大市主要壓力來源。\n- AI憂慮與債息走高 美股全線收低 — AI相關憂慮及債息上升令市場氣氛轉趨審慎，美股三大指數全線收低。"
+  "text": "【美股市場快訊｜過去12小時】\n\n- 科技股疲弱兼債息升 標指納指齊跌 — 美股受科技股疲弱及債息上升拖累，標普500指數與納斯達克指數雙雙下跌；韓國KOSPI指數同日急挫1.5%。\n- 聯儲局會議紀要周三公布 定調2027年股市 — 聯儲局將於周三公布會議紀要，市場視之為2027年股市走向的關鍵風向標，投資者正等待政策訊號。\n- 美股期貨走勢平淡 市場靜待聯儲局紀要 — 華爾街收市下跌後，美股期貨走勢平淡，市場正等待聯儲局會議紀要公布，以尋找利率政策線索。\n- AI憂慮升溫兼債息上揚 美股全線收低 — 人工智能憂慮升溫，加上債息上升令市場轉趨審慎，美股全線收低，投資者對科技股估值保持警惕。\n- 華爾街收低後 美股期貨走勢平淡 — 美股期貨在華爾街收市下跌後走勢平淡，市場焦點轉向聯儲局會議紀要，等待利率政策方向。"
 }
