@@ -1,7 +1,18 @@
 {
   "market": "HK",
-  "generated_at_hkt": "2026-12-31 17:00:42 HKT",
+  "generated_at_hkt": "2027-01-01 01:03:18 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【港股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "港股",
+      "point": "恒生科技指數十大成分股九跌一升",
+      "detail": "年終收官日，恒生科技指數十大成分股中九隻下跌，僅一隻錄得升幅，反映科技板塊當日普遍受壓。",
+      "summary": "恒生科技指數十大成分股九跌一升 — 年終收官日，恒生科技指數十大成分股中九隻下跌，僅一隻錄得升幅，反映科技板塊當日普遍受壓。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-31 13:20 HKT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0hQUnplYjFMZERWd3BSZTJSMjhXVWR5ampYb3hNVDhxaWpXNHNVX1ZNTkJGd3JJZ3NzWm0teFFVcmZxWjhrT1dqQ0VMc0dNbFZlZUMza2t5NE9kMFpncU56bEdnUWZ2UWE2ZmotcEhELUhmWlhSMUI3QWhCUEt6aXdHeWJlZno1VDVmZVFWTDFyRXJqcVJZ?oc=5"
+    }
+  ],
+  "text": "【港股市場快訊｜過去12小時】\n\n- 恒生科技指數十大成分股九跌一升 — 年終收官日，恒生科技指數十大成分股中九隻下跌，僅一隻錄得升幅，反映科技板塊當日普遍受壓。"
 }
