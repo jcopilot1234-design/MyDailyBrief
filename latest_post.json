@@ -1,7 +1,108 @@
 {
-  "market": "HK",
-  "generated_at_hkt": "2026-12-31 00:53:58 HKT",
+  "market": "US",
+  "generated_at_hkt": "2026-12-31 08:00:43 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【港股市場快訊｜過去12小時】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "美股",
+      "point": "標普500連跌三日 網絡安全股逆市上升",
+      "detail": "標普500指數連續第三個交易日下跌，網絡安全股逆市上升，成為當日少數錄得升幅的板塊。",
+      "summary": "標普500連跌三日 網絡安全股逆市上升 — 標普500指數連續第三個交易日下跌，網絡安全股逆市上升，成為當日少數錄得升幅的板塊。",
+      "source": "StockTitan",
+      "published_hkt": "2026-12-31 06:54 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd1ROTkNpV0E2NU45TTd5bkdPbTl6SXhJRGd6RFVCX0JXMjZUY2NuWmh2U2ZnMDJIWFhtSU5NdjNMbmVlRVptcFM5RU5CUXlkbUt1YzYxbWJVM2NFTXgtbzRILVZEdjlNYXY2Y1RkWk8xaVhaTFNybDdfcGEwRTNaZTlB?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "美股",
+      "point": "聯儲局鷹派會議紀要後 亞洲股市料低開",
+      "detail": "聯儲局會議紀要顯示鷹派立場，市場預期亞洲股市開盤下跌，美股此前已連續三日走低。",
+      "summary": "聯儲局鷹派會議紀要後 亞洲股市料低開 — 聯儲局會議紀要顯示鷹派立場，市場預期亞洲股市開盤下跌，美股此前已連續三日走低。",
+      "source": "Bloomberg",
+      "published_hkt": "2026-12-31 06:53 HKT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "聯儲局再度加息 歷史顯示股市多數震盪",
+      "detail": "聯儲局再次加息，歷史數據顯示股市在加息周期中往往出現波動，投資者正調整持倉應對。",
+      "summary": "聯儲局再度加息 歷史顯示股市多數震盪 — 聯儲局再次加息，歷史數據顯示股市在加息周期中往往出現波動，投資者正調整持倉應對。",
+      "source": "The Motley Fool",
+      "published_hkt": "2026-12-31 06:45 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "AI前景不明朗 美股下跌",
+      "detail": "人工智能相關不確定性升溫，拖累美股走低，市場對AI板塊估值疑慮加深。",
+      "summary": "AI前景不明朗 美股下跌 — 人工智能相關不確定性升溫，拖累美股走低，市場對AI板塊估值疑慮加深。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-31 06:05 HKT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "聯儲局鷹派紀要後 全球股市續跌油價下滑",
+      "detail": "聯儲局會議紀要偏鷹，全球股市維持跌勢，油價同步下滑，市場避險情緒升溫。",
+      "summary": "聯儲局鷹派紀要後 全球股市續跌油價下滑 — 聯儲局會議紀要偏鷹，全球股市維持跌勢，油價同步下滑，市場避險情緒升溫。",
+      "source": "Reuters",
+      "published_hkt": "2026-12-31 06:04 HKT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "聯儲局暗示續加息 美股大幅下挫",
+      "detail": "聯儲局釋放進一步加息訊號，美股顯著下跌，市場對利率路徑的憂慮加劇。",
+      "summary": "聯儲局暗示續加息 美股大幅下挫 — 聯儲局釋放進一步加息訊號，美股顯著下跌，市場對利率路徑的憂慮加劇。",
+      "source": "Anadolu Ajansı",
+      "published_hkt": "2026-12-31 05:59 HKT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUtSUUJ4eUdxcjJSelNTM1FRZmtSdklFT2VJRG4xenJCVkZidzJZNWx1OFB4QXE1S3otUXVidUJGNlZOUEYxbFFUaVBzOW1lcWJMN3JRU01UZEtBLTliZG1yazliWGxFcmJLQUtvdXJON01OY3BiS2lRRlptMG1nd0k3cFBWbUhOaWJ4SnpoMnM3SzMxUl9GdWlWREwxUQ?oc=5"
+    },
+    {
+      "index": 7,
+      "region": "美股",
+      "point": "利率憂慮與科技股疲弱 美股連跌三日",
+      "detail": "聯儲局利率憂慮持續，加上科技股表現疲弱，美股連續第三個交易日下跌。",
+      "summary": "利率憂慮與科技股疲弱 美股連跌三日 — 聯儲局利率憂慮持續，加上科技股表現疲弱，美股連續第三個交易日下跌。",
+      "source": "Chosunbiz",
+      "published_hkt": "2026-12-31 05:59 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR3ZfZGc0clZ4WnQ2dVd0dVN0ckoxaXE1M0RGWVltXzZYVHN6UDJLRmo0SDRrazlLeTgwZl8zc1E1eVhseFVOZDk4b0Zzd3MzY0VHRWR1b1Z1cHl6VS01WExSeXNJVzVHX1NVaHJzR0FlQnpPcVg3YTVwTFFSdjNSTk5ZLVpsWEZo0gGcAUFVX3lxTE9FNFFIMWVjLVhCZ2l0TU53VnVQZEhSLWRQMTR6V2N6c2NnU2xybExLU0NXQUVvQ0hBY3ZIQU12NXJTbTdDQ0hNS2tvLU43a3JlR3gyMmZpUHdLdWZhVWFOMUdRU0QwbXZkUVg5OWtxZEpCeFdzcWIxUGZyUTBfMW9HRUZYMXlEb1hNc1VCMGFIdXNyVEdPaUcxU2JrXw?oc=5"
+    },
+    {
+      "index": 8,
+      "region": "美股",
+      "point": "聯儲局12月紀要披露美股調整容忍門檻",
+      "detail": "聯儲局12月會議紀要揭示官員對美股調整幅度的容忍水平，市場關注其政策反應門檻。",
+      "summary": "聯儲局12月紀要披露美股調整容忍門檻 — 聯儲局12月會議紀要揭示官員對美股調整幅度的容忍水平，市場關注其政策反應門檻。",
+      "source": "富途牛牛",
+      "published_hkt": "2026-12-31 05:52 HKT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTZuVHBsSGZkZ0RhbF9SMVBTejBXNjJWMHQyVE1TY1U3emplaUw5dGFvRlh4b0lBelFwWnR6ZVYxT1VncXB4VHU3eWg0SWt2aEtfbHc2UXF0eDVGY2tuQ1NQR1Q0TW1FMkY5TUZCN0lkR1IxTTRjUkctc0hxN2dmZzJBOVZnclZoNHZqczYxQ0w5YUNQc19UeEZrMXhuQQ?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "AI不確定性升溫 美股走低",
+      "detail": "人工智能前景不明朗，市場不確定性升溫，美股跟隨外圍走勢下跌。",
+      "summary": "AI不確定性升溫 美股走低 — 人工智能前景不明朗，市場不確定性升溫，美股跟隨外圍走勢下跌。",
+      "source": "The Straits Times",
+      "published_hkt": "2026-12-31 05:44 HKT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdk5EYzNHTEg3MGI0ZFNDRjh0RU92WGJsVjZwR2stbXd5OFpWTUlLdTFqek5IdnY5RHd0S1VIeU0tZDB5eWpUbGdVTjBBanhnMWVJVFNFS2VEeFBNeG5ZOThDQUxadjdYOFJUQlZiV0lMaGZpdEFzcWd6YTZxUWhWbzRwSjFXVnZTRFNWMDdXX0dCelgyaVI0?oc=5"
+    },
+    {
+      "index": 10,
+      "region": "美股",
+      "point": "2026年末段華爾街跌勢擴大 美股連跌三日",
+      "detail": "2026年最後階段華爾街跌勢擴大，美股連續第三個交易日下跌，年終表現受壓。",
+      "summary": "2026年末段華爾街跌勢擴大 美股連跌三日 — 2026年最後階段華爾街跌勢擴大，美股連續第三個交易日下跌，年終表現受壓。",
+      "source": "BNN Bloomberg",
+      "published_hkt": "2026-12-31 05:41 HKT",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMGhjdW11SXFHSVNEWjZWMlF4Y0Y5Y3lScW5lQjhTLWdkcEpESWZqRVNFZ2wyNkZkQzR2eGhqTC1NOG01U1Q3QUV3aUl6UndGUDdpcXZOOGhoZHlIMnhvQkUtNGpZbHlkQURoRjBYR0piZjhmbG9sazFXUG43Y285c0NSNTBKeTJzQkhEWmxrSmZIRlp5NTlGS2R5QTBGMzRuUE9lcjliSDdsY2RtbjlQNDV0Qk5xWldnXzI3OWpxejFJb3ktTkhaa1RYU082c252d01xdnA3SWlRczREMHBVUklEV2loaXdLMEdyeGdkcw?oc=5"
+    }
+  ],
+  "text": "【美股市場快訊｜過去12小時】\n\n- 標普500連跌三日 網絡安全股逆市上升 — 標普500指數連續第三個交易日下跌，網絡安全股逆市上升，成為當日少數錄得升幅的板塊。\n- 聯儲局鷹派會議紀要後 亞洲股市料低開 — 聯儲局會議紀要顯示鷹派立場，市場預期亞洲股市開盤下跌，美股此前已連續三日走低。\n- 聯儲局再度加息 歷史顯示股市多數震盪 — 聯儲局再次加息，歷史數據顯示股市在加息周期中往往出現波動，投資者正調整持倉應對。\n- AI前景不明朗 美股下跌 — 人工智能相關不確定性升溫，拖累美股走低，市場對AI板塊估值疑慮加深。\n- 聯儲局鷹派紀要後 全球股市續跌油價下滑 — 聯儲局會議紀要偏鷹，全球股市維持跌勢，油價同步下滑，市場避險情緒升溫。"
 }
