@@ -1,108 +1,108 @@
 {
   "market": "US",
-  "generated_at_hkt": "2027-01-01 08:00:43 HKT",
+  "generated_at_hkt": "2027-01-01 11:54:00 HKT",
   "status": "pending_approval",
   "candidates": [
     {
       "index": 1,
       "region": "美股",
-      "point": "美股收跌油價急升 國債孳息走高",
-      "detail": "美股下滑、油價急升，美國國債孳息率走高，為動盪的2026年收官。",
-      "summary": "美股收跌油價急升 國債孳息走高 — 美股下滑、油價急升，美國國債孳息率走高，為動盪的2026年收官。",
-      "source": "Boston Herald",
-      "published_hkt": "2027-01-01 07:26 HKT",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tNEVmV1JjODZ3cHh6VUVXUlB4dWJUN2RBZGFPSzhvYVdsV2d1QTV6RklrcEVOUEVGcmxTdGJuRXJTUkttSHBvX0FuSi0zUDYwVEJTVHBMM1hxaWl0V1AxeEFOTi1OdVo5VDJmLVczbXpKVkt0RG55ZkRmV2tuQQ?oc=5"
+      "point": "就業數據或為美股2027年初帶來震盪",
+      "detail": "KLSE Screener報道，美國就業數據可能為2027年初美股帶來衝擊，市場關注數據公布後對華爾街走勢的影響。",
+      "summary": "就業數據或為美股2027年初帶來震盪 — KLSE Screener報道，美國就業數據可能為2027年初美股帶來衝擊，市場關注數據公布後對華爾街走勢的影響。",
+      "source": "KLSE Screener",
+      "published_hkt": "2027-01-01 11:25 HKT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmVQRjZtTlMwbzFFc2g0QzhfQXlYcm9QQ0N3UmI0Ukx4TWFrV3U1c0pIbVNIUnpLY21wYlFKM3FlaThyTmxwWjU2dG9QeWdXQWNnaDcxQk83M25qZEdDalFzV2tKOExzVWhuTkdjR3dmTkl0NDJ6dUJLNXhTY0tERkoycWxLWXZRZURkNGFBdFFQSW94NnlMUm5kUTZ3VjJ2b21EU3BR?oc=5"
     },
     {
       "index": 2,
       "region": "美股",
-      "point": "標普500錄四年最弱年度升幅",
-      "detail": "華爾街2026年收官，標普500指數錄得四年來最弱年度升幅，並出現罕見連跌走勢。",
-      "summary": "標普500錄四年最弱年度升幅 — 華爾街2026年收官，標普500指數錄得四年來最弱年度升幅，並出現罕見連跌走勢。",
+      "point": "納指道指標普500齊收跌結束2026",
+      "detail": "Livemint報道，納斯達克、道瓊斯及標普500指數於2026年收跌，並列出華爾街拋售背後三大關鍵因素。",
+      "summary": "納指道指標普500齊收跌結束2026 — Livemint報道，納斯達克、道瓊斯及標普500指數於2026年收跌，並列出華爾街拋售背後三大關鍵因素。",
+      "source": "Livemint",
+      "published_hkt": "2027-01-01 11:16 HKT",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPQ0VfN3NXdl95eE0zT1l6UFcwMmtpeGdlTzh3ZGx0VXVjNHFZckdJN05TbGxObmdiVkFKejdqZXBFUjg5WkdQSlhSY1AyWHpHbi04aGZuWmRoUktPc3VnMFd1bm1oY0d5S0p6SDNvUGRZQjM1Y2tCR1lXalJCZVRnZXNGSjdxU3l1UFM3dEpqeW9RMElkZVh1QXVVVjBvVllzNmUxTHJ3QV9fS3lBQ0w4UUtPam9qSG1KeGhoTGZPNjZCLWdDSEJ2S01fdjRNR1pHZWVtUkxKNVZjOTNGTmZOWi1vOGt3U0NWNGY0ZkdRME1veUpVWlZWSTdkU3U2Z0QyOUNLNVlzRzhhVFFfUGfSAZMCQVVfeXFMTXlnQ3h5S1FIY1M1Sks0c0VkNHR6T2VTaWhkZUxQT2xvX2U4dEdPYjJSd2o0Z3laUVNGX2dLcHJJRTJnM0dBOEVydTY1VGlQaFF4ODRXOFF1TjNIYlNXeXRoMVYyYk5jajRralZELU5ZSEVsV18yX3lZczh4NE1mSnNHNUk0Y2lFZmFHTk9IdXNkSkZkVlV4aFJraHhadUd2anBjS3B1STVGN2x3WmRESEV4OUdXTW5HTjFlX01Wa0ctdzYxeDBNUUNDeksteUNDUHlRckhwa0MtSEl3bXlVMEtPbVhUX3otZEFXWjN5MTdVcGdxQk43WjZuRjhZaE05NjdRVzdXbmU4ejdxS3VTYzg0MzQ?oc=5"
+    },
+    {
+      "index": 3,
+      "region": "美股",
+      "point": "油價急升引發新戰爭憂慮 全球股市下滑",
+      "detail": "The Edge Malaysia報道，油價因新一輪戰爭憂慮急升，帶動全球股市下滑，市場避險情緒升溫。",
+      "summary": "油價急升引發新戰爭憂慮 全球股市下滑 — The Edge Malaysia報道，油價因新一輪戰爭憂慮急升，帶動全球股市下滑，市場避險情緒升溫。",
+      "source": "The Edge Malaysia",
+      "published_hkt": "2027-01-01 09:32 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WeUxhLUY5TFZLVUU0SlFvTFE5eXBwUU94ZzVwTVN6dU5PdnZ4WGxLRlc1OEo3MUcyN0U5Y1ZWNWFkcXZEbFhreDhTOXRDdWlo?oc=5"
+    },
+    {
+      "index": 4,
+      "region": "美股",
+      "point": "美股連跌第四日 2026年收市受挫",
+      "detail": "Reuters報道，美股以連續第四個交易日下跌結束2026年，華爾街年終走勢受挫。",
+      "summary": "美股連跌第四日 2026年收市受挫 — Reuters報道，美股以連續第四個交易日下跌結束2026年，華爾街年終走勢受挫。",
+      "source": "Reuters",
+      "published_hkt": "2027-01-01 08:46 HKT",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
+    },
+    {
+      "index": 5,
+      "region": "美股",
+      "point": "台指期夜盤暴跌509點 台積電期貨跌破2140",
+      "detail": "BigGo Finance報道，美股連跌第四日結束2026年，台灣指數期貨夜盤暴跌509點，台積電期貨跌破2,140。",
+      "summary": "台指期夜盤暴跌509點 台積電期貨跌破2140 — BigGo Finance報道，美股連跌第四日結束2026年，台灣指數期貨夜盤暴跌509點，台積電期貨跌破2,140。",
+      "source": "BigGo Finance",
+      "published_hkt": "2027-01-01 07:55 HKT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GQS1rTnBpNnZBcW53N2JiaEdDWXlSa0N3U3lwQ2pfSmJteXhPYXVwNGJpdzZ4clp2VTZHMERpSzhuLVlKTGNaV0tVUUI3VTBqZ2gzYnpvUHNIcWpWV3Y2cGtvV0V1aldRUGdocmU2Y041bDdlMFE?oc=5"
+    },
+    {
+      "index": 6,
+      "region": "美股",
+      "point": "標普500錄罕見連跌 華爾街四年最弱升幅",
+      "detail": "CEO Economy報道，華爾街以四年來最弱升幅結束2026年，標普500指數錄得罕見連跌走勢。",
+      "summary": "標普500錄罕見連跌 華爾街四年最弱升幅 — CEO Economy報道，華爾街以四年來最弱升幅結束2026年，標普500指數錄得罕見連跌走勢。",
       "source": "CEO Economy",
       "published_hkt": "2027-01-01 06:34 HKT",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDc3SUxRZFVJaWFPa3UwUkQ1UlQzRkJieHRvQlNtQWwwR0MwbmFkLTRnekFGdTh1TElPT1dwR2FIV1lZbWNGS2xRRDRIUnFvRjBhZTJIZ0VJRnRvRmdSM1Q3Q28wMm9Yd0w1RTdTZUFDU0Y3b2JOOGsyWXhaNF8tbWlEZjZsQjFXSzB6NEtrTG9QRkszVk5STks0d2JtVGNXd2ZV?oc=5"
     },
     {
-      "index": 3,
+      "index": 7,
       "region": "美股",
-      "point": "華爾街2026年最差 仍有贏家",
-      "detail": "華爾街錄得2022年以來最差年度表現，但2026年市場仍有不少贏家。",
-      "summary": "華爾街2026年最差 仍有贏家 — 華爾街錄得2022年以來最差年度表現，但2026年市場仍有不少贏家。",
+      "point": "華爾街2022年以來最差年份 仍有贏家",
+      "detail": "CNN報道，華爾街經歷2022年以來最差年份，但2026年市場仍有不少贏家。",
+      "summary": "華爾街2022年以來最差年份 仍有贏家 — CNN報道，華爾街經歷2022年以來最差年份，但2026年市場仍有不少贏家。",
       "source": "CNN",
       "published_hkt": "2027-01-01 06:30 HKT",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5"
     },
     {
-      "index": 4,
+      "index": 8,
       "region": "美股",
-      "point": "就業數據或為2027年初美股帶來震盪",
-      "detail": "路透指出，即將公布的就業數據可能為2027年初美國股市帶來早期震盪。",
-      "summary": "就業數據或為2027年初美股帶來震盪 — 路透指出，即將公布的就業數據可能為2027年初美國股市帶來早期震盪。",
+      "point": "美股年終受挫 2026年僅錄溫和升幅",
+      "detail": "Honolulu Star-Advertiser報道，美股年終走勢受挫，但2026年全年仍錄得溫和升幅。",
+      "summary": "美股年終受挫 2026年僅錄溫和升幅 — Honolulu Star-Advertiser報道，美股年終走勢受挫，但2026年全年仍錄得溫和升幅。",
+      "source": "Honolulu Star-Advertiser",
+      "published_hkt": "2027-01-01 06:05 HKT",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZFoyUzFvbW9Ma05yLUp5UGFHSS1WcUJONFRRaFRDbVA0Q2lVUHZ6djZnRlFEMmthRE1xT1MwZUhJbGdMQzhnQzRHQjE2dVNUb1JIa3djOWozamtmQ1diNFpHV1p6TEQ2MnlTaExlSnoyQjlWZ1g1Y3FZXzB1OWVneUFTTXFNaG8wX3FVU3lEazlzX05UMEx4bVdKOURud0FnRUtCU08xelk4Tkd3MVczTVFR?oc=5"
+    },
+    {
+      "index": 9,
+      "region": "美股",
+      "point": "就業數據或為美股2027年初帶來震盪",
+      "detail": "Reuters報道，華爾街未來一周焦點落在美國就業數據，數據可能為2027年初美股帶來衝擊。",
+      "summary": "就業數據或為美股2027年初帶來震盪 — Reuters報道，華爾街未來一周焦點落在美國就業數據，數據可能為2027年初美股帶來衝擊。",
       "source": "Reuters",
       "published_hkt": "2027-01-01 05:55 HKT",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5"
     },
     {
-      "index": 5,
+      "index": 10,
       "region": "美股",
-      "point": "標普500三年最差回報收官",
-      "detail": "美股下滑結束顛簸的2026年，標普500指數錄得三年來最差回報。",
-      "summary": "標普500三年最差回報收官 — 美股下滑結束顛簸的2026年，標普500指數錄得三年來最差回報。",
+      "point": "標普500三年最差回報 2026年顛簸收市",
+      "detail": "New York Post報道，美股顛簸結束2026年，標普500指數錄得三年來最差回報。",
+      "summary": "標普500三年最差回報 2026年顛簸收市 — New York Post報道，美股顛簸結束2026年，標普500指數錄得三年來最差回報。",
       "source": "New York Post",
       "published_hkt": "2027-01-01 05:54 HKT",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTTloUjlhcExkclRDMnItdXVQSG44NE1ZMDk2TWtGTjQ2N3hKeVlKWXdyMGlpZi1yUUFkV3VJQjltLTN5S0J4Y0RyN1BMZEcxS2I5Y2pIRExiTHE1RXpjUjBTb3BYMEwtNEdVTFpyTkRlYjYwOFV5RkEtbGdrZDZIV3AxSy1UX2l5VWJpeVF2ZDZTS0ltYXBuaE1pbFM5RDRyNi1KN1I4a09jMEpMODItcDhWN3YtSE0?oc=5"
-    },
-    {
-      "index": 6,
-      "region": "美股",
-      "point": "美股連跌第四日結束2026年",
-      "detail": "美國股市2026年收官下跌，為連續第四個交易日下滑。",
-      "summary": "美股連跌第四日結束2026年 — 美國股市2026年收官下跌，為連續第四個交易日下滑。",
-      "source": "The Detroit News",
-      "published_hkt": "2027-01-01 05:39 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkRocWZJOFRNeWxEV0djSG9SYThqSy1VbnpTSldpSmJkN3h0YUNoVUhDUTJiQU41TnNEZHdoc2pRMVYwN2JBY0VscnBMOTM1MXdCc1FJOTU4MEZ2bUphLWdfcGtzNm0tc2tVT050MGRsRUhuZDdKb0hvMmVabEdQV2VZbjJjeV9kd2VEbDYyNGpvX3JPZVlUT21raFR6X1Brb0JvWWZ4cGRWakFMZ0RSQXU1SQ?oc=5"
-    },
-    {
-      "index": 7,
-      "region": "美股",
-      "point": "2027年美股展望繫於AI盈利通脹聯儲",
-      "detail": "2027年美股展望主要取決於人工智能、企業盈利、通脹，以及聯儲局政策。",
-      "summary": "2027年美股展望繫於AI盈利通脹聯儲 — 2027年美股展望主要取決於人工智能、企業盈利、通脹，以及聯儲局政策。",
-      "source": "Investor's Business Daily",
-      "published_hkt": "2027-01-01 05:22 HKT",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5"
-    },
-    {
-      "index": 8,
-      "region": "美股",
-      "point": "市場下跌油價急升 美債孳息上揚",
-      "detail": "市場下跌、油價急升，美國國債孳息率上升，為動盪的2026年收官。",
-      "summary": "市場下跌油價急升 美債孳息上揚 — 市場下跌、油價急升，美國國債孳息率上升，為動盪的2026年收官。",
-      "source": "BNN Bloomberg",
-      "published_hkt": "2027-01-01 03:31 HKT",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJnVkRIZ2p3NDhweGlOejhiZzlicDN1ZEJLcU10RzhtMElGMWkwZTZHSXQ3SDNxNlVPaWQ0aXZBb2gtWHNOOEtqMktHcS1zQkZjZE9xazg2cVVKRGhOMld1QnRkdmotUVBIQThuUVVCRl8ya3l0MEFMQUxKMkpFZ19ydV9PaFkzU2VFLTc2X1RtUm5kTGJUdXFTWU95ekRGbFFFS2JrVlhjTEVZS2EwVEZDS05oVnEwZXVWYlhhSWlENExoSEp4RlZQZEV6Y0E?oc=5"
-    },
-    {
-      "index": 9,
-      "region": "美股",
-      "point": "油價急升利率憂慮威脅新年升勢",
-      "detail": "華爾街2026年收官氣氛緊張，油價急升及利率憂慮威脅新年市場升勢。",
-      "summary": "油價急升利率憂慮威脅新年升勢 — 華爾街2026年收官氣氛緊張，油價急升及利率憂慮威脅新年市場升勢。",
-      "source": "The American Bazaar",
-      "published_hkt": "2027-01-01 03:28 HKT",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0pYUk4ya1hhRkdYblczd3c5WHdlbTdCVlhtcTdGUVlLRU5aaVZKcXloaWZSWlB4ajM4VXRQM2RwNWRtSzdZRTE1MzkwSmFQSEFpZVlJQXJTX0M0dUtHOWtXZ1Nkdk85MzV2YlhoZjZ2LTB0OGJUenN3OHVVR1dnRHE5U19tRlRK?oc=5"
-    },
-    {
-      "index": 10,
-      "region": "美股",
-      "point": "道指跌600點 伊朗局勢推高油價",
-      "detail": "美國股市下跌，道指跌600點，油價因伊朗緊張局勢急升。",
-      "summary": "道指跌600點 伊朗局勢推高油價 — 美國股市下跌，道指跌600點，油價因伊朗緊張局勢急升。",
-      "source": "Stocks Down Under",
-      "published_hkt": "2027-01-01 03:14 HKT",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdE5xLVh6Z3A3YWFRdHZJcC1zaDBjeDk5Uzk0Y2hfNkJlX3RyN29fQThtajBHNGRoT093cUVjdktvc1RJR2x2aVJkZVptTURQM2tncDh1NWNsLTNIcXpnZVpTSFdHV3lWZXk4WHpybUJXLWtWTE9tU2UyaXdha3FoMQ?oc=5"
     }
   ],
-  "text": "【美股市場快訊｜過去12小時】\n\n- 美股收跌油價急升 國債孳息走高 — 美股下滑、油價急升，美國國債孳息率走高，為動盪的2026年收官。\n- 標普500錄四年最弱年度升幅 — 華爾街2026年收官，標普500指數錄得四年來最弱年度升幅，並出現罕見連跌走勢。\n- 華爾街2026年最差 仍有贏家 — 華爾街錄得2022年以來最差年度表現，但2026年市場仍有不少贏家。\n- 就業數據或為2027年初美股帶來震盪 — 路透指出，即將公布的就業數據可能為2027年初美國股市帶來早期震盪。\n- 標普500三年最差回報收官 — 美股下滑結束顛簸的2026年，標普500指數錄得三年來最差回報。"
+  "text": "【美股市場快訊｜過去12小時】\n\n- 就業數據或為美股2027年初帶來震盪 — KLSE Screener報道，美國就業數據可能為2027年初美股帶來衝擊，市場關注數據公布後對華爾街走勢的影響。\n- 納指道指標普500齊收跌結束2026 — Livemint報道，納斯達克、道瓊斯及標普500指數於2026年收跌，並列出華爾街拋售背後三大關鍵因素。\n- 油價急升引發新戰爭憂慮 全球股市下滑 — The Edge Malaysia報道，油價因新一輪戰爭憂慮急升，帶動全球股市下滑，市場避險情緒升溫。\n- 美股連跌第四日 2026年收市受挫 — Reuters報道，美股以連續第四個交易日下跌結束2026年，華爾街年終走勢受挫。\n- 台指期夜盤暴跌509點 台積電期貨跌破2140 — BigGo Finance報道，美股連跌第四日結束2026年，台灣指數期貨夜盤暴跌509點，台積電期貨跌破2,140。"
 }
