@@ -1,7 +1,28 @@
 {
-  "market": "WEEKLY",
-  "generated_at_hkt": "2027-01-02 01:52:49 HKT",
+  "market": "US",
+  "generated_at_hkt": "2027-01-02 08:00:39 HKT",
   "status": "pending_approval",
-  "candidates": [],
-  "text": "【本週財經週報｜港股及美股焦點】"
+  "candidates": [
+    {
+      "index": 1,
+      "region": "美股",
+      "point": "2026年歐股大漲 美國投資者錯失良機",
+      "detail": "BeInCrypto報道，2026年歐洲股市強勢反彈，但美國投資者因配置不足而錯失升浪，未能分享歐股升幅。",
+      "summary": "2026年歐股大漲 美國投資者錯失良機 — BeInCrypto報道，2026年歐洲股市強勢反彈，但美國投資者因配置不足而錯失升浪，未能分享歐股升幅。",
+      "source": "BeInCrypto",
+      "published_hkt": "2027-01-02 03:08 HKT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Yc21HUzZVd3dTTGVkeFBSNURwRDYwdE0tMHhHQ21KVGdRY0RORXpUeV9oY2tCMFZRNEpOQ3pQcjMyVk1ZM3hGR1lUOHRIMnA0STR3TzlUWExnVEFrY0NpZ1hJblYwU25FNnQzZjExTXFSdF9I?oc=5"
+    },
+    {
+      "index": 2,
+      "region": "美股",
+      "point": "聯儲局1月再加息 歷史數據預示股市走向",
+      "detail": "The Motley Fool引述歷史數據分析，若聯儲局1月再度加息，過往加息周期後股市表現可供參考，投資者需留意後續走勢。",
+      "summary": "聯儲局1月再加息 歷史數據預示股市走向 — The Motley Fool引述歷史數據分析，若聯儲局1月再度加息，過往加息周期後股市表現可供參考，投資者需留意後續走勢。",
+      "source": "The Motley Fool",
+      "published_hkt": "2027-01-01 23:15 HKT",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRzZ4TEktTHgxUEV4c2lzaldRSnJWN21zd1ZKdVR4bklJdGtYQWZuNTF4SmhRcVlZcGJVR3pFWEdzdjZJcV9MdC10eHB3Y2FncXhISmZoZW93X2lISzU5SmZyaXNvZ1VFVk1TWWM2YURqdW10S3dkSHBaSC1uWVNJR0xiZHhlMk1qelhyY1dYcFdzVmpFa1dSdElVYmlNTUJkN0swYzF2WjNsUjcyS3BZaTdMMTBTVnJQUS1qQVhfanRpNXJKcFN4Mk5qWQ?oc=5"
+    }
+  ],
+  "text": "【美股市場快訊｜過去12小時】\n\n- 2026年歐股大漲 美國投資者錯失良機 — BeInCrypto報道，2026年歐洲股市強勢反彈，但美國投資者因配置不足而錯失升浪，未能分享歐股升幅。\n- 聯儲局1月再加息 歷史數據預示股市走向 — The Motley Fool引述歷史數據分析，若聯儲局1月再度加息，過往加息周期後股市表現可供參考，投資者需留意後續走勢。"
 }
